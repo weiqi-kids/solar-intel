@@ -1,0 +1,15 @@
+{
+  "total_raw": 422,
+  "dup_title": 205,
+  "no_date": 0,
+  "too_old": 166,
+  "gate1_fail": 41,
+  "gate2_fail": 4,
+  "passed": 6,
+  "gate2_samples": [
+    "Array Technologies, Inc. Stock 12‑Month Price Target Cut to $6.74, Implies 77% Upside - TradingView",
+    "Sungrow expands Spanish storage - Utilities Middle East",
+    "Walking the walk is more important than the climate talk",
+    "BYD’s flagship electric minivan debuts with a new style and 559 miles of range"
+  ]
+}

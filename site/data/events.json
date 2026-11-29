@@ -1,5 +1,79 @@
 [
   {
+    "id": "gcl-2026-11-29-001",
+    "date": "2026-11-29",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "GCL Technology Holdings (SEHK:3800) Stock Looks Like A Bargain On Sales - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQZlJkYjhIYTBzeU9uNjg2UVJTMHpNeF9uWDNoZmFodndnVjRsRERnZ3hHc3lxR0lKd0hyZGFOQk5TZFR6clpKQ0FEWk5UdEFlc3VPQk1seEQxeEt3eUZwMDFJWFcwSFVqVFJYdzdzaE",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZlJkYjhIYTBzeU9uNjg2UVJTMHpNeF9uWDNoZmFodndnVjRsRERnZ3hHc3lxR0lKd0hyZGFOQk5TZFR6clpKQ0FEWk5UdEFlc3VPQk1seEQxeEt3eUZwMDFJWFcwSFVqVFJYdzdzaEh6cUJpUEF5VlJYNDVRNXZKUU5uV2thOW5lc3Z6Z3Yyb2xzMU5ITnJ0dzlRcGd0QzA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "array-2026-11-29-002",
+    "date": "2026-11-29",
+    "companies": [
+      "array"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cyberpunk Vibes Intensify as Sketchy Solar Arrays Sweep the Nation - Futurism",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHlhU3REZ29PQlBfTXhWV2FfMERfOU9UMWRuTEI5SUVUNUlDZ3YxQks4azlpa0pocEt1dzlnWlJ1X1VNN2NuYS1nWmlacDFJWFR2ODdHS0ZDRlNoYVZoTjZjMS1iRThyeDRzUElWej",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHlhU3REZ29PQlBfTXhWV2FfMERfOU9UMWRuTEI5SUVUNUlDZ3YxQks4azlpa0pocEt1dzlnWlJ1X1VNN2NuYS1nWmlacDFJWFR2ODdHS0ZDRlNoYVZoTjZjMS1iRThyeDRzUElWejFJMDBlTW1jQzA2dkRvcUZTc2lSWGx3U2NQbkln?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-29-003",
+    "date": "2026-11-29",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Communications Earth and Environment Study Maps Global Solar Encroachment on Cropland and Food Yield - CASRAI",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmFUaE5lai1PbzNlS1Zvc05ZRm5QWmhIcTR6N3RHaXlZbFhkQjJaSVR5TFNmVDc0dW5tWnhMdzl5VVYwMUpIRWE3NVZPei1uSVNHVmpRWHE1SVVuOFV1bDlWSU5iVEFvY1ZIbFZmVD",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmFUaE5lai1PbzNlS1Zvc05ZRm5QWmhIcTR6N3RHaXlZbFhkQjJaSVR5TFNmVDc0dW5tWnhMdzl5VVYwMUpIRWE3NVZPei1uSVNHVmpRWHE1SVVuOFV1bDlWSU5iVEFvY1ZIbFZmVDRNaFhMMGs4cEZYNUZJckwtZExYQzhZcHZrUXFFb190RGV2M094elQzOGpEOWF0WHFUdGhiVU1hY0FRTmFI?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-29-004",
+    "date": "2026-11-29",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "First Look: Can the Fanttik CAFEIN 11 Bring Real Espresso to Off-Grid Road Trips?",
+    "summary": "<p>When you spend as much time out on the road and off the grid as I do, you quickly realize that good coffee and other hot cocoa is non-negotiable. Whether we&#8217;re stopped at a highway charging s",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/11/29/first-look-can-the-fanttik-cafein-11-bring-real-espresso-to-off-grid-road-trips/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "array-2026-11-28-001",
     "date": "2026-11-28",
     "companies": [
@@ -196,6 +270,24 @@
       {
         "name": "google_news_solar",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORWMxNmduajlCY1E3aE4zdkN3YkRCd2toRnE2Rl9la292RVAxSE5DcERxSWpKU1pWUjJSTG1YYmJtVm5tM3VqMUhKRklhZ2dPZTJRbGJSSWxPa09kdWwycjNlREgtWkpKd3pfTmFFOFlmcXplZHc1aUdOZXB3T0UyMWlaR3RJSVZ3VE8wUzF0UWdOMHBQbmRSRVIyZmZud0ZBc1ZGcDdMUnJTNW5EeTRNbDkwdndla3c1VmJneS1YWDIxZjlxTXM2bWRPanU4T2QyMEJoSldycw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-28-012",
+    "date": "2026-11-28",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Germany’s solar generation tops 100 TWh in 2026 - pv magazine Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQbmYxNnFXbEhRQU9OWUVXRnZ1bHV4bnVsTGNIVWhMYm1kcTdxQkFLS1pjemJMRGNiQTZiN1M5Wm1Td1F6bThZWThUTDlrWXI0UHVQUENqY1UtekF0aFpRS1BWdU9jcWZMZzFsOUVyNl",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbmYxNnFXbEhRQU9OWUVXRnZ1bHV4bnVsTGNIVWhMYm1kcTdxQkFLS1pjemJMRGNiQTZiN1M5Wm1Td1F6bThZWThUTDlrWXI0UHVQUENqY1UtekF0aFpRS1BWdU9jcWZMZzFsOUVyNl9ETk9HaHl6T3ZmOFZocUhsRFFTdzNjZ2NzbEZ6dko3QQ?oc=5",
         "type": "rss"
       }
     ]
@@ -2910,6 +3002,26 @@
       {
         "name": "array",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5SU9pV1ZOeVl1SHduRWF3aHVETUhSbDRXZjhqTnFOT2ZncC1sNFA0Q0xMci1QOU00M2ZLX042Smo0MU51UHNpVzdWMExXaVE5WU4ySlZYSVFYSHpMdkFCSzZrWU8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "trina-2026-11-24-039",
+    "date": "2026-11-24",
+    "companies": [
+      "trina"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Form 4 T1 Energy Inc: TRINA SOLAR (SCHWEIZ) AG (10% Owner) For: 23 November - Investing.com UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcTk1dHp4TE5DRDc1UWFJSndUcG0wNXV6Yl9yaEZBenk1NmVjYkJHeEZBRmhvV25rR2xGV3ZvOHlROFhyQkhaLVhRV3BHZlc3ZVNHXzU4dTVKdXF2NFY0UF9YcFJkZFNlNkVBdmdqT1",
+    "sources": [
+      {
+        "name": "trina",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcTk1dHp4TE5DRDc1UWFJSndUcG0wNXV6Yl9yaEZBenk1NmVjYkJHeEZBRmhvV25rR2xGV3ZvOHlROFhyQkhaLVhRV3BHZlc3ZVNHXzU4dTVKdXF2NFY0UF9YcFJkZFNlNkVBdmdqT1RPUWt5bG9RS0pUMHk2R3Jic09RbTNJcWFBSXNSSGtRNVlxelhnS1hucm1kUFpURmJzNFF4WDJ3TlpaeHlDck5ja1FjMTAwWjgzNUxnWkVUU0VCaWhrakZiUQ?oc=5",
         "type": "rss"
       }
     ]

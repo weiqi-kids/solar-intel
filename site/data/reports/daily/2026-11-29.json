@@ -1,0 +1,157 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:36:11.472291Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "gcl-2026-11-29-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "GCL Technology Holdings (SEHK:3800) Stock Looks Like A Bargain On Sales - Yahoo Finance",
+      "companies": [
+        "gcl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZlJkYjhIYTBzeU9uNjg2UVJTMHpNeF9uWDNoZmFodndnVjRsRERnZ3hHc3lxR0lKd0hyZGFOQk5TZFR6clpKQ0FEWk5UdEFlc3VPQk1seEQxeEt3eUZwMDFJWFcwSFVqVFJYdzdzaEh6cUJpUEF5VlJYNDVRNXZKUU5uV2thOW5lc3Z6Z3Yyb2xzMU5ITnJ0dzlRcGd0QzA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "array-2026-11-29-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Cyberpunk Vibes Intensify as Sketchy Solar Arrays Sweep the Nation - Futurism",
+      "companies": [
+        "array"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHlhU3REZ29PQlBfTXhWV2FfMERfOU9UMWRuTEI5SUVUNUlDZ3YxQks4azlpa0pocEt1dzlnWlJ1X1VNN2NuYS1nWmlacDFJWFR2ODdHS0ZDRlNoYVZoTjZjMS1iRThyeDRzUElWejFJMDBlTW1jQzA2dkRvcUZTc2lSWGx3U2NQbkln?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-11-29-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Communications Earth and Environment Study Maps Global Solar Encroachment on Cropland and Food Yield - CASRAI",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZmFUaE5lai1PbzNlS1Zvc05ZRm5QWmhIcTR6N3RHaXlZbFhkQjJaSVR5TFNmVDc0dW5tWnhMdzl5VVYwMUpIRWE3NVZPei1uSVNHVmpRWHE1SVVuOFV1bDlWSU5iVEFvY1ZIbFZmVDRNaFhMMGs4cEZYNUZJckwtZExYQzhZcHZrUXFFb190RGV2M094elQzOGpEOWF0WHFUdGhiVU1hY0FRTmFI?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-11-29-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "First Look: Can the Fanttik CAFEIN 11 Bring Real Espresso to Off-Grid Road Trips?",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://cleantechnica.com/2026/11/29/first-look-can-the-fanttik-cafein-11-bring-real-espresso-to-off-grid-road-trips/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "gcl",
+        "count": 1
+      },
+      {
+        "id": "array",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 422,
+    "dup_title": 205,
+    "too_old": 166,
+    "gate1_blocked": 41,
+    "gate2_blocked": 4,
+    "passed": 6,
+    "pass_rate": "2.8%",
+    "gate2_block_rate": "1.8%",
+    "gate2_samples": [
+      "Array Technologies, Inc. Stock 12‑Month Price Target Cut to $6.74, Implies 77% Upside - TradingView",
+      "Sungrow expands Spanish storage - Utilities Middle East",
+      "Walking the walk is more important than the climate talk",
+      "BYD’s flagship electric minivan debuts with a new style and 559 miles of range"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為協鑫科技、Array Technologies相關動態：「GCL Technology Holdings (SEHK:3800) Stock Looks Like A Ba...」。主要關注主題為太陽能產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "GCL Technology Holdings (SEHK:3800) Stock Looks Like A Bargain On Sales - Yah...",
+        "level": "green"
+      },
+      {
+        "text": "Cyberpunk Vibes Intensify as Sketchy Solar Arrays Sweep the Nation - Futurism（太陽能產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
