@@ -1,0 +1,232 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:37:19.838687Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-11-30-007",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "US solar module inventories hit record as prices ease ahead of tariffs",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "trade_tariff",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.pv-magazine.com/2026/11/30/us-solar-module-inventories-hit-record-as-prices-ease-ahead-of-tariffs/"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-11-30-017",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "U.S. energy storage capacity tops 200 GWh as third-quarter installations hit 14.3 GWh",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "installation_demand",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://pv-magazine-usa.com/2026/11/30/u-s-energy-storage-capacity-tops-200-gwh-as-third-quarter-installations-hit-14-3-gwh/"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-11-30-018",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "U.S. solar module supply chain hits record stock and softer prices ahead of tariff price floor",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "module_price",
+        "trade_tariff",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://pv-magazine-usa.com/2026/11/30/u-s-solar-module-supply-chain-hits-record-stock-and-softer-prices-ahead-of-tariff-price-floor/"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-11-30-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Why (DQ) Price Action Is Critical for Tactical Trading - Stock Traders Daily",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU2xGYldrUUE5NHR2cE9uLW9RR3F0ZFFYQklmMnlFbmEtRVcxdENtZ1BkUVI4di1wU0VjRC1GWEw0ckZnaUFfd1BqM2RhQlM1Y2FZY2YxT2g0RGRYSkdycmxlbGZ5cmNKd2o0eFR0dlpKLWRhUV9nXy1aS2Z1dEhkOTllYjBFMWU0Q3lSSUJRdVg3d0txX0RyRVZsRXE2YWZqZWVHZ21CRDY5cF92ZTlRd2tPcGRmUllqMHdiaUJ5ajRQSlZ5NzlVYWVLOXE?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "longi-2026-11-30-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "LONGi Energy Storage launches technical certification programme for European BESS service partners - Balkan Green Energy News",
+      "companies": [
+        "longi"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTnNUM25FbjM5NDZzSDc3ZW1CQzhaT2ZxSDQxMnk1dVJSc2xkdF9yZ0dTeEEtR1VqNXNDLUpiVFZvWmktQjdDMEF5clJaN2JNdElBU0IwWFhpX0puM3JyUWpHLTBLelcwRFVMcFN3ZVJXWm5nVnEteXVFMUtYYVZ4YnhfNUVwLUtTZW1tYXpxNG1qTnc0SldCQlBmU1QxQlJWX09lSzhRZ2RISldZTjJINnFjTWJjWUFwX0N3eVZBWHRSRkpQNnhYOWdXdGY1QQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 42,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.11,
+      "sentiment_7d_avg": null
+    },
+    "trade_tariff": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    },
+    "installation_demand": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.75,
+      "sentiment_7d_avg": null
+    },
+    "module_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 44,
+    "sentiment_distribution": {
+      "positive": 7,
+      "neutral": 36,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "jinko",
+        "count": 3
+      },
+      {
+        "id": "longi",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 42
+      },
+      {
+        "id": "trade_tariff",
+        "count": 4
+      },
+      {
+        "id": "installation_demand",
+        "count": 2
+      },
+      {
+        "id": "module_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 421,
+    "dup_title": 186,
+    "too_old": 140,
+    "gate1_blocked": 40,
+    "gate2_blocked": 8,
+    "passed": 47,
+    "pass_rate": "20.0%",
+    "gate2_block_rate": "3.4%",
+    "gate2_samples": [
+      "Array Technologies, Inc. Stock 12‑Month Price Target Cut to $6.74, Implies 77% Upside - TradingView",
+      "Citigroup maintains Array Technologies at Buy, lowers price target to $7 from $12 - TradingView",
+      "Array Technologies, Inc.: 12-Monats-Kursziel auf $6,74 gesenkt, Aufwärtspotenzial von 77% - TradingV",
+      "Array Technologies, Inc. (9AY.F) Seasonal returns chart - Yahoo Finance UK",
+      "Array Technologies Inc (9AY.MU) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 44 則事件，焦點為晶科能源、隆基綠能相關動態：「US solar module inventories hit record as prices ease ahe...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "US solar module inventories hit record as prices ease ahead of tariffs（貿易關稅、太陽能產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "U.S. energy storage capacity tops 200 GWh as third-quarter installations hit ...（裝機需求、太陽能產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "裝機需求持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

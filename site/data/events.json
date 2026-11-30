@@ -1,5 +1,809 @@
 [
   {
+    "id": "unknown-2026-11-30-001",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Why (DQ) Price Action Is Critical for Tactical Trading - Stock Traders Daily",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNU2xGYldrUUE5NHR2cE9uLW9RR3F0ZFFYQklmMnlFbmEtRVcxdENtZ1BkUVI4di1wU0VjRC1GWEw0ckZnaUFfd1BqM2RhQlM1Y2FZY2YxT2g0RGRYSkdycmxlbGZ5cmNKd2o0eFR0dl",
+    "sources": [
+      {
+        "name": "daqo",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU2xGYldrUUE5NHR2cE9uLW9RR3F0ZFFYQklmMnlFbmEtRVcxdENtZ1BkUVI4di1wU0VjRC1GWEw0ckZnaUFfd1BqM2RhQlM1Y2FZY2YxT2g0RGRYSkdycmxlbGZ5cmNKd2o0eFR0dlpKLWRhUV9nXy1aS2Z1dEhkOTllYjBFMWU0Q3lSSUJRdVg3d0txX0RyRVZsRXE2YWZqZWVHZ21CRDY5cF92ZTlRd2tPcGRmUllqMHdiaUJ5ajRQSlZ5NzlVYWVLOXE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "longi-2026-11-30-002",
+    "date": "2026-11-30",
+    "companies": [
+      "longi"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LONGi Energy Storage launches technical certification programme for European BESS service partners - Balkan Green Energy News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQTnNUM25FbjM5NDZzSDc3ZW1CQzhaT2ZxSDQxMnk1dVJSc2xkdF9yZ0dTeEEtR1VqNXNDLUpiVFZvWmktQjdDMEF5clJaN2JNdElBU0IwWFhpX0puM3JyUWpHLTBLelcwRFVMcFN3ZV",
+    "sources": [
+      {
+        "name": "longi",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTnNUM25FbjM5NDZzSDc3ZW1CQzhaT2ZxSDQxMnk1dVJSc2xkdF9yZ0dTeEEtR1VqNXNDLUpiVFZvWmktQjdDMEF5clJaN2JNdElBU0IwWFhpX0puM3JyUWpHLTBLelcwRFVMcFN3ZVJXWm5nVnEteXVFMUtYYVZ4YnhfNUVwLUtTZW1tYXpxNG1qTnc0SldCQlBmU1QxQlJWX09lSzhRZ2RISldZTjJINnFjTWJjWUFwX0N3eVZBWHRSRkpQNnhYOWdXdGY1QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jinko-2026-11-30-003",
+    "date": "2026-11-30",
+    "companies": [
+      "jinko"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "JinkoSolar wins 151.8 MW module order for fishery-solar plant in China - Solarbytes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOaHJBSFJqNUw2aE1sLUNKM3oxeEF1ZndfZW4zMXdjbzhLN3ZzNU1OQXg1TUJwczVyZ1owOXNvVlQ4b0prdkVaUDdTclBLaUM4QnVGR0oteUFqVDRhMUpYTHlramNoN2syM09LOWw3Sm",
+    "sources": [
+      {
+        "name": "jinko",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaHJBSFJqNUw2aE1sLUNKM3oxeEF1ZndfZW4zMXdjbzhLN3ZzNU1OQXg1TUJwczVyZ1owOXNvVlQ4b0prdkVaUDdTclBLaUM4QnVGR0oteUFqVDRhMUpYTHlramNoN2syM09LOWw3SmUyZmZFR1hmU1FlbHBvQVNJM1pfdVN1SEVQbUtrSktQYTItcUpVN0l6cVo0LVJZbzNTazZUNjhIRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jinko-2026-11-30-004",
+    "date": "2026-11-30",
+    "companies": [
+      "jinko"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Solar For All: Powering the Indo-Pacific's Next Growth Chapter - Daniel Liu, General Manager, Indo-Pacific Region - JinkoSolar - SolarQuarter",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxObmwxVllkdldFdWM3T3VySVBFT29fOER6UDNCajhYcmN2S3ZZSjFWaE5uVFlELUVtRnpQV3JFeXlJQnlRQlcwUVlLMW9SYmZoQWZNeTNWQmNJRHhKbG1CVWE0OHFYdHFEbzhDM3ZWQ1",
+    "sources": [
+      {
+        "name": "jinko",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObmwxVllkdldFdWM3T3VySVBFT29fOER6UDNCajhYcmN2S3ZZSjFWaE5uVFlELUVtRnpQV3JFeXlJQnlRQlcwUVlLMW9SYmZoQWZNeTNWQmNJRHhKbG1CVWE0OHFYdHFEbzhDM3ZWQ1Z0LUx4bGdVTlNNSlZpNnZyUEtRd29xMngyRElqWFVrd3BhR0xVNUhhcGU0NWtVMFdLUnpwbmlzYzRXQ25JTm9oMmJHZjVmaVVaaXZtb1hSN3VtS29jTUVKTUdPZHhZbDZnYVJmc0VtZkdGR0ZuWXpvcGFMekhsdnVPWW9N?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jinko-2026-11-30-005",
+    "date": "2026-11-30",
+    "companies": [
+      "jinko"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Jinko ESS adds 80 MWh of batteries to two solar sites in Romania - Solarbytes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOTFxaF9zbks0eUhHdklRcU5rVHdBLTdHNkduZTcwUzRrMGxIamhRQ0NoREppYmlVSjZqalZqUGJ6OHM5RzhMQ185Rzh6UXltWXpHWS1hRThnbHBtM1dzbVlNVUVNVlJOZk1YZGdIWj",
+    "sources": [
+      {
+        "name": "jinko",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOTFxaF9zbks0eUhHdklRcU5rVHdBLTdHNkduZTcwUzRrMGxIamhRQ0NoREppYmlVSjZqalZqUGJ6OHM5RzhMQ185Rzh6UXltWXpHWS1hRThnbHBtM1dzbVlNVUVNVlJOZk1YZGdIWjlPakpyek42ZEo3T2dvSkpNbjB1RmNzaHlrVmZGVE1rRGd1WWhWLTRoMk5xdnRiZWdpTkJ6TEktZl9tZmMxbTdITEZUeE8xUU1r?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-006",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nextpower’s journey from tracker manufacturer to solar technologies company - Solar Power World",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzR5aEltQW9XbmlxYUNkRGs2cEdyZldXbk1VbjlVZFpXeEpkQmg3OHY4X0MteDJnQ1dxM3c2SjIwcURDeWZMaWtfTlJmdDgtZFNkVWlWRDJ3RFNUX0FsNnktcWRtQS0xQXhtN0FtME",
+    "sources": [
+      {
+        "name": "nextracker",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzR5aEltQW9XbmlxYUNkRGs2cEdyZldXbk1VbjlVZFpXeEpkQmg3OHY4X0MteDJnQ1dxM3c2SjIwcURDeWZMaWtfTlJmdDgtZFNkVWlWRDJ3RFNUX0FsNnktcWRtQS0xQXhtN0FtMEhQR3JxUklXQXNKZU1VQ0RsNF96UGk3eXJWNTR1SFdrYl9YYzRqZHFXYm82WnE5M25NbW1NaVVhTzJwVTBXV0tVYk8tUlJ4bDB5emFYR253?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-007",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "trade_tariff",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "US solar module inventories hit record as prices ease ahead of tariffs",
+    "summary": "<p>US solar module inventories reached 589 MW in the third quarter of 2026 as average transaction prices eased to $0.35/W, with buyers stocking up ahead of Dec. 4 minimum import prices, according to A",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/11/30/us-solar-module-inventories-hit-record-as-prices-ease-ahead-of-tariffs/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-008",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hoymiles launches 125 kW/522 kWh four-hour C&I storage system",
+    "summary": "<p>The HoyUltra 522A doubles the storage capacity of its predecessor as longer durations become more relevant for commercial and industrial (C&#38;I) sites.</p>\n<p>The post <a href=\"https://www.pv-mag",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/11/30/hoymiles-launches-125-kw-522-kwh-four-hour-ci-storage-system/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-009",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US battery fleet grows 49% with 18.2 GW added in 12 months, says EIA",
+    "summary": "<p>US utility-scale battery storage capacity reached 55.7 GW in September 2026, up 48.6% year on year, while developers reported plans for a further 24.3 GW of net additions by September 2027, accordi",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/11/30/us-battery-fleet-grows-49-with-18-2-gw-added-in-12-months-says-eia/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-010",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Portugal auctions 300 MVA of grid capacity for renewables with co-located storage",
+    "summary": "<p>Portugal has launched a competitive auction for up to 300 MVA of grid injection capacity for renewable energy projects paired with battery storage, requiring batteries with at least four hours of s",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/11/30/portugal-auctions-300-mva-of-grid-capacity-for-renewables-with-co-located-storage/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-011",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "EBRD weighs funding for 1.95 GW solar, 3.9 GWh battery project in Egypt",
+    "summary": "<p>The proposed Energy Valley project, developed by Norway's Scatec, will combine a 1.95 GW solar plant with 3.9 GWh of battery storage to deliver at least 100 MWac of round-the-clock power.</p>\n<p>Th",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/11/30/ebrd-weighs-funding-for-1-95-gw-solar-3-9-gwh-battery-project-in-egypt/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-012",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "India installs 35.2 GW of solar in first nine months of 2026",
+    "summary": "<p>India installed 24.4 GW of utility-scale solar and 9.8 GW of rooftop PV capacity in the first nine months of 2026, according to JMK Research. The analysts expect the country to add another 19.5 GW ",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/11/30/india-added-35-2-gw-of-solar-capacity-in-first-nine-months-of-2026/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-013",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Pacific Hydro puts 2.3 GW Australian renewables portfolio up for sale",
+    "summary": "<p>Pacific Hydro, an Australian renewables company owned by China's State Power Investment Corp. (SPIC), has launched a sale process for a 2.3 GW portfolio of solar, wind and energy storage projects.<",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/11/30/pacific-hydro-puts-2-3-gw-australian-renewables-portfolio-up-for-sale/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-014",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Global electricity generation doubled between 2000 and 2025, with renewables growing more than twice as fast as all other sources",
+    "summary": "According to a new U.S. government analysis, the proportion of electricity generated from renewable sources saw an average rate of increase of about 2.4 times that of all other sources and now account",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/11/30/global-electricity-generation-doubled-between-2000-and-2025-with-renewables-growing-more-than-twice-as-fast-as-all-other-sources/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-015",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The U.S. will break 10% of electricity from solar in the coming months",
+    "summary": "Through the end of September on a rolling 12-month basis, the US has generated 9.66% of its electricity from solar photovoltaics. The share is projected to break 10% in January or February 2027.",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/11/30/the-u-s-will-break-10-of-electricity-from-solar-in-the-coming-months/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-016",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cybersecurity and the architecture of modern grid equipment",
+    "summary": "As software-driven inverters and energy storage systems take on a larger role in managing U.S. grid reliability, protecting critical infrastructure requires moving beyond hardware inspections to enfor",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/11/30/cybersecurity-and-the-architecture-of-modern-grid-equipment/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-017",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "U.S. energy storage capacity tops 200 GWh as third-quarter installations hit 14.3 GWh",
+    "summary": "Cumulative U.S. battery storage capacity has surpassed 200 GWh following 48.3 GWh of installations in the first nine months of 2026, prompting industry leaders to push for federal permitting reform.",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/11/30/u-s-energy-storage-capacity-tops-200-gwh-as-third-quarter-installations-hit-14-3-gwh/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-018",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "module_price",
+      "trade_tariff",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "U.S. solar module supply chain hits record stock and softer prices ahead of tariff price floor",
+    "summary": "Solar panel prices eased across most of the U.S. market in the third quarter even as listed inventory hit a record high ahead of December 4 minimum import prices.",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/11/30/u-s-solar-module-supply-chain-hits-record-stock-and-softer-prices-ahead-of-tariff-price-floor/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-019",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "EIA: Renewables and storage added 20x the capacity of fossil fuels and nuclear in 2026",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/06/Green-River-Energy-Center-Utah.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\"",
+    "sources": [
+      {
+        "name": "electrek_solar",
+        "url": "https://electrek.co/2026/11/30/eia-renewables-and-storage-added-20x-the-capacity-of-fossil-fuels-and-nuclear-in-2026/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-020",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Anker Wall Light Cam S4 $130 low, Aiper EcoSurfer Senti solar robot pool skimmer $800, Worx 80V 24-inch snow blower, more",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/11/Anker-eufy-Aiper-Worx-CM-GDs-FI.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph",
+    "sources": [
+      {
+        "name": "electrek_solar",
+        "url": "https://electrek.co/2026/11/30/anker-wall-light-cam-s4-aiper-ecosurfer-senti-solar-robot-pool-skimmer-worx-80v-24-inch-snow-blower-more/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-021",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Germany's coalition strikes deal on energy package, solar incentives - Reuters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPeEYxcmo4TFRFMlFZM05Vd2lKeGFKVWNKRk05cmtpbXRMRUVzQ2ZJdGdPVjF6cXhCN254Uml5aFViZGxFb3FEemRpWVhGbjh6TkFtTmxtT0IzZC1IOGN3blZBN0NMZjQwQ1NnaFFLVU",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeEYxcmo4TFRFMlFZM05Vd2lKeGFKVWNKRk05cmtpbXRMRUVzQ2ZJdGdPVjF6cXhCN254Uml5aFViZGxFb3FEemRpWVhGbjh6TkFtTmxtT0IzZC1IOGN3blZBN0NMZjQwQ1NnaFFLVUhiQVVLa1pNOGZCeTJBbUdtSE16a3daS1NOd0ZxYWNjaUhBUnlsN196dHNGbEZzZ3o3RUNnUnlZa3FKRWRPV2dFeE5oX1pBZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-022",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Industrial Solar, Storage Projects Require Consultative Partners - Mexico Business News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPcEttSmpWalJwdGs5cUtmek8zeXc4d3pQallDWjVRejJsdjdPTDdDNlZiRFdvWkRFVEp0NGFiTkNuUkkwRnR1c241X2dwa183MG11TDNrbVFoN0JVTEVjVkV5UU0xNEdwR1ZZY1JaRT",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcEttSmpWalJwdGs5cUtmek8zeXc4d3pQallDWjVRejJsdjdPTDdDNlZiRFdvWkRFVEp0NGFiTkNuUkkwRnR1c241X2dwa183MG11TDNrbVFoN0JVTEVjVkV5UU0xNEdwR1ZZY1JaRTVSZ0pIX1FDUmJuVmxvbXVGbi0wbDNVdktnbGVFdVdUQldBSXZfeUZoOG52d21OaUxENzFyWVhR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-023",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "EU Agrivoltaic Capacity Could Reach 1.8 to 9.1 Terawatts Across Deployment Scenarios - Bioengineer.org",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPTzJjbVFvWUp4ZHU1MzNLZ19teTZ0ZGx6dl9RcHRzWWVaczdvd1BXYjFqVVF5S0ZkMkswdVF5Q1BQVEtPV1Mxell5eWpUUFN0SVkxNzZhdFdQQ1ViTWFocmY1YV9XT2R1YTAxTlFWVj",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTzJjbVFvWUp4ZHU1MzNLZ19teTZ0ZGx6dl9RcHRzWWVaczdvd1BXYjFqVVF5S0ZkMkswdVF5Q1BQVEtPV1Mxell5eWpUUFN0SVkxNzZhdFdQQ1ViTWFocmY1YV9XT2R1YTAxTlFWVjZqN3VEeGZsY0ZoT1M5OUZrYkhrdkdYbTdfRnFCZ1BBXzJ6V01VemN2Y3MxWnpMNjFuUUNMZTZuUWlnTmY3ZXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-024",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "REAoL Installs Hybrid Solar Systems at 9 Libyan Healthcare Facilities - Libya Herald",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0ZqeDZpVWVHbnpqbVpxVlVEelYwYjFHRmtIdWxfN3pycGIxbGJMVkI0TFV3Tmx4RzR4YkFMSHBHbTZWNWo0ZlZkTW5DOWRQMWhFdm93M1EyckRjQU1ESHNBaTlCcHhKU1hGWUVrT1",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0ZqeDZpVWVHbnpqbVpxVlVEelYwYjFHRmtIdWxfN3pycGIxbGJMVkI0TFV3Tmx4RzR4YkFMSHBHbTZWNWo0ZlZkTW5DOWRQMWhFdm93M1EyckRjQU1ESHNBaTlCcHhKU1hGWUVrT1RkOEVVT3lQNWFwNk5URjcyUndFWkZ6NUxYS1RfV3BrWi05S2FYUl9IYjk0RnF1SnFLenlHMGxDbExoVFRPTUV5eXZxYTJVSWps?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-025",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "In sunny Indonesia, a power struggle over solar energy exports risks hurting investors - Asia News Network",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ2dRRHNjMnpkWDFWamZkbHRTN05nYzExelVRYlpEOEQ2X2w2X3pxR0NKVUpTOTVyZHF1b05mNkswX0hpMm9SSElIYVV4Ql9heGZkNjRvV2M0YW1VcW91R0h0VE1DTzJObndjTl9KdT",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ2dRRHNjMnpkWDFWamZkbHRTN05nYzExelVRYlpEOEQ2X2w2X3pxR0NKVUpTOTVyZHF1b05mNkswX0hpMm9SSElIYVV4Ql9heGZkNjRvV2M0YW1VcW91R0h0VE1DTzJObndjTl9KdTNLQzljMEtXRV9QSXVrR3JfbTE4Tkc4VDlNa2Z1UlFZWUxhRkRncEw1QlBUeG8tVFRocExRXzFzRm9EX20wc3NPUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-026",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Green Arrow Capital finishes 135 MWp Spanish solar portfolio set to generate 274 GWh a year - Energies Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE10ZUp3aDBiMUx6ZmRQa01aSEFLcVg0VkprRXJlSURDZlhiWkhiQVBCVVpxQmI1ZUZHUDVNQ2tPVFQ1amtWT1JtN3YwUmU0OGo3V096dmIxcy1nMFlyX3F3YzJLZjhWTU00TkFQU2F3bW",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10ZUp3aDBiMUx6ZmRQa01aSEFLcVg0VkprRXJlSURDZlhiWkhiQVBCVVpxQmI1ZUZHUDVNQ2tPVFQ1amtWT1JtN3YwUmU0OGo3V096dmIxcy1nMFlyX3F3YzJLZjhWTU00TkFQU2F3bW5iM0Ewc0xEaHdkRGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-027",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Fruit and veg peels could help turn building windows into solar panels - Science in Poland",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQSFlNSkFUODVNeG5aZzZrMDNES3kzNFFhU084TzhKeENkTnQ0Z2dyRlNXdXVvZ2RnR1ltQ0xjQ0RrNURXeHBYRWFkOVNuY3JwVU5KMzUwbW1mRDFxcE1aMTBXSWI3UnFqZ2xXWFdJbn",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSFlNSkFUODVNeG5aZzZrMDNES3kzNFFhU084TzhKeENkTnQ0Z2dyRlNXdXVvZ2RnR1ltQ0xjQ0RrNURXeHBYRWFkOVNuY3JwVU5KMzUwbW1mRDFxcE1aMTBXSWI3UnFqZ2xXWFdJbnJaSGhsYWRmQnpaQ3dsaktycTFUUUU5cVdkdTBpMWNpSWVwZDdyY1dHT09XajRxdzl4bjFhc3pmYzU2UGFWTTZYZ2tzYm90T0NTcGtOTVdR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-028",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Heavy-Lift Cargo Drones Lift Over 55 Tonnes of Solar Panels - Unmanned Systems Technology",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPNEVSVkVwZ2FqUjM3WHRQQUhibGx0MzE5WHZvUExrWGY1dDhPWldDLUJVdmpiN24zU1RJV1liOHkyWllZN3RCdDhUV2ZjeWEtZUEwMXIzWTlmUmtKOHhwVzc3VktYdzBvdk1kZXphSE",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNEVSVkVwZ2FqUjM3WHRQQUhibGx0MzE5WHZvUExrWGY1dDhPWldDLUJVdmpiN24zU1RJV1liOHkyWllZN3RCdDhUV2ZjeWEtZUEwMXIzWTlmUmtKOHhwVzc3VktYdzBvdk1kZXphSE1TRXV5Y28xdTFMX2hHT1BySGZUa0t0cFhYQWhsdHFrdjdKZV9ZcFFTOElENm8tdXJaNXhzZVctOTZEb3ltUjQw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-029",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Kenya imports Chinese solar cells worth $576m in Jan-Oct, expands US export reach - AL Circle",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQbUVEYXZhd0FvNjdlcXhMTTVRSmZhWlh3S241LXlRT0xoakxXZTBEREtLOXJRNTdILTREZTg0dGZPazJER2dVUlE2V0RPQ0l1LW5KZjBDZnJUQmZTYnZTejhjRU96Vk52SGZmVE9lQl",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbUVEYXZhd0FvNjdlcXhMTTVRSmZhWlh3S241LXlRT0xoakxXZTBEREtLOXJRNTdILTREZTg0dGZPazJER2dVUlE2V0RPQ0l1LW5KZjBDZnJUQmZTYnZTejhjRU96Vk52SGZmVE9lQlN6QVg3WFlsVWFWeE5rMGZIb0czQXV4Njhwd3B5Zmg3Zk1CNDdqaFNodTNOZFh2c2FiS0FhdHFSMmcyU2pPemsxaERlVUZYbUk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-030",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "2026 Rising Star: Brett Henderson, CEO & Co-founder of SPR - Solar Power World",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOV2xaMHpDTHBiSW05YmotamU5RTN6X3VxVWlMOWl6VVZiQWxObWdpRUNPR2FIeU9YdzZmRGtrVHZwVUFxMGd2MjFCRHNfNG9DamppVF8tS2QwWlBEZmRCTTBsLVZYUHpDdFN4czI1MW",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV2xaMHpDTHBiSW05YmotamU5RTN6X3VxVWlMOWl6VVZiQWxObWdpRUNPR2FIeU9YdzZmRGtrVHZwVUFxMGd2MjFCRHNfNG9DamppVF8tS2QwWlBEZmRCTTBsLVZYUHpDdFN4czI1MWlWZmRQaGpjb2MxYnplMExMemZIMTk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-031",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "2026 Rising Star: Tian Tian, CBRE",
+    "summary": "<p>Solar Power World is proud to present the third annual SPW Rising Stars. These solar industry workers are improving the industry and inspiring others to join the clean energy workforce. Read all of",
+    "sources": [
+      {
+        "name": "solar_power_world",
+        "url": "https://www.solarpowerworldonline.com/2026/11/rising-star-tian-tian-cbre/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-032",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "2026 Rising Star: Jan Scott, Tribal Energy Alternatives",
+    "summary": "<p>Solar Power World is proud to present the third annual SPW Rising Stars. These solar industry workers are improving the industry and inspiring others to join the clean energy workforce. Read all of",
+    "sources": [
+      {
+        "name": "solar_power_world",
+        "url": "https://www.solarpowerworldonline.com/2026/11/rising-star-jan-scott-tribal-energy-alternatives/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-033",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "2026 Rising Star: Brett Henderson, CEO & Co-founder of SPR",
+    "summary": "<p>Solar Power World is proud to present the third annual SPW Rising Stars. These solar industry workers are improving the industry and inspiring others to join the clean energy workforce. Read all of",
+    "sources": [
+      {
+        "name": "solar_power_world",
+        "url": "https://www.solarpowerworldonline.com/2026/11/rising-star-brett-henderson-spr/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-034",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Solar Power World’s 2026 Rising Stars",
+    "summary": "<p>This has been one of the toughest years for the U.S. solar industry in recent memory. The residential market has seen slow down after the One Big Beautiful Bill Act cut off its access to federal su",
+    "sources": [
+      {
+        "name": "solar_power_world",
+        "url": "https://www.solarpowerworldonline.com/2026/11/solar-power-world-2026-rising-stars/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-035",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "November 2026 issue: Top Solar + Storage Products",
+    "summary": "<p>﻿﻿﻿﻿﻿ Until next time  This is a significant issue of Solar Power World. This November 2026 issue will be the final regularly printed edition of the magazine. We&#8217;ll continue to have special r",
+    "sources": [
+      {
+        "name": "solar_power_world",
+        "url": "https://www.solarpowerworldonline.com/2026/11/november-2026-magazine/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-036",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nextpower’s journey from tracker manufacturer to solar technologies company",
+    "summary": "<p>The solar photovoltaic industry resides at an intersection of professional disciplines, such as electrical, roofing, civil work, construction and even software development. The people building sola",
+    "sources": [
+      {
+        "name": "solar_power_world",
+        "url": "https://www.solarpowerworldonline.com/2026/11/nextpowers-journey-from-tracker-manufacturer-to-solar-technologies-company/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-037",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "‘Too much, too fast’ or a ‘landmark’ scheme?: UK BESS firms debate LDES cap-and-floor",
+    "summary": "UK BESS owner-operators Field, Zenobē and Gore Street Capital LDES discussed the government’s LDES cap-and-floor at a recent panel discussion.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/too-much-too-fast-or-a-landmark-scheme-uk-bess-firms-debate-ldes-cap-and-floor/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-038",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "‘The wave is about to breach’: US BESS deployments top 500MWh in more than 12 states in 2026",
+    "summary": "Energy storage has become \"the cheapest, fastest, and most reliable way of providing flexibility\" on the grid, according to Pete Tillotson of Benchmark Mineral Intelligence.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/the-wave-is-about-to-breach-us-bess-deployments-top-500mwh-in-more-than-12-states-in-2026/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-039",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "2.5GWh Kerang BESS leads week of storage-backed EPBC Act referrals in Australia",
+    "summary": "Seven renewable energy projects, each including BESS, entered Australia's EPBC Act process over the past week.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/2-5gwh-kerang-bess-leads-week-of-storage-backed-epbc-act-referrals-in-australia/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-040",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The best battery site in Spain already has a solar plant on it",
+    "summary": "Already-connected solar PV plants are a great opportunity for deploying BESS in Spain, writes Ignacio López Martín from developer Capflex Energía.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/the-best-battery-site-in-spain-already-has-a-solar-plant-on-it/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-041",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "trade_tariff",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Maharashtra approves tariffs for 2GW/4GWh BESS procurement",
+    "summary": "MERC has approved tariffs for MSEDCL’s procurement of 2,000MW/4,000MWh of standalone battery storage capacity.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/maharashtra-approves-tariffs-for-2gw-4gwh-bess-procurement/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-042",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Amazon and Walmart Could Save $335 Million Switching Hydrogen Forklifts to Batteries",
+    "summary": "<p>Amazon and Walmart could save approximately $335 million by replacing aging hydrogen forklift power systems with lithium iron phosphate batteries instead of buying another generation of fuel cells.",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/11/30/amazon-and-walmart-could-save-335-million-switching-hydrogen-forklifts-to-batteries/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-043",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "RE-Alliance — The Power of Friends",
+    "summary": "<p>RE-Alliance was set up to listen to the voices of the landowners hosting renewable energy projects and to advocate for fairness. Many of the communities hosting renewable energy projects in Austral",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/11/30/re-alliance-the-power-of-friends/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-044",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "trade_tariff"
+    ],
+    "impact": "neutral",
+    "title": "China’s Geely To Build Electric Vehicles At Ford Factory In Spain",
+    "summary": "<p>The European Union has not made it particularly compelling for Chinese companies to import pure electric vehicles and sell them there. The EU slapped big tariffs on such EVs. There have been a few ",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/11/29/chinas-geely-to-build-electric-vehicles-at-ford-factory-in-spain/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "gcl-2026-11-29-001",
     "date": "2026-11-29",
     "companies": [
@@ -946,6 +1750,42 @@
     ]
   },
   {
+    "id": "array-2026-11-27-036",
+    "date": "2026-11-27",
+    "companies": [
+      "array"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Array Technologies, Inc. (9AY.F) Seasonal returns chart - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRcHE3MlV1MC1iWTR5TExiZWtFN19WZjlUMGp5di1RUGFMQ0c0VEJwbmpXN1VMTzlsSUlQeFc0cjVBR1NmUGtJWFFsaDZPRE13eC1xMlhxd3BsbEUyZkFWbG13MA?oc=5\" target=\"_",
+    "sources": [
+      {
+        "name": "array",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBRcHE3MlV1MC1iWTR5TExiZWtFN19WZjlUMGp5di1RUGFMQ0c0VEJwbmpXN1VMTzlsSUlQeFc0cjVBR1NmUGtJWFFsaDZPRE13eC1xMlhxd3BsbEUyZkFWbG13MA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-037",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Cold chain and solar energy: industry interest in self-consumption and backup solutions is growing - Energía Estratégica",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUW1QOFlnWHk5YUlETHFzSDk2Y0JiQVdwNUZQaXc4Zld6RkREUFZ3cHh4cENlNmFMOXA4VmJyQVR4SFRjd25rVldQWXpBdEU3M1RfYlI3aGVLdHpIVlpqY0RaNzc5cDJpTnBjYnRRaX",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUW1QOFlnWHk5YUlETHFzSDk2Y0JiQVdwNUZQaXc4Zld6RkREUFZ3cHh4cENlNmFMOXA4VmJyQVR4SFRjd25rVldQWXpBdEU3M1RfYlI3aGVLdHpIVlpqY0RaNzc5cDJpTnBjYnRRaXAySFFPWnZZN0s0RVhiaFREaGJ2N2RpRUdOWXJhVkFFaGYyaUp3dGdFT0xtMWNxTEY3cG0wZXM1emZMemRGTEpneEgzVV9iSEYzanhReUFZTm1VbWJteFZjdFFwMFVlYUZwOXRoWmk3VTAwdExLb2MzajJ3M1hiNVk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "longi-2026-11-26-001",
     "date": "2026-11-26",
     "companies": [
@@ -1472,6 +2312,26 @@
       {
         "name": "google_news_solar",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ycklyeXRySVJjTmhXNEk4V0ZzaE9uc0xTWjc2eXJQVjdvNXh5VGJJaW4xUjk5WUhnTHAtVlI5YUx0N1hMY1djdmtPX0ZQVDFHbDBWWjRCcjk0cGxpVU4wejM5YXdfS0Z6LTN4eHJLQWk3UlpOdFJROQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sungrow-2026-11-26-030",
+    "date": "2026-11-26",
+    "companies": [
+      "sungrow"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sungrow Launches Powermatrix Pv-Storage System with Grid-Forming Capability in Middle East and Africa - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZEtMMDJwMzBDbkt0UHMwRS1va2dlalZaTElmczZqTzkyNlV3dUtnTlU3NmpkYTQ5T3JRZ0ZNVWdfTTVHbFBaWkNKdWtObklFNldFUjlaVG5vV1lxdUVoX0FCYjdRZmpBWW9DZ1dYVE",
+    "sources": [
+      {
+        "name": "sungrow",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZEtMMDJwMzBDbkt0UHMwRS1va2dlalZaTElmczZqTzkyNlV3dUtnTlU3NmpkYTQ5T3JRZ0ZNVWdfTTVHbFBaWkNKdWtObklFNldFUjlaVG5vV1lxdUVoX0FCYjdRZmpBWW9DZ1dYVEdOS0VzWnIwdWFBUmdvRjVwSi1UYXdGQ2tIbkR3Q3E2QUxEVTNYQ2FQcTh5aHRQcHhuaWpJT0N2N25yLVFSVXJpUXphZlJZVW9SS01pcmcycERVNDlhZDFjTmprbXRwaTNOZHpWZUNzek92SkhDSm9sdGVsNlZvVjMx?oc=5",
         "type": "rss"
       }
     ]

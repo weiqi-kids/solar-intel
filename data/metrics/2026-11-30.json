@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-30",
+  "total_events": 44,
+  "by_company": {
+    "longi": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "jinko": {
+      "count": 3,
+      "sentiment_avg": 0.17
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 42,
+      "sentiment_avg": 0.11
+    },
+    "trade_tariff": {
+      "count": 4,
+      "sentiment_avg": 0.5
+    },
+    "installation_demand": {
+      "count": 2,
+      "sentiment_avg": 0.75
+    },
+    "module_price": {
+      "count": 1,
+      "sentiment_avg": 1.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
