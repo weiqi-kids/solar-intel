@@ -1,0 +1,15 @@
+{
+  "total_raw": 424,
+  "dup_title": 188,
+  "no_date": 0,
+  "too_old": 147,
+  "gate1_fail": 41,
+  "gate2_fail": 4,
+  "passed": 44,
+  "gate2_samples": [
+    "Surprised By Daqo New Energy's 70% Slide? What Investors Missed - Yahoo Finance",
+    "Jinko Holdings Chairman Xiande Li Receives 2026 Sustainability Award from Nobel Sustainability Trust",
+    "Array Technologies, Inc. Stock 12‑Month Price Target Cut to $6.74, Implies 77% Upside - TradingView",
+    "97% of homeowners are interested in battery storage. Here’s what to do about it."
+  ]
+}
