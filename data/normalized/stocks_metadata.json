@@ -1,68 +1,68 @@
 {
   "xinyi_solar": {
     "earliest": "2013-12-12",
-    "latest": "2026-12-02",
-    "count": 3195,
+    "latest": "2026-12-03",
+    "count": 3196,
     "history_complete": true
   },
   "daqo": {
     "earliest": "2010-10-07",
-    "latest": "2026-12-01",
-    "count": 4062,
+    "latest": "2026-12-02",
+    "count": 4063,
     "history_complete": true
   },
   "tongwei": {
     "earliest": "2004-03-02",
-    "latest": "2026-12-02",
-    "count": 5560,
+    "latest": "2026-12-03",
+    "count": 5561,
     "history_complete": true
   },
   "gcl": {
     "earliest": "2007-11-13",
-    "latest": "2026-12-02",
-    "count": 4698,
+    "latest": "2026-12-03",
+    "count": 4699,
     "history_complete": true
   },
   "longi": {
     "earliest": "2012-04-11",
-    "latest": "2026-12-02",
-    "count": 3557,
+    "latest": "2026-12-03",
+    "count": 3558,
     "history_complete": true
   },
   "ja_solar": {
     "earliest": "2010-08-10",
-    "latest": "2026-12-02",
-    "count": 3959,
+    "latest": "2026-12-03",
+    "count": 3960,
     "history_complete": true
   },
   "trina": {
     "earliest": "2020-06-10",
-    "latest": "2026-12-02",
-    "count": 1572,
+    "latest": "2026-12-03",
+    "count": 1573,
     "history_complete": true
   },
   "canadian_solar": {
     "earliest": "2006-11-09",
-    "latest": "2026-12-01",
-    "count": 5045,
+    "latest": "2026-12-02",
+    "count": 5046,
     "history_complete": true
   },
   "first_solar": {
     "earliest": "2006-11-17",
-    "latest": "2026-12-01",
-    "count": 5039,
+    "latest": "2026-12-02",
+    "count": 5040,
     "history_complete": true
   },
   "jinko": {
     "earliest": "2010-05-14",
-    "latest": "2026-12-01",
-    "count": 4163,
+    "latest": "2026-12-02",
+    "count": 4164,
     "history_complete": true
   },
   "risen": {
     "earliest": "2010-09-02",
-    "latest": "2026-12-02",
-    "count": 3942,
+    "latest": "2026-12-03",
+    "count": 3943,
     "history_complete": true
   },
   "maxeon": {
@@ -73,50 +73,50 @@
   },
   "yuan_jing": {
     "earliest": "2014-09-19",
-    "latest": "2026-12-02",
-    "count": 2973,
+    "latest": "2026-12-03",
+    "count": 2974,
     "history_complete": true
   },
   "enphase": {
     "earliest": "2012-03-30",
-    "latest": "2026-12-01",
-    "count": 3689,
+    "latest": "2026-12-02",
+    "count": 3690,
     "history_complete": true
   },
   "solaredge": {
     "earliest": "2015-03-26",
-    "latest": "2026-12-01",
-    "count": 2939,
+    "latest": "2026-12-02",
+    "count": 2940,
     "history_complete": true
   },
   "array": {
     "earliest": "2020-10-15",
-    "latest": "2026-12-01",
-    "count": 1539,
+    "latest": "2026-12-02",
+    "count": 1540,
     "history_complete": true
   },
   "sungrow": {
     "earliest": "2011-11-02",
-    "latest": "2026-12-02",
-    "count": 3662,
+    "latest": "2026-12-03",
+    "count": 3663,
     "history_complete": true
   },
   "nextracker": {
     "earliest": "2023-02-09",
-    "latest": "2026-12-01",
-    "count": 956,
+    "latest": "2026-12-02",
+    "count": 957,
     "history_complete": true
   },
   "etf_tan": {
     "earliest": "2008-04-15",
-    "latest": "2026-12-01",
-    "count": 4688,
+    "latest": "2026-12-02",
+    "count": 4689,
     "history_complete": true
   },
   "etf_icln": {
     "earliest": "2008-06-25",
-    "latest": "2026-12-01",
-    "count": 4638,
+    "latest": "2026-12-02",
+    "count": 4639,
     "history_complete": true
   }
 }

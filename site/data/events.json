@@ -1,5 +1,260 @@
 [
   {
+    "id": "jinko-2026-12-03-001",
+    "date": "2026-12-03",
+    "companies": [
+      "jinko"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "A world first for the PV industry: JinkoSolar chairman Li Xiande recognised with Nobel Sustainability Award - PV Tech",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbGg4U2lpOHBXd01UZzJ6VUp1ZTc1NDBQZE45aC1mSFFwdGU1WkpfNzVBckNXNThnQ2tYYnYwM0F1bThreFA0b0g1Zm5mM01mU0YwblowQTc0S1dLd08wRndTZ1ZNU3V1bFQ4WVJ2aU",
+    "sources": [
+      {
+        "name": "jinko",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbGg4U2lpOHBXd01UZzJ6VUp1ZTc1NDBQZE45aC1mSFFwdGU1WkpfNzVBckNXNThnQ2tYYnYwM0F1bThreFA0b0g1Zm5mM01mU0YwblowQTc0S1dLd08wRndTZ1ZNU3V1bFQ4WVJ2aUQ2U19wWG9UdG4tend0M3VkTGJ0OXVtNVZ0VGxCNE8xZE45aVlkWFUtekRieWRVNjhRSTdIdC1RWkxHcEo0T0xVWnVGTW03VkZNLWlRenNRdzBOWm9Ybl9tV2J3WjFSbFpWZDdsWmowd01ELWZSNnREaWpB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-002",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Brazil could reach 92% renewable power generation by 2050",
+    "summary": "<p>A study by three Latin American research institutes projects that Brazil could install 305 GW of solar capacity and 101 GW of onshore wind by 2050, while stronger regional grid connections could re",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/03/brazil-could-reach-92-renewable-power-generation-by-2050/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-003",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TCL Solar unveils 810 W back-contact solar module with 26.1% efficiency",
+    "summary": "<p>The Chinese manufacturer has unveiled an 810 W back-contact solar module with a power conversion efficiency of 26.1% and a bifaciality factor of 80%. Based on 210 mm wafers, the panel is designed f",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/03/tcl-solar-unveils-810-w-back-contact-solar-module-with-26-1-efficiency/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-004",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Peru inaugurates 94.2 MW solar plant at 403.5 MW hybrid complex",
+    "summary": "<p>Orygen has commissioned the 94.22 MW Wayra Solar plant in Peru’s Ica region, completing a 403.52 MW wind and solar complex, with plans to add a 40 MW battery energy storage system (BESS).</p>\n<p>Th",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/03/peru-inaugurates-94-2-mw-solar-plant-at-403-5-mw-hybrid-complex/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-005",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Burden of proof",
+    "summary": "<p>A ‘Made in USA’ label indicates where a product was manufactured but not who owns the factory, whose technology it licenses, or where the materials were sourced. For battery energy storage systems ",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/03/burden-of-proof/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-006",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Gradient brings window heat pump with COP of 4.04 to residential market",
+    "summary": "<p>The US company's reversible air-source heat pump features a nominal heating capacity of 2.64 kW and a cooling capacity of 2.73 kW. The system uses R32 as the refrigerant and can operate in heating ",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/03/gradient-brings-window-heat-pump-with-cop-of-4-04-to-residential-market/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-007",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Zambia incentive boosts productive electricity use at rural mini-grids",
+    "summary": "<p>The first in a series of articles on mini-grid viability in rural Africa looks at how Zambia's Energy Demand Stimulation Incentive (ZEDSI) is encouraging productive electricity consumption through ",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/03/zambia-incentive-boosts-productive-electricity-use-at-rural-mini-grids/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-008",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Australia could unlock 14 GW of demand-side flexibility by 2035",
+    "summary": "<p>Vehicle-to-grid technologies, home batteries and electric vehicle charging are among 100 demand-side measures assessed for their resource potential across the National Electricity Market by the CSI",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/03/8000-mw-of-cost-effective-capacity-from-v2g-and-home-battery-tech-by-2035-report/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-009",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Automated hail stow limits solar module damage to less than 0.02% across 452 MW of US PV plants",
+    "summary": "<p>A case study shows how weather-triggered tracker stowing limited solar module damage and avoided insurance claims during a severe West Texas hail outbreak.</p>\n<p>The post <a href=\"https://www.pv-m",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/03/automated-hail-stow-keeps-solar-damage-under-0-02-across-452-mw-in-west-texas-project/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-010",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Brazilian grid operator offers simulator to measure PV curtailment",
+    "summary": "<p>Brazil’s grid operator has released an open-source tool to simulate solar and wind curtailment under different supply and demand scenarios. The software enables stakeholders to assess hourly and se",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/03/brazilian-grid-operator-offers-simulator-to-measure-pv-curtailment/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-011",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy - Science Daily",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1qSlU5NUQteFFuYm1vZkZDRlcwNjdtTTRab2k5d3FzU0sydzFiNGRPZHVQQ3ZKTDhrUUttbWdzTmJDWDFrMTVJekx1S3NrUDFRdk5Bb2J4TndNVHh6ZGJ1QlJTN0ZwcmhENnRRbmw0Yw",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qSlU5NUQteFFuYm1vZkZDRlcwNjdtTTRab2k5d3FzU0sydzFiNGRPZHVQQ3ZKTDhrUUttbWdzTmJDWDFrMTVJekx1S3NrUDFRdk5Bb2J4TndNVHh6ZGJ1QlJTN0ZwcmhENnRRbmw0Yw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-012",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Brazilian grid operator offers simulator to measure PV curtailment - pv magazine Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN1htVnE1M18wd1gtc2QtREVnaHVCM0ZhdGRXaUNUanVwcFdZTXpYVXMwMkdhOG5ScmxMN0pISDF3OWJISTdwTzh1aElDb05XeDJHeEFHZ0pVVlFDUlgtRFJmdnMwRDV1NGdab3NkVl",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN1htVnE1M18wd1gtc2QtREVnaHVCM0ZhdGRXaUNUanVwcFdZTXpYVXMwMkdhOG5ScmxMN0pISDF3OWJISTdwTzh1aElDb05XeDJHeEFHZ0pVVlFDUlgtRFJmdnMwRDV1NGdab3NkVl8xLUVYZlYwYWNwdl9ILTJrVjdxTTFXWXBZZ1lyTTBDT09TZjdWN1gxRFhTYmNfcUd0UFVYTjZRQ0VKdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-013",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Energy permitting reform could reshape the U.S. solar market, but with trade-offs",
+    "summary": "<p>The Bipartisan American Affordability and Jobs Act (BAAJA) has moved from a Senate proposal to a federal permitting overhaul with significant consequences for the U.S. solar industry. The House pas",
+    "sources": [
+      {
+        "name": "solar_power_world",
+        "url": "https://www.solarpowerworldonline.com/2026/12/energy-permitting-reform-could-reshape-the-u-s-solar-market-but-with-trade-offs/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-014",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hot Water, Done Right: Meet the 2026 Excellence in Advanced Water Heating Award Winners",
+    "summary": "<p>Heat pump water heaters (HPWHs) use 75% less energy than conventional water heaters, cutting energy use, long-term costs, and emissions while still meeting hot water needs. The Advanced Water Heati",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/02/hot-water-done-right-meet-the-2026-excellence-in-advanced-water-heating-award-winners/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-02-001",
     "date": "2026-12-02",
     "companies": [],
@@ -49,6 +304,267 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/01/sierra-club-reaction-as-flawed-baaja-passes-the-house-democrats-must-pass-meaningful-affordability-climate-and-clean-energy-legislation-and-hold-trump-accountable/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "xinyi_solar-2026-12-02-004",
+    "date": "2026-12-02",
+    "companies": [
+      "xinyi_solar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Xinyi Solar Holdings Ltd (13X.HM) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UMDREbHFpcVQwQzllbGRLNzloWmlLaHBUYjhkTzYtcHpIaVdaZG5idjFTRm50Ri12WjFlcGVpRnZRTS1Mam51Sm9ZVTdwdlZOc3JOTmdNdzc0bmtOZWZsVHl5Vjg?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "xinyi_solar",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UMDREbHFpcVQwQzllbGRLNzloWmlLaHBUYjhkTzYtcHpIaVdaZG5idjFTRm50Ri12WjFlcGVpRnZRTS1Mam51Sm9ZVTdwdlZOc3JOTmdNdzc0bmtOZWZsVHl5Vjg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jinko-2026-12-02-005",
+    "date": "2026-12-02",
+    "companies": [
+      "jinko"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "JinkoSolar chairman receives 2026 sustainability technology award - Solarbytes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUo4MzRhYUJBc3U5akx5WXhZRUotaVdJZmN0UUhoTkszTTA1bmJDZVBEcFNKcGRGdUpWS2x4dTZxa1NVWS01NVg0T291T0oxWnVZRU1jUWFvUTNUTmVUQTFRalhONWdQdHBfendlZD",
+    "sources": [
+      {
+        "name": "jinko",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUo4MzRhYUJBc3U5akx5WXhZRUotaVdJZmN0UUhoTkszTTA1bmJDZVBEcFNKcGRGdUpWS2x4dTZxa1NVWS01NVg0T291T0oxWnVZRU1jUWFvUTNUTmVUQTFRalhONWdQdHBfendlZDZDalg5VGdJc2JpLUJBaFgwa2h6dDg1RExhWU0xUFQ4UlROZkhVUWJYRnJ4Zzd6RjJidDY3cWNkM3hyWmRwbTZoMTRGcWdkSGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "array-2026-12-02-006",
+    "date": "2026-12-02",
+    "companies": [
+      "array"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Array Technologies (NASDAQ:ARRY) Penny Stock Drops 7%: What Investors Need to Understand About the Pending Shoals Deal - kalkine.ca",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUDdRRWJ1aHhIM0dZYkxtYkgxRTIwQ182SUxuX2kzQlBnTjZXTGludlFCY0hrWWdpM3dXUlp6ZmFxaDdzMlU5MkV3YVIwQi01U1ZyYmtnR0dYMDdXbGlMd2hTNzY4X0xUVXdKb1FsNX",
+    "sources": [
+      {
+        "name": "array",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUDdRRWJ1aHhIM0dZYkxtYkgxRTIwQ182SUxuX2kzQlBnTjZXTGludlFCY0hrWWdpM3dXUlp6ZmFxaDdzMlU5MkV3YVIwQi01U1ZyYmtnR0dYMDdXbGlMd2hTNzY4X0xUVXdKb1FsNXlZZHlCaTZkRGQ4azlDM2FtTUx3Ty1RSnA1MkRPbE1TOVZhTzBMZ01MaWJnZjlZS0dWOFNwMVVsdm92ZV9ZalVLVW9pemh2NVl1QW1xU3p2QjJINV9IT1ctUWdyeWJNVGZMOVo3MWVqUWhnbWg3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sungrow-2026-12-02-007",
+    "date": "2026-12-02",
+    "companies": [
+      "sungrow"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sungrow Faces $13.5m Penalty For Blocking Wholesalers - SolarQuotes",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPa1FZQnlVNUhsaTB1Qk8tRjVDY29WSG9QLTA2d1hjaXlwM2lWRmxtbnl1QzQza2xGeEkxc09tU2xxWlBnTG90VnFKOE5IVjNQWEg4X01PMVhjaGI0b1d1MXlPSGRYVGQ1ZlUxQUlMTl",
+    "sources": [
+      {
+        "name": "sungrow",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa1FZQnlVNUhsaTB1Qk8tRjVDY29WSG9QLTA2d1hjaXlwM2lWRmxtbnl1QzQza2xGeEkxc09tU2xxWlBnTG90VnFKOE5IVjNQWEg4X01PMVhjaGI0b1d1MXlPSGRYVGQ1ZlUxQUlMTlhwWlJqT005LUVWNXNtUDNCVDFSQWI?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-008",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Automated hail stow keeps solar damage under 0.02% across 452 MW in West Texas project",
+    "summary": "A case study shows how weather-triggered tracker stowing limited solar module damage and avoided insurance claims during a severe West Texas hail outbreak.",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/02/automated-hail-stow-keeps-solar-damage-under-0-02-across-452-mw-in-west-texas-project/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-009",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "IP risks that can undermine a deal",
+    "summary": "Solar and storage M&#38;A activity in 2026 is increasing the pressure on buyers and sellers to identify intellectual property risks before they delay or derail a transaction or undermine its value.",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/02/ip-risks-that-can-undermine-a-deal/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-010",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "module_price",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "U.S. module prices reach over $0.40 per watt after Section 232 rules as global oversupply hits 430 GW to 1,190 GW",
+    "summary": "A new Intertek CEA analysis details how Dec. 4 U.S. minimum import prices, 430 GW to 1,190 GW of global supply-demand gaps, and regional local-content rules are resetting solar module pricing through ",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/02/u-s-module-prices-reach-over-0-40-per-watt-after-section-232-rules-as-global-oversupply-hits-430-gw-to-1190-gw/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-011",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "RFP alert: New Hampshire seeks proposals for LMI community solar projects",
+    "summary": "Up to $500,000 will be awarded to ground mounted or rooftop projects that directly benefit at least five residential customers, where at least at least three are at or below 300% of the federal povert",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/02/rfp-alert-new-hampshire-seeks-proposals-for-lmi-community-solar-projects/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-012",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Can Building-Integrated Photovoltaics Power Our Cities? - AZoBuild",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hTVpvOFBxQTlYc1JUNkdXWEpteDNvREpEM0pvcmxhajJ3QnBHLWxsRmRpSlFrNUVoV3N4TFZ5YjBlMkVSQmV6NnIzU1hlbV9DbUpCR3JrVktPVUQyaXFic2hn?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hTVpvOFBxQTlYc1JUNkdXWEpteDNvREpEM0pvcmxhajJ3QnBHLWxsRmRpSlFrNUVoV3N4TFZ5YjBlMkVSQmV6NnIzU1hlbV9DbUpCR3JrVktPVUQyaXFic2hn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-013",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Norwegian researchers find transparent ice can still transmit sunlight to solar cells in winter climate chamber tests - Energies Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPWmppLXBzRWFiWVZYV3l0dW1yMDBSX1FJSTAwUVUyRHBnc1JKdG50TTJKeG8wNktGbjBiMTFjMmN6VmVPV2FtQS1vNVFrN3UwQ0ZSQVdIenhjUnA5VUV3Umt2cmY4VGZzMng2STg3cl",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWmppLXBzRWFiWVZYV3l0dW1yMDBSX1FJSTAwUVUyRHBnc1JKdG50TTJKeG8wNktGbjBiMTFjMmN6VmVPV2FtQS1vNVFrN3UwQ0ZSQVdIenhjUnA5VUV3Umt2cmY4VGZzMng2STg3clFsOVlmRHpKQWI3MHV3aElfMw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-014",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Pasadena Committee to Review New State Law Expanding Access to Plug-In Solar Power - Pasadena Now",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOcXZJVDBZaHBEbjZBbWRRbXN4U0pyanZicTkxX0pHVS0tTUdxVTdKOEV2aF9BQV9EV0NNUWJKQi1QYWtEZ2ppLVM1UXp5M0RKMTZRQ3JDNHFRSVZ6cFA4cG9xMk5Kc0FvYjRkalRCUE",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcXZJVDBZaHBEbjZBbWRRbXN4U0pyanZicTkxX0pHVS0tTUdxVTdKOEV2aF9BQV9EV0NNUWJKQi1QYWtEZ2ppLVM1UXp5M0RKMTZRQ3JDNHFRSVZ6cFA4cG9xMk5Kc0FvYjRkalRCUENqYm9FTEhOaWw3cF9qc3JuZk43eEJZakprWHVNVkVpVGt2ejYySzN5WWkyVjRiaXd4ZEE1REFTdFAwZWN5SEJQcA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-015",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Study shows how storage supports remote solar-diesel sites - pv magazine USA",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTdLeEFJV3dXaUlIdnd0ekQ0S3NWYkYzdkpNN3Zic04wM3NWbHhKcl9KUU9WZnI4bVc0RGRsUFpvNllocVRLOHAzbWwtUm5INWtSMlcxTUpHMG5CQXlnVmNCZFYxR0VDbGpIWE9oeG",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTdLeEFJV3dXaUlIdnd0ekQ0S3NWYkYzdkpNN3Zic04wM3NWbHhKcl9KUU9WZnI4bVc0RGRsUFpvNllocVRLOHAzbWwtUm5INWtSMlcxTUpHMG5CQXlnVmNCZFYxR0VDbGpIWE9oeG5SSnpfZm1EekJEdzUwTDRwVjFEc1g4UVMzNmVtTnFyeXEtT0ZYVEhEeGtYak9Makk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-016",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "OCI Energy: US policy uncertainty ‘equally painful’ as interconnection delays",
+    "summary": "Regulatory uncertainty from federal measures is proving just as damaging to the US solar and storage sector as interconnection delays, according to Sabah Bayatli, president of OCI Energy.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/oci-energy-us-policy-uncertainty-equally-painful-as-interconnection-delays/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-017",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "‘No compromise on safety’: Saft to supply 40MWh BESS for Europe’s Spaceport in French Guiana",
+    "summary": "TotalEnergies subsidiary Saft will supply an 18MW/40MWh battery energy storage system (BESS) for the Guiana Space Centre, Europe's Spaceport in Kourou, French Guiana.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/no-compromise-on-safety-saft-to-supply-40mwh-bess-for-europes-spaceport-in-french-guiana/",
         "type": "rss"
       }
     ]
@@ -768,6 +1284,26 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/01/op-ed-how-the-us-doe-is-laying-the-groundwork-for-southeast-asias-massive-undersea-grid/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tongwei-2026-12-01-040",
+    "date": "2026-12-01",
+    "companies": [
+      "tongwei"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tongwei Secures 846 MW Solar Module Supply Deal for Romania’s 1.36 GW Dama Solar Project - Energy Update",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNVEU3bUVqMjBIRFFPcE1KYUZrSHdOSXZZeGMyUXdtNlZLMS11TFl6Y2lTaENUMlVBWUpLN2lpanluM0p4dFRCWTdwQ3lpMzhSeDc5RVVWQm9SVGVqMHgtSzFNc05rdGxzRnVELUhtLV",
+    "sources": [
+      {
+        "name": "tongwei",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVEU3bUVqMjBIRFFPcE1KYUZrSHdOSXZZeGMyUXdtNlZLMS11TFl6Y2lTaENUMlVBWUpLN2lpanluM0p4dFRCWTdwQ3lpMzhSeDc5RVVWQm9SVGVqMHgtSzFNc05rdGxzRnVELUhtLVJ1SXNpV25mZGZpM0ZZMldJZHRXUzl0TDYya0FDYTNsRlpnVTh3LWtLVUFsLXlHSmpmUHdBeTJhSFRiOFozb09RcUpyRFhVSWd0bmg4eg?oc=5",
         "type": "rss"
       }
     ]
@@ -1608,6 +2144,24 @@
       {
         "name": "google_news_solar",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc196LUZ0SzRBOE83RjJFdEs5V2FvVDBOVjQyMzRIVXRFTUtHMWctWUpNdnhlaDFrbzRkTEVlaWw0WlhxZnhXRldELXFXUG1kMWFpV3U0ZG0wcEw5MlAzaFQ2Qy1yZTBUbUdfelZjOFF3bU8wcW5NV1hSTEdiRzZsbXhFNWhXVVk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-047",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Germany coalition set to extend small roof-top solar support by 5 years - Reuters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPeEYxcmo4TFRFMlFZM05Vd2lKeGFKVWNKRk05cmtpbXRMRUVzQ2ZJdGdPVjF6cXhCN254Uml5aFViZGxFb3FEemRpWVhGbjh6TkFtTmxtT0IzZC1IOGN3blZBN0NMZjQwQ1NnaFFLVU",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeEYxcmo4TFRFMlFZM05Vd2lKeGFKVWNKRk05cmtpbXRMRUVzQ2ZJdGdPVjF6cXhCN254Uml5aFViZGxFb3FEemRpWVhGbjh6TkFtTmxtT0IzZC1IOGN3blZBN0NMZjQwQ1NnaFFLVUhiQVVLa1pNOGZCeTJBbUdtSE16a3daS1NOd0ZxYWNjaUhBUnlsN196dHNGbEZzZ3o3RUNnUnlZa3FKRWRPV2dFeE5oX1pBZw?oc=5",
         "type": "rss"
       }
     ]
@@ -2590,6 +3144,25 @@
       {
         "name": "google_news_solar",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUW1QOFlnWHk5YUlETHFzSDk2Y0JiQVdwNUZQaXc4Zld6RkREUFZ3cHh4cENlNmFMOXA4VmJyQVR4SFRjd25rVldQWXpBdEU3M1RfYlI3aGVLdHpIVlpqY0RaNzc5cDJpTnBjYnRRaXAySFFPWnZZN0s0RVhiaFREaGJ2N2RpRUdOWXJhVkFFaGYyaUp3dGdFT0xtMWNxTEY3cG0wZXM1emZMemRGTEpneEgzVV9iSEYzanhReUFZTm1VbWJteFZjdFFwMFVlYUZwOXRoWmk3VTAwdExLb2MzajJ3M1hiNVk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-27-038",
+    "date": "2026-11-27",
+    "companies": [],
+    "topics": [
+      "trade_tariff",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Section 232 solar tariffs take effect December 4: Here’s what the industry needs to know - pv magazine USA",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNSDJxSzZZbHJGak1yY2NsMUNDSXRqN0NMeDQ3MUtOTWxTOUFmci15Nm1GejlScVFQQ3lReExIMGxROXl6eTVBUVFTV2wtUGR3eUlVSVZNSEV4NWx5OUdOVHR5bXBXNjNmZzBPdW9waF",
+    "sources": [
+      {
+        "name": "google_news_solar_trade",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSDJxSzZZbHJGak1yY2NsMUNDSXRqN0NMeDQ3MUtOTWxTOUFmci15Nm1GejlScVFQQ3lReExIMGxROXl6eTVBUVFTV2wtUGR3eUlVSVZNSEV4NWx5OUdOVHR5bXBXNjNmZzBPdW9waFRaVldWcUgwbUc3a0ZGeWhsZTAxdWtxczNneE85c3NrZVlBWjlHTDdpdndWOTVjdU9HejloX05xdUhFTXRuMHhPZjJYRW5hSmNDUGlVaFJVdGtqLV9K?oc=5",
         "type": "rss"
       }
     ]

@@ -1,0 +1,14 @@
+{
+  "total_raw": 424,
+  "dup_title": 191,
+  "no_date": 0,
+  "too_old": 154,
+  "gate1_fail": 45,
+  "gate2_fail": 3,
+  "passed": 31,
+  "gate2_samples": [
+    "US Congress passes sweeping federal energy permitting reform",
+    "Congress passes energy permitting reform and it’s (probably?) a good thing",
+    "97% of homeowners are interested in battery storage. Here’s what to do about it."
+  ]
+}
