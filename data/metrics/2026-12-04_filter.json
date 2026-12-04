@@ -1,0 +1,14 @@
+{
+  "total_raw": 423,
+  "dup_title": 204,
+  "no_date": 0,
+  "too_old": 126,
+  "gate1_fail": 42,
+  "gate2_fail": 3,
+  "passed": 48,
+  "gate2_samples": [
+    "Xinjiang Daqo New Energy Co.,Ltd. (688303.SS) Seasonal returns chart - Yahoo Finance UK",
+    "Enphase’s Texas home battery pilot offers $2,100 in bill credits",
+    "97% of homeowners are interested in battery storage. Here’s what to do about it."
+  ]
+}

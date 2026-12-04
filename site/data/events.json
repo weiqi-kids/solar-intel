@@ -1,5 +1,578 @@
 [
   {
+    "id": "unknown-2026-12-04-001",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Trump’s Chips, Solar Materials Policy Exposes Reshoring Struggle - Bloomberg.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkQ5YjVjeVl5Y21kUzJXRkR1b2VMME5kN2VjZ1NGV0EzNDZQVHQxdWl0Y3BBdFhDMEJXWDF6OXFpRDBiZzhLcVotNkZ1amY5TTZkRXFpQ1ZiSGpMbG1rMGl1MWtlQUFuNkV0dnBJZU",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkQ5YjVjeVl5Y21kUzJXRkR1b2VMME5kN2VjZ1NGV0EzNDZQVHQxdWl0Y3BBdFhDMEJXWDF6OXFpRDBiZzhLcVotNkZ1amY5TTZkRXFpQ1ZiSGpMbG1rMGl1MWtlQUFuNkV0dnBJZUFmTFY1UFNvaXozLWIySFZLU09mMkNvSFl1OS1LNjl5cmhjMVZGRkx3ekt1dU1WY0tBdHR2TFc5SlhmWkxDM3RoR2JTaWE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "longi-2026-12-04-002",
+    "date": "2026-12-04",
+    "companies": [
+      "longi"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "[SMM PV Flash] LONGi First Earns CDP \"Double A\" for Climate Change and Water Security - Shanghai Metals Market",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcDdHZm5TWFBkRlpBdWNtOGczMEVIVWgydy1uY1pocmw0alJZbEVjSlB5MTB0alBVdUFHZnlWT1pUNUNTYUNEd0wwRjdaLVRfaTBMVlhDdDZPQU9zV3NKbm5IMlpVYWtpcGlab19uel",
+    "sources": [
+      {
+        "name": "longi",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcDdHZm5TWFBkRlpBdWNtOGczMEVIVWgydy1uY1pocmw0alJZbEVjSlB5MTB0alBVdUFHZnlWT1pUNUNTYUNEd0wwRjdaLVRfaTBMVlhDdDZPQU9zV3NKbm5IMlpVYWtpcGlab19uelZoMUdJR2wtdW1hdFZmcVI0UnBUWU1jcXZkMUpsN0kxa3VVUVozVWpzbmRTNkV2bUVvRUV6ejFjY3l5NVlqM1FOeVZldGRYNFdBTTNfeTNiTnQwbF9nNkE1Y1NwVkpxbDhPSDdsQld0bHN6eEE5dWR2TnFpMnlqQnRiWlFkdA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jinko-2026-12-04-003",
+    "date": "2026-12-04",
+    "companies": [
+      "jinko"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "JinkoSolar Registers 35.24% TOPCon/Perovskite Tandem PV Cell Efficiency - SolarQuarter",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3lQUW5DWjZvenFTcldPN3hsSTY5Y3I1ZDdRVy1iaWNYSER5XzhVeGpTYzU3ZTc4bTVjUllmY0otU2hZc1ZEZVpHclV5TENrYzNPZzJnZHRkR08tWGVFMUJjU2Nla0x0OHZkcDdibn",
+    "sources": [
+      {
+        "name": "jinko",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3lQUW5DWjZvenFTcldPN3hsSTY5Y3I1ZDdRVy1iaWNYSER5XzhVeGpTYzU3ZTc4bTVjUllmY0otU2hZc1ZEZVpHclV5TENrYzNPZzJnZHRkR08tWGVFMUJjU2Nla0x0OHZkcDdibnFCQWl2NzdsakhFQXc4eTg0M3BYeWdnQWhMSDR2Q2FGZ0I3X0lfR01SOVJZc3RyTmtpYWxMak5kcWpQWFk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "array-2026-12-04-004",
+    "date": "2026-12-04",
+    "companies": [
+      "array"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "U.S. Utility-Scale Solar Tracker, Foundation and eBOS Market Forecast to Move From $6.4 Billion (2026) to $5.75 Billion by 2031, Profiling Nextpower, ARRAY Technologies, Shoals & 7 Other Key Players - Supply Chain Digital",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SMDRZVVgxUHJpeUVLa2RrdmpYZjdSeERidHp5VW9uYXJyRUpual81NjVXTGVpekk1WmRYbmZMdG4xWHVvdmNuV3ZDdkdTWThCVEVjLWpIOXk1Y092THlEa1pB?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "array",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SMDRZVVgxUHJpeUVLa2RrdmpYZjdSeERidHp5VW9uYXJyRUpual81NjVXTGVpekk1WmRYbmZMdG4xWHVvdmNuV3ZDdkdTWThCVEVjLWpIOXk1Y092THlEa1pB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-005",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "South Korea to fund grid storage and solar in 2027 climate budget",
+    "summary": "<p>The South Korean energy ministry says it will spend 15.8% more next year, with new money for transmission-side batteries, virtual transmission lines, factory-roof solar and 1,500 community solar vi",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/04/south-korea-to-fund-grid-storage-and-solar-in-2027-climate-budget/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-006",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
+    "summary": "<p>The project combines four-hour energy storage with grid-forming capabilities and an electrolyte leasing model to reduce upfront investment costs. </p>\n<p>The post <a href=\"https://www.pv-magazine.c",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-007",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chinese PV Industry Brief: Power giants advance 14.24 GW of solar module procurement",
+    "summary": "<p>CHN Energy has launched supplier prequalification for 6 GW of solar modules, while China Three Gorges and China Longyuan Power have shortlisted suppliers for 5.24 GW and 3 GW of modules, respective",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/04/chinese-pv-industry-brief-power-giants-advance-14-24-gw-of-solar-module-procurement/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-008",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The Hydrogen Stream: HydrogenPro files for bankruptcy",
+    "summary": "<p>In other news, Orica and HD Hydrogen have secured financing, and Azerbaijan could start exporting green hydrogen in 2036. Researchers have identified potential underground hydrogen storage capacity",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/04/the-hydrogen-stream-hydrogenpro-files-for-bankruptcy/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-009",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TotalEnergies closes purchase of Shell’s Dutch solar and wind parks",
+    "summary": "<p>TotalEnergies has taken over solar and wind assets in the Netherlands from Shell.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/04/totalenergies-closes-purchase-of-shells-dutch-solar",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/04/totalenergies-closes-purchase-of-shells-dutch-solar-and-wind-parks/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jinko-2026-12-04-010",
+    "date": "2026-12-04",
+    "companies": [
+      "jinko",
+      "ja_solar",
+      "longi",
+      "tongwei"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "JinkoSolar files patent suit against Tongwei, JA Solar takes legal action against Longi in Europe",
+    "summary": "<p>JinkoSolar and JA have initiated separate patent proceedings against Tongwei and Longi, respectively, at Europe’s Unified Patent Court (UPC), marking a renewed wave of intellectual property dispute",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/04/jinkosolar-files-patent-suit-against-tongwei-ja-solar-takes-legal-action-against-longi-in-europe/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-011",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Denmark increases solar subsidies for multi-storey residential buildings",
+    "summary": "<p>Denmark plans to allocate an additional DKK 20 million ($2.9 million) annually from 2027 to 2030 to support solar installations on multi-storey residential buildings.</p>\n<p>The post <a href=\"https",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/04/denmark-increases-solar-subsidies-for-multi-storey-residential-buildings/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-012",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Distributed solar gains traction in Bangladesh amid attractive incentives",
+    "summary": "<p>Government incentives and pressure from global apparel buyers are accelerating rooftop PV adoption in Bangladesh. Industry estimates put industrial rooftop solar capacity at more than 1 GW, with EP",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/04/distributed-solar-gains-traction-in-bangladesh-amid-attractive-incentives/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-013",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Researchers use historical cloud patterns to improve solar forecasting",
+    "summary": "<p>Research from Greece developed a new solar forecasting model that achieved 15% to 30% lower day-ahead forecasting errors than established approaches across 26 stations spanning polar, temperate, de",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/04/researchers-use-historical-cloud-patterns-to-improve-solar-forecasting/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-014",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "November irradiance rises in northern Europe as storms cloud the south",
+    "summary": "<p>In a new weekly update for <b>pv magazine</b>, Solcast, a DNV company, reports that November saw a sharp north–south divide in European solar irradiance, with clear skies driving levels 20–30% abov",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/04/november-irradiance-rises-in-northern-europe-as-storms-cloud-the-south/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-015",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Jupiter CEO Suvi Sharma talks Solarcycle merger and future plans",
+    "summary": "In a brief written interview, the recycling company’s CEO talks about how Jupiter will stay competitive in a crowded market, how the company plans to address the coming wave of new end-of-life energy ",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/04/jupiter-ceo-suvi-sharma-talks-solarcycle-merger-and-future-plans/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-016",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "New Jersey, New York and Oregon lead Q3 2026 community solar growth",
+    "summary": "Exploring analysis of two growing community solar programs as New Jersey expands to 3,250 MW and Oregon adds 50 MW.",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/04/new-jersey-new-york-and-oregon-lead-q3-2026-community-solar-growth/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "array-2026-12-04-017",
+    "date": "2026-12-04",
+    "companies": [
+      "array"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Voltage Energy unveils deployable microgrid with 64 kW of solar, 224 kWh of storage",
+    "summary": "Voltage Energy has developed a hybrid microgrid system combining foldable solar arrays, lithium iron phosphate battery storage and diesel backup. The company claims the system can be deployed within 2",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/04/voltage-energy-unveils-deployable-microgrid-with-64-kw-of-solar-224-kwh-of-storage/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-018",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "MRCool launches inverter-driven heat pumps for commercial, residential retrofits",
+    "summary": "The U.S. manufacturer has unveiled a series of packaged terminal heat pumps with capacities ranging from 2.6 kW to 4.4 kW and coefficients of performance of up to 4.0. The systems use R32 refrigerant ",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/04/mrcool-launches-inverter-driven-heat-pumps-for-commercial-residential-retrofits/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-019",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Zelestra closes financing for 500 MW of Meta-backed Texas solar",
+    "summary": "The funding represents Zelestra’s fifth major project financing close of 2026, and the installation in question add to the company's approximately 1.4 GW of PPAs with Meta. ",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/04/zelestra-closes-financing-for-500-mw-of-meta-backed-texas-solar/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-020",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Solar set to overtake coal in 2034 and gas in 2035, say analysts",
+    "summary": "Global solar generation could double by 2032 and overtake coal and gas by 2035, with grids and electrification accounting for more than half of up to $189 trillion in transition investment to 2060, sa",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/04/solar-set-to-overtake-coal-in-2034-and-gas-in-2035-say-analysts/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-021",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "trade_tariff"
+    ],
+    "impact": "negative",
+    "title": "This luxury brand could be making a sudden US exit",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/10/Volkswagen-EV-recall-Audi-1.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">T",
+    "sources": [
+      {
+        "name": "electrek_solar",
+        "url": "https://electrek.co/2026/12/04/luxury-brand-sudden-us-exit/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-022",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "A better, cheaper power grid is yours for the taking - Vox",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPb25KYW96T2E0SERGUWY2R1d1WXlIMlQtNEZFOEw0OUpFSy1HVENLekJVZEpUZTVSNHlpRW1sSTM3Tm94OHprSEFVUzBYNy12ekZadEhRUE1rcHRiNEp2OVR1c0oxcDhxdk9qWGUzWG",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb25KYW96T2E0SERGUWY2R1d1WXlIMlQtNEZFOEw0OUpFSy1HVENLekJVZEpUZTVSNHlpRW1sSTM3Tm94OHprSEFVUzBYNy12ekZadEhRUE1rcHRiNEp2OVR1c0oxcDhxdk9qWGUzWG5qcXJvT21XRFY3UmRGdWQ4clNUVG5JOXdzak15SWZxb1M?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-023",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tracked robots remove fresh snow from solar panels in China’s Sichuan mountains before ice forms - Energies Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5kOWtnMmxMLWpEd05lejR4RXJTTFktTVdTYTViZ1JPVURmamV1MDJWUE9HT21zZDlwQnVFaWE3SlpHdG5tdDJIbkU3X21mUVVlRjVSZ2RLWDl0VmhHYUxDdHRvZVBHUHp2ZW5j?oc=5\"",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kOWtnMmxMLWpEd05lejR4RXJTTFktTVdTYTViZ1JPVURmamV1MDJWUE9HT21zZDlwQnVFaWE3SlpHdG5tdDJIbkU3X21mUVVlRjVSZ2RLWDl0VmhHYUxDdHRvZVBHUHp2ZW5j?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-024",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory",
+    "summary": "US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-025",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "trade_tariff"
+    ],
+    "impact": "negative",
+    "title": "Tariffs, FEOC and interconnection delays compound for US BESS developers, says OCI Energy president",
+    "summary": "Energy-Storage.news Premium hears from Sabah Bayatli, president of OCI Energy, at RE+ 2026, on interconnection delays, tax credits, and data centres.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/tariffs-feoc-and-interconnection-delays-compound-for-us-bess-developers-says-oci-energy-president/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-026",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030",
+    "summary": "The Philippines now has its “first comprehensive rules” for energy storage in the electric power industry, governing licensing, connection, remuneration and operation.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/philippines-regulator-sets-comprehensive-rules-for-energy-storage-as-nation-targets-65gwh-of-deployments-by-2030/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-027",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears",
+    "summary": "An industry panel at an event in Shanghai this week agreed solid-state transformer (SST) technology is already moving from the technical validation stage to early adoption in data centre power systems",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/ai-data-centre-boom-fuels-interest-in-emerging-solid-state-transformer-technologies-bnef-panel-hears/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-028",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Solar Power Boom Hits Deep Red State, Even Before BAAJA",
+    "summary": "<p>The politically conservative state of Missouri illustrates how solar power has already flexed its muscles, even before the new BAAJA permitting reform bill was signed into law.</p>\n<p>The post <a h",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/04/solar-power-missouri-baaja-energy-storage-ameren/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-029",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "From Solar EBOS to Rapidly Deployable Power: Voltage Energy Addresses Evolving Infrastructure Challenges",
+    "summary": "<p>After debuting three new solutions at RE+ 2026, Voltage Energy is expanding its power solutions portfolio to help customers deploy power faster, simplify electrical infrastructure, and improve proj",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/from-solar-ebos-to-rapidly-deployable-power-voltage-energy-addresses-evolving-infrastructure-challenges/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-030",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "The Solstice Project Expands Access to Zero-Cost Solar Energy for Local Homeowners",
+    "summary": "<p>With utility rates continuing to rise, finding reliable ways to lower household expenses is more important than ever. Through The Solstice Project, powered by All Energy Solar, qualified local home",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/the-solstice-project-expands-access-to-zero-cost-solar-energy-for-local-homeowners/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-031",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Artisanal PV Imagines Solar Carport Configuration for Apocalypse Bunker",
+    "summary": "<p>In the past few weeks, the United States has witnessed a staggering coincidence of technology disruptions, a nationwide FAA Ground Stop, and outages at the NSA, Apple, JP Morgan Chase, and Microsof",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/artisanal-pv-imagines-solar-carport-configuration-for-apocalypse-bunker/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "jinko-2026-12-03-001",
     "date": "2026-12-03",
     "companies": [
@@ -250,6 +823,252 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/02/hot-water-done-right-meet-the-2026-excellence-in-advanced-water-heating-award-winners/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "xinyi_solar-2026-12-03-015",
+    "date": "2026-12-03",
+    "companies": [
+      "xinyi_solar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Xinyi Solar Holdings Limited (13X0.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fM2MwN18yUGQwUVZWRk1TMXhpMlJtN1JhOVRnZFJHdndXc2ZMRko2R3FnU1psZnNHRjYtOFNSa3M1MmNZZW1LU3JSdEtCTXBBYTdvRHJ3OFVCQ2h6U1JyekNKZGk?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "xinyi_solar",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fM2MwN18yUGQwUVZWRk1TMXhpMlJtN1JhOVRnZFJHdndXc2ZMRko2R3FnU1psZnNHRjYtOFNSa3M1MmNZZW1LU3JSdEtCTXBBYTdvRHJ3OFVCQ2h6U1JyekNKZGk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jinko-2026-12-03-016",
+    "date": "2026-12-03",
+    "companies": [
+      "jinko"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China Solar PV News Snippets: NST Awards JinkoSolar Chairman Xiande Li & More - TaiyangNews",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxORmZqVXd6Q2ZkNElMVmx5dTFZTTNna2VfVE1UdWJ4cThDeVJfYnYyWWhFQU0xY096TjkwMVlheHk4dWJucDNncHhlX1RpRGtVVjllVko4RU9IY2RFaGU2UjBaVWhrcEl6QjdBOFpVUz",
+    "sources": [
+      {
+        "name": "jinko",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORmZqVXd6Q2ZkNElMVmx5dTFZTTNna2VfVE1UdWJ4cThDeVJfYnYyWWhFQU0xY096TjkwMVlheHk4dWJucDNncHhlX1RpRGtVVjllVko4RU9IY2RFaGU2UjBaVWhrcEl6QjdBOFpVUzNLcWUxQmwxaEdLdXBaQVFrMjBaZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-017",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Solar manufacturing leads nearly $3 billion in new U.S. clean energy investments",
+    "summary": "E2’s latest Clean Economy Works tracker identified 15 new manufacturing projects representing $2.95 billion in investments and more than 2,500 anticipated jobs in October. Solar manufacturers continue",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/03/solar-manufacturing-leads-nearly-3-billion-in-new-u-s-clean-energy-investments/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "enphase-2026-12-03-018",
+    "date": "2026-12-03",
+    "companies": [
+      "enphase"
+    ],
+    "topics": [
+      "trade_tariff"
+    ],
+    "impact": "neutral",
+    "title": "Enphase partners with Vistra to bring VPP-backed battery ownership program to Texas homeowners",
+    "summary": "The pilot program will see TXU offering a new retail rate plan for Enphase battery owners, with a program-specific tariff, $35 in monthly credits for each battery a homeowner enrolls in the program an",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/03/enphase-partners-with-vistra-to-bring-vpp-backed-battery-ownership-program-to-texas-homeowners/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-019",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Q&A: Solar Cell Expert Explains the Science Behind Cheaper, Efficient Solar Energy | Newswise - Newswise",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNOURDSDE2ci1SUE1EeEQ0NldiZ2N6ejdVTzdSWlNTUTVubmRlMzR3dUhLNEE4VXpUeFV3a1l6OU51OHJrZWhHM0RSOHVQdllwRVQzZHY1SHp1aWVJY1VzQ1MybnZaQUNHUUtQVEt3Zn",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOURDSDE2ci1SUE1EeEQ0NldiZ2N6ejdVTzdSWlNTUTVubmRlMzR3dUhLNEE4VXpUeFV3a1l6OU51OHJrZWhHM0RSOHVQdllwRVQzZHY1SHp1aWVJY1VzQ1MybnZaQUNHUUtQVEt3ZnRXdUFyMzRfLTBJTmstTXprSGE4UEhtbGJxRERVM1ZtMWNneXZ3Q1pUcklVb2RlSE1rdldHS0lXNVRrT2F5Z0F3Um5nRdIBswFBVV95cUxNOURDSDE2ci1SUE1EeEQ0NldiZ2N6ejdVTzdSWlNTUTVubmRlMzR3dUhLNEE4VXpUeFV3a1l6OU51OHJrZWhHM0RSOHVQdllwRVQzZHY1SHp1aWVJY1VzQ1MybnZaQUNHUUtQVEt3ZnRXdUFyMzRfLTBJTmstTXprSGE4UEhtbGJxRERVM1ZtMWNneXZ3Q1pUcklVb2RlSE1rdldHS0lXNVRrT2F5Z0F3Um5nRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-020",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Solar panels will be installed on Coronado Public Library in 2028 - The Coronado News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOUEtIUGx2YU0zSW9vb2hTempIMkVxTG1YU1VhNk1yNDNkMW83VVRhMnIzMDA5Vjh4eWVNbVlOVTBQWURUZXlKakZmR3lTbmoxWi05M0g0SFg1MnNhYV9ucmhMZlJGRTBzTkNXdWdTMG",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUEtIUGx2YU0zSW9vb2hTempIMkVxTG1YU1VhNk1yNDNkMW83VVRhMnIzMDA5Vjh4eWVNbVlOVTBQWURUZXlKakZmR3lTbmoxWi05M0g0SFg1MnNhYV9ucmhMZlJGRTBzTkNXdWdTMGRtZjlvYm41Z1V0QzVfSDFTS0o4eWNjR2tIS3FmSkxMSXdiWHlGR3hWdnloTFFIYi1GeDUwRw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "canadian_solar-2026-12-03-021",
+    "date": "2026-12-03",
+    "companies": [
+      "canadian_solar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Canadian Solar loses $321 million after impairment charges in the United States - energynews.pro",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOUXNERi1vdGVkaUVSWXVZRHlJc0lodklQNUctUEJqRDdLdlJvSkVqeXpLcktIMVlNN3hJd2ZUSUJkUW9fdWhvWm9wT0psdW1fZDNTWm9VeFl5NFBsbHJRcmIyczFhM2Foa3otNnQ3WW",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUXNERi1vdGVkaUVSWXVZRHlJc0lodklQNUctUEJqRDdLdlJvSkVqeXpLcktIMVlNN3hJd2ZUSUJkUW9fdWhvWm9wT0psdW1fZDNTWm9VeFl5NFBsbHJRcmIyczFhM2Foa3otNnQ3WWd3TDJxWkJPY3ZGaFRLYjFuSlJwdnNoVndQZ0xHS0lfdUQzQ2NfOWpZYW9hVHRBZGJPMTNkREdxUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "array-2026-12-03-022",
+    "date": "2026-12-03",
+    "companies": [
+      "array"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Water-Cooled PV/T Panels Trail Modeled Solar Arrays Across Three Outdoor Seasons - Bioengineer.org",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN1RuQ0dEdFhKYkMxMmVBbWg2WHB1S3RuMW55QUZMMGJBRlBCc1h5REkwRlREa25BUXgycnZQLVh5TzN0ZkRYYmdfQ3hOb3lzbzgyQ3BLRmtnSW82S0VoemdPS1hVZGNlWTRMYkwyeT",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN1RuQ0dEdFhKYkMxMmVBbWg2WHB1S3RuMW55QUZMMGJBRlBCc1h5REkwRlREa25BUXgycnZQLVh5TzN0ZkRYYmdfQ3hOb3lzbzgyQ3BLRmtnSW82S0VoemdPS1hVZGNlWTRMYkwyeTZ4Ri1UVURPdHpwU050OV9adGZOdFhUVWxCaGRnNFl0bWJvM3lEWExZVm1QM05QM2dnUk1DLTZZQ3M?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-023",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Active Surfaces raises $8 million for its ultralight solar modules - energynews.pro",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOTU56Tldudk5LRnhfamRaMUU2TklQSndqN1FSQmRFdTFDSUpxUnk4akRYMUpOc0x5b2RfVmhaazhaRXA4UGFqUVU2a0FsamZXanRvbHY5ak9hWm5DWjdSZWV1emJjWjlNNGl2eUNnUG",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTU56Tldudk5LRnhfamRaMUU2TklQSndqN1FSQmRFdTFDSUpxUnk4akRYMUpOc0x5b2RfVmhaazhaRXA4UGFqUVU2a0FsamZXanRvbHY5ak9hWm5DWjdSZWV1emJjWjlNNGl2eUNnUGxib0V4X0V0N0l5NkEwZ2FNWHB3NFpKb0FISldsUnBURnkyczJORlE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "enphase-2026-12-03-024",
+    "date": "2026-12-03",
+    "companies": [
+      "enphase"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition",
+    "summary": "In this US news roundup, Enphase Energy and Vistra; FranklinWH and MMWEC; EVO Power USA; and Ormat Technologies and Atlantica are advancing BESS deployment across the country.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-025",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application",
+    "summary": "Verse, an energy intelligence platform focused on power provisioning for AI infrastructure, has reported dispatching a battery energy storage system (BESS) in response to a grid signal sent over NVIDI",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-026",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "grid_parity"
+    ],
+    "impact": "negative",
+    "title": "5 Things to Know About the Bipartisan American Affordability & Jobs Act of 2026",
+    "summary": "<p>American families and businesses are feeling the pressure of rising electricity costs, while demand for power continues to grow. Meeting that demand will require building more energy infrastructure",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/5-things-to-know-about-the-bipartisan-american-affordability-jobs-act-of-2026/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-027",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What Could Possibly Go Wrong When Everyone Charges Every EV, Everywhere, All At Once?",
+    "summary": "<p>GM is adding to its roster of grid services through an EV charging program managed by the US startup WeaveGrid, aimed at avoiding excess stress when grids are saturated with EVs.</p>\n<p>The post <a",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/03/more-ev-charging-avoids-grid-stress-gm-gridweave/",
         "type": "rss"
       }
     ]
@@ -565,6 +1384,44 @@
       {
         "name": "energy_storage_news",
         "url": "https://www.energy-storage.news/no-compromise-on-safety-saft-to-supply-40mwh-bess-for-europes-spaceport-in-french-guiana/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-02-018",
+    "date": "2026-12-02",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "GCL Technology Holdings Ltd (3GY.HM) cash flow - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WMnBzaEFoUURvaTcwd3phU3BlNmxST01JMzNkOUE5WjRjUTF3b0ZZTXpGT3dMendjaVNrSlJiRjFuOEM3ODlVWFptb2gwdHF5NzdHU3N5a3lkR29ITE5PY2Fn?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WMnBzaEFoUURvaTcwd3phU3BlNmxST01JMzNkOUE5WjRjUTF3b0ZZTXpGT3dMendjaVNrSlJiRjFuOEM3ODlVWFptb2gwdHF5NzdHU3N5a3lkR29ITE5PY2Fn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-02-019",
+    "date": "2026-12-02",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Heard That Solar And Wind Farms Never Pay Back Their Embedded Energy? Three Ways To Know The Truth - IFLScience",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPcUhoU2pJQlZpWlNrYmd6T2pJTlRKVTZwcHpkN09BRXZyTmZaemlFTkJFbUlfX0RQdFN6ZE9VNVNEUmtmNHhLRm5YaUM4QmlRX2hGcl94V29fSVcxZzFfUDdMbUpFd3d5Ti1wdVFTcm",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcUhoU2pJQlZpWlNrYmd6T2pJTlRKVTZwcHpkN09BRXZyTmZaemlFTkJFbUlfX0RQdFN6ZE9VNVNEUmtmNHhLRm5YaUM4QmlRX2hGcl94V29fSVcxZzFfUDdMbUpFd3d5Ti1wdVFTcmItem9wVnN1ME92cV8zeXZ6bW1oNmxOcVhYdG5qaWZhVHdnUUZ4YjVmczlLUlJOV05GVkUwZ0VEUldZMXN1QnBTZ2tYbm5XaXlJN1BSd3lweklxYi11TmtPa2R3?oc=5",
         "type": "rss"
       }
     ]
@@ -1304,6 +2161,26 @@
       {
         "name": "tongwei",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVEU3bUVqMjBIRFFPcE1KYUZrSHdOSXZZeGMyUXdtNlZLMS11TFl6Y2lTaENUMlVBWUpLN2lpanluM0p4dFRCWTdwQ3lpMzhSeDc5RVVWQm9SVGVqMHgtSzFNc05rdGxzRnVELUhtLVJ1SXNpV25mZGZpM0ZZMldJZHRXUzl0TDYya0FDYTNsRlpnVTh3LWtLVUFsLXlHSmpmUHdBeTJhSFRiOFozb09RcUpyRFhVSWd0bmg4eg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "daqo-2026-12-01-041",
+    "date": "2026-12-01",
+    "companies": [
+      "daqo"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Price to book forward of Daqo New Energy Corp Sponsored ADR – MUN:5DQ2 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPYmJsNGFodVJWT3lLbm80OWIyMUtiUmpWdWxKT0ctbzZTUzZpdkpXWDM3MFZqbEFrdVZNX19jVThZYTYzdjB1NnR4ZThvZmxpVjJhZlRzLVQ0NksxLVVzMVdwbW1hSGloWkp4THlZbD",
+    "sources": [
+      {
+        "name": "daqo",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYmJsNGFodVJWT3lLbm80OWIyMUtiUmpWdWxKT0ctbzZTUzZpdkpXWDM3MFZqbEFrdVZNX19jVThZYTYzdjB1NnR4ZThvZmxpVjJhZlRzLVQ0NksxLVVzMVdwbW1hSGloWkp4THlZbDdrVDM3SE5oNTdBUW1lWHVJNkF3TDV6ckliWlp2Q0lZZGZlRFNBUEtMZw?oc=5",
         "type": "rss"
       }
     ]
@@ -2162,6 +3039,26 @@
       {
         "name": "google_news_solar",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeEYxcmo4TFRFMlFZM05Vd2lKeGFKVWNKRk05cmtpbXRMRUVzQ2ZJdGdPVjF6cXhCN254Uml5aFViZGxFb3FEemRpWVhGbjh6TkFtTmxtT0IzZC1IOGN3blZBN0NMZjQwQ1NnaFFLVUhiQVVLa1pNOGZCeTJBbUdtSE16a3daS1NOd0ZxYWNjaUhBUnlsN196dHNGbEZzZ3o3RUNnUnlZa3FKRWRPV2dFeE5oX1pBZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-11-30-048",
+    "date": "2026-11-30",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "GCL Technology Holdings Ltd (3GY.HA) stock price, news, quote and history - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KTDJudFV6Y0dCUENfTDF2czhxTEk1NGw5R1VTVTNGZDROM3ZpUjRPNWNqXzJYeGtDMDFaOXIwbWl5Ny1YZjVVVjZVVVFSaDgzYzJFRA?oc=5\" target=\"_blank\">GCL Technolog",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KTDJudFV6Y0dCUENfTDF2czhxTEk1NGw5R1VTVTNGZDROM3ZpUjRPNWNqXzJYeGtDMDFaOXIwbWl5Ny1YZjVVVjZVVVFSaDgzYzJFRA?oc=5",
         "type": "rss"
       }
     ]
