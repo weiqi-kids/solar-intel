@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-05",
+  "date_range": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "generated_at": "2026-12-05T16:40:48.885341Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "jinko-2026-12-04-010",
+      "date": "2026-12-04",
+      "title": "JinkoSolar files patent suit against Tongwei, JA Solar takes legal action against Longi in Europe",
+      "importance_score": 0.7
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "ja_solar",
+      "company_b": "jinko",
+      "co_mention_count": 3,
+      "rank": 2
+    },
+    {
+      "type": "emerging_relation",
+      "company_a": "jinko",
+      "company_b": "longi",
+      "co_mention_count": 3,
+      "rank": 3
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 103,
+      "last_week": 163,
+      "week_over_week_change": "-37%",
+      "sentiment_this_week": 0.07
+    },
+    "trade_tariff": {
+      "this_week": 7,
+      "last_week": 2,
+      "week_over_week_change": "+250%",
+      "sentiment_this_week": 0.0
+    },
+    "installation_demand": {
+      "this_week": 7,
+      "last_week": 11,
+      "week_over_week_change": "-36%",
+      "sentiment_this_week": 0.14
+    },
+    "module_price": {
+      "this_week": 2,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.75
+    }
+  },
+  "company_7d_summary": {
+    "gcl": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "array": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "longi": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "jinko": {
+      "event_count": 6,
+      "sentiment_avg": 0.09,
+      "rank": 1
+    },
+    "ja_solar": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "tongwei": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "daqo": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 193,
+        "last": 212,
+        "change_pct": -9.0
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-29",
+      "event_count": 4,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 48,
+      "sentiment_avg": 0.09
+    },
+    {
+      "date": "2026-12-01",
+      "event_count": 41,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-02",
+      "event_count": 21,
+      "sentiment_avg": -0.02
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 27,
+      "sentiment_avg": -0.02
+    },
+    {
+      "date": "2026-12-04",
+      "event_count": 39,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2026-12-05",
+      "event_count": 13,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-29 ~ 2026-12-05）共 193 則事件，重點為「JinkoSolar files patent suit against Tongwei, J...」。太陽能產業通用、貿易關稅、裝機需求為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "Array Technologies",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "隆基綠能",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "晶科能源",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

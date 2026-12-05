@@ -1,5 +1,243 @@
 [
   {
+    "id": "daqo-2026-12-05-001",
+    "date": "2026-12-05",
+    "companies": [
+      "daqo"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Daqo New Energy Corp. (5DQ2.F) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE51R3JhRnR0YjJqS0ZCakFRTWVMT3E0ZlA5UGdXTlo1M0FZcVlKdzk3cEx2Rnh1Z216bDgxbVNfNkk2TG1nSi0yU2gxYnRDS3p0eF9ueEJmb2toWS1CZ0p1QjV6NE4?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "daqo",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51R3JhRnR0YjJqS0ZCakFRTWVMT3E0ZlA5UGdXTlo1M0FZcVlKdzk3cEx2Rnh1Z216bDgxbVNfNkk2TG1nSi0yU2gxYnRDS3p0eF9ueEJmb2toWS1CZ0p1QjV6NE4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-002",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "‘Standalone PV is pretty much dead in Germany’",
+    "summary": "<p>Industry experts speaking at <b>pv magazine Week Europe 2026</b> warned that falling solar capture prices, rising financing costs and regulatory uncertainty are fundamentally reshaping Europe’s PV ",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-003",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "‘We can prevent a solar Chernobyl’",
+    "summary": "<p>Cybersecurity experts speaking at <b>pv magazine Week Europe 2026</b> warned that AI-driven cyberattacks, ransomware and geopolitical tensions could increasingly threaten solar assets in 2027. They",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/05/we-can-prevent-a-solar-chernobyl/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-004",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
+    "summary": "<p>Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany’s record day-ahead price to €660 ($715)/MWh during a period of low wind generation, highlighting the role of short-d",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-005",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chile to supply Japan with synthetic gasoline produced from green hydrogen",
+    "summary": "<p>HIF Chile and Idemitsu Kosan have signed an agreement to supply synthetic gasoline produced at the Haru Oni demonstration plant in Chile’s Magallanes region. The facility features a 1.2 MW electrol",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-006",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "trade_tariff",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "France seeks to terminate feed-in tariff contracts for 3.7 GW of solar",
+    "summary": "<p>The French government plans to prematurely terminate 20-year solar feed-in tariff contracts awarded under its 2006 and 2010 incentive schemes. The measure could affect 225,000 PV installations, inc",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-007",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "French-Irish interconnector reaches milestone as converter station goes online",
+    "summary": "<p>The 700 MW Celtic Interconnector project is targeting full commercial operations in Q4 2028 when it will provide enough power for 450,000 homes.</p>\n<p>The post <a href=\"https://www.pv-magazine.com",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/05/french-irish-interconnector-reaches-milestone-as-converter-station-goes-online/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-008",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "module_price",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Emerging solar markets are being built from the rooftop down",
+    "summary": "<p>In its latest column for <b>pv magazine</b>, Becquerel Institute examines the growth of emerging solar markets across Asia, Africa, the Middle East and small island states, highlighting gaps in off",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/05/emerging-solar-markets-are-being-built-from-the-rooftop-down/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-009",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "New platform to predict prices and optimize BESS systems",
+    "summary": "<p>New Greening presents Enflexa, a platform specializing in price forecasting, BESS optimization, and access to electricity markets. The tool will be offered as a service to third parties and is desi",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/05/new-platform-to-predict-prices-and-optimize-bess-systems/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-010",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Putting two and two together",
+    "summary": "<p>Every major PV manufacturer has invested in perovskite tandems in one form or another, and while the technology is widely seen as having a role to play in the future of PV, widespread commercial ap",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/05/putting-two-and-two-together/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-011",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Solar panel recycling plant to take shape in central Vietnam - Theinvestor",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOWkdJVkR5eHYtNEhxUUZ0N2toY0FZSk0wem5QemRBZ24yOGtXRW91ZFVRSHdsa2VncnplVnRXR2dfakZ5ZXVRbFY3TzRjeVBxOU1UZUVJWFZoSEg5Z0pfX0pJdDZ5ajYySVNoMk5xdG",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWkdJVkR5eHYtNEhxUUZ0N2toY0FZSk0wem5QemRBZ24yOGtXRW91ZFVRSHdsa2VncnplVnRXR2dfakZ5ZXVRbFY3TzRjeVBxOU1UZUVJWFZoSEg5Z0pfX0pJdDZ5ajYySVNoMk5xdGcyT2R0bFZUeW1HeUxSMEloRTBzU0xrbVRKSTFsMHdFYmRZUW1RR3M3R3FnUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-012",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "New photovoltaic system to be installed at Kapalama Hale - Hawaii News Now",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQVEZObHpZUTMwUXdjaE1WV3hZNl8xTFNqQTJOQmdWajJKa3dGZGd3VWRudkMwMkFEMnVyQWFyZ2ZoY0V2dS1Ic2lqQzhHVV9WRFQzSFBIOEZ5ZEZIV3dIc3FKNENZc1l1WTlHQi1MU2",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVEZObHpZUTMwUXdjaE1WV3hZNl8xTFNqQTJOQmdWajJKa3dGZGd3VWRudkMwMkFEMnVyQWFyZ2ZoY0V2dS1Ic2lqQzhHVV9WRFQzSFBIOEZ5ZEZIV3dIc3FKNENZc1l1WTlHQi1MU2FNV1phU2lVdU1fSDJjREVqRnpWQlZKUVN5MTRVXzRURFlFdXZHYVZN0gGrAUFVX3lxTE82LXdHbVZzd25ISFk2c1dHWkRGTW92S091emExanlad0h3RzN5NmJMQTJIcWd5djA0WVNzY2w3V3pxRVpfYm4zSk43QTNrVTFUbnRvb0dLYkt1MDZLclpwdGlZRWM4TDRaRmxiR1J0UnVkUWFaS090QVZIeXNUd2p3Z3ByUUxnSUZRbXdUM1Q0aHpteFBUaGhhZzNEVnBDb2ctVmNjZ1BwWG9BNA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-013",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Retired solar panels shine in second life in China - Xinhua",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1PUnhwUndVVjJ5cFFIWnlVZnBQR1kxMkg4Z0J2ZzduenRjRmVNWkRUeHdCNlJaLWU1VzBMY2pOWjlBWjYxdDJvdVdUQzZreFItR0d1WWs4V25jdWFtUXI4dkgzUDhmQk5UNk05LUc4NV",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PUnhwUndVVjJ5cFFIWnlVZnBQR1kxMkg4Z0J2ZzduenRjRmVNWkRUeHdCNlJaLWU1VzBMY2pOWjlBWjYxdDJvdVdUQzZreFItR0d1WWs4V25jdWFtUXI4dkgzUDhmQk5UNk05LUc4NVh5ZVBpcTZwdE9BNGo?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-04-001",
     "date": "2026-12-04",
     "companies": [],
@@ -568,6 +806,162 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/03/artisanal-pv-imagines-solar-carport-configuration-for-apocalypse-bunker/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "xinyi_solar-2026-12-04-032",
+    "date": "2026-12-04",
+    "companies": [
+      "xinyi_solar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Xinyi Solar Holdings Ltd (13X.HA) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4cUxlMW1sY0lfVU9hSzliV2NSSFBUY05kNk9jakdzVk55SDlSNG5SYVc3ZUtYaE56bjMyOFN4QnRlR0tlY0syWUNqcXAzVWgxVFh1b01lRFUzX3MtUUdibVJDX3Y?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "xinyi_solar",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4cUxlMW1sY0lfVU9hSzliV2NSSFBUY05kNk9jakdzVk55SDlSNG5SYVc3ZUtYaE56bjMyOFN4QnRlR0tlY0syWUNqcXAzVWgxVFh1b01lRFUzX3MtUUdibVJDX3Y?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-033",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Trump’s Chips, Solar Policies Lay Bare Reshoring Struggle - Bloomberg.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkQ5YjVjeVl5Y21kUzJXRkR1b2VMME5kN2VjZ1NGV0EzNDZQVHQxdWl0Y3BBdFhDMEJXWDF6OXFpRDBiZzhLcVotNkZ1amY5TTZkRXFpQ1ZiSGpMbG1rMGl1MWtlQUFuNkV0dnBJZU",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkQ5YjVjeVl5Y21kUzJXRkR1b2VMME5kN2VjZ1NGV0EzNDZQVHQxdWl0Y3BBdFhDMEJXWDF6OXFpRDBiZzhLcVotNkZ1amY5TTZkRXFpQ1ZiSGpMbG1rMGl1MWtlQUFuNkV0dnBJZUFmTFY1UFNvaXozLWIySFZLU09mMkNvSFl1OS1LNjl5cmhjMVZGRkx3ekt1dU1WY0tBdHR2TFc5SlhmWkxDM3RoR2JTaWE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ja_solar-2026-12-04-034",
+    "date": "2026-12-04",
+    "companies": [
+      "ja_solar",
+      "longi",
+      "jinko",
+      "tongwei"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "JinkoSolar files patent suit against Tongwei, JA Solar takes legal action against Longi in Europe - pv magazine Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSjRyOElfRHlqbk9fUDhSOXRYM29Ld1QybVlpd2NGMTdPbVhlRlJ6ZEIxWXNvOFVXRkEzeUVBZmtuS3FGMmNrQ21TSUZvSVdLVkxScjhtYlVyV2ZFYTBIUWEySkdiSDY5dmtCNXBPR3",
+    "sources": [
+      {
+        "name": "ja_solar",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSjRyOElfRHlqbk9fUDhSOXRYM29Ld1QybVlpd2NGMTdPbVhlRlJ6ZEIxWXNvOFVXRkEzeUVBZmtuS3FGMmNrQ21TSUZvSVdLVkxScjhtYlVyV2ZFYTBIUWEySkdiSDY5dmtCNXBPR3lrOGp4cDNJWC1DSkZjXzg2ZGF2MENqT0FRWm53a242MFprdGtIZzNwSG9tLUhCZm5McWRERVRkTERTN2kxYmZNS1BlVXJLblVVTDMwUlc5SUdYRi1haDVqNlNJYVptOEtMOUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ja_solar-2026-12-04-035",
+    "date": "2026-12-04",
+    "companies": [
+      "ja_solar",
+      "longi",
+      "jinko",
+      "tongwei"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "JinkoSolar Sues Tongwei, JA Solar Seeks Measures Against Longi at UPC - News and Statistics - IndexBox",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxORHJhVUJlajZlQXN1Q2JRaUtTR1lPaW9RQmtKa2hISFM0NmxYOWYwOHlLcGowazlrbjJ4ajMteTVneWNrVGpOWm5SWHpubDZGWi0xVzljbndOVk1LTnBWcmxFU0RLSE83Q1h0clBQbD",
+    "sources": [
+      {
+        "name": "ja_solar",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHJhVUJlajZlQXN1Q2JRaUtTR1lPaW9RQmtKa2hISFM0NmxYOWYwOHlLcGowazlrbjJ4ajMteTVneWNrVGpOWm5SWHpubDZGWi0xVzljbndOVk1LTnBWcmxFU0RLSE83Q1h0clBQbDNkUkFWbkhBaXZlZDhqSC1RNmlYSldXLTUteXpURW1qanJPcHRVUUlMeWN4eVZ1MUFLRGVzcXh1aWtLNmN1UzZWZkRXWFM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-036",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Samsung-SDI-LFP-battery.jpg?quality=82&#038;strip=all&#038;w=1200\" /></div><p class=\"wp-block-paragraph\" id=\"h-",
+    "sources": [
+      {
+        "name": "electrek_solar",
+        "url": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-037",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Colorado’s largest solar farm is now online",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Arroyo-solar-Xcel-Energy-Colorado.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragra",
+    "sources": [
+      {
+        "name": "electrek_solar",
+        "url": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-038",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Emerging Solar Power Technologies 2026-2033 | $93.1 Billion Opportunity Fueled by 15% CAGR, Perovskite, Bifacial, and Floating Solar Growth - Supply Chain Digital",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pU2w0YU9wWHR2Q0ZZXzNGRXg4UkpGb0p5WlZSOGJtbVFOVmtwTng1X2hoQlB3NXBRM3BvOUJfVHlFWGZzMUNiS3F4aDlSUUxJbWJPYlV1NWh0eVZkMTdOWWt3?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pU2w0YU9wWHR2Q0ZZXzNGRXg4UkpGb0p5WlZSOGJtbVFOVmtwTng1X2hoQlB3NXBRM3BvOUJfVHlFWGZzMUNiS3F4aDlSUUxJbWJPYlV1NWh0eVZkMTdOWWt3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-039",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Conner questions solar farm growth - dailyadvance.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQXzAtN3F6eEt6QzF4TXVObmlVSkh0ckcwTGRUbk9taUMwNzM5Nzk1LWRLV1NGV3NWNEJpVzdBSDFFUzNWUzRQR2hSdk1RQV9ZVGU0aUNkWUlUc3ducTZqelNUU3hyclcwNVNadWEyWX",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQXzAtN3F6eEt6QzF4TXVObmlVSkh0ckcwTGRUbk9taUMwNzM5Nzk1LWRLV1NGV3NWNEJpVzdBSDFFUzNWUzRQR2hSdk1RQV9ZVGU0aUNkWUlUc3ducTZqelNUU3hyclcwNVNadWEyWXRmWW5jMkRYRDdYTzhVdGFoMnFXVlFNc1NndVZBem1aT2oxa01KV2lpVThBWVJJQU14UENkM0YtQjlIUDN1S0VpWGVEaW9pQ0I2d1FMN3R1dDFzUU9pb1pWdUlwcw?oc=5",
         "type": "rss"
       }
     ]
@@ -1422,6 +1816,46 @@
       {
         "name": "google_news_solar",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcUhoU2pJQlZpWlNrYmd6T2pJTlRKVTZwcHpkN09BRXZyTmZaemlFTkJFbUlfX0RQdFN6ZE9VNVNEUmtmNHhLRm5YaUM4QmlRX2hGcl94V29fSVcxZzFfUDdMbUpFd3d5Ti1wdVFTcmItem9wVnN1ME92cV8zeXZ6bW1oNmxOcVhYdG5qaWZhVHdnUUZ4YjVmczlLUlJOV05GVkUwZ0VEUldZMXN1QnBTZ2tYbm5XaXlJN1BSd3lweklxYi11TmtPa2R3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jinko-2026-12-02-020",
+    "date": "2026-12-02",
+    "companies": [
+      "jinko"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Why Jinko Bears Were Right Before A 71% Drop - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPY253aUxkTERValFXaFpaa3gyajhfX2pTNVdqamFDZ2ZVMTFuSzE4VVVLQjRscFVaaU5VRjByTndLMWRmYVVYZXBfQ295Y2tQMndlNHdqaElXMzItRXdrOExjUjNqRXlTRDlGeS1LT2",
+    "sources": [
+      {
+        "name": "jinko",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY253aUxkTERValFXaFpaa3gyajhfX2pTNVdqamFDZ2ZVMTFuSzE4VVVLQjRscFVaaU5VRjByTndLMWRmYVVYZXBfQ295Y2tQMndlNHdqaElXMzItRXdrOExjUjNqRXlTRDlGeS1LT2VOSzZNVDNVRWVoTm5vQUowSE1pMjB3dTI0djA0STVVODEtdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sungrow-2026-12-02-021",
+    "date": "2026-12-02",
+    "companies": [
+      "sungrow"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sungrow's hydrogen unit draws Hefei state funds, lifting capital to RMB420M - Dealroom",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQeTdpU3UydEJUMENWMXRoRUxobTRQc1JqZ1MzNEcwYm1fX214RWpYUG1YZ0g0SXVZdlZXS1lKdUN0cVJZNHoyVVMwSTF3UEVXUC16a0Nwa1hySDVPek1QWGx1R3MzSGhwcW5IT1JDUE",
+    "sources": [
+      {
+        "name": "sungrow",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeTdpU3UydEJUMENWMXRoRUxobTRQc1JqZ1MzNEcwYm1fX214RWpYUG1YZ0g0SXVZdlZXS1lKdUN0cVJZNHoyVVMwSTF3UEVXUC16a0Nwa1hySDVPek1QWGx1R3MzSGhwcW5IT1JDUEpXdDJDRkcyX3JMMFVXMnFnNFpxcVBEdHF1VlZwaFI1aDBLWTJlb2I5YW1QY3ZZMDNKZlJBRlAtTnJwb2Nu?oc=5",
         "type": "rss"
       }
     ]
