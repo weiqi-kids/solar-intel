@@ -1,5 +1,41 @@
 [
   {
+    "id": "unknown-2026-12-06-001",
+    "date": "2026-12-06",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Haiti - Energy : Final stretch for the Caracol solar photovoltaic power plant - HaitiLibre.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNi1vNHJNNUtQWU5KNnV6dXpWclFRckFCeXRmR0VDQ2JvQXBMM2FDWVg3VG9QbkZuWmZySUUzd3B4SHVKekZFVTl4VmNkalUwX2piNFAycDFWVlV2X2tyUHZ2bnNKclNVN0tZNmhGeF",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNi1vNHJNNUtQWU5KNnV6dXpWclFRckFCeXRmR0VDQ2JvQXBMM2FDWVg3VG9QbkZuWmZySUUzd3B4SHVKekZFVTl4VmNkalUwX2piNFAycDFWVlV2X2tyUHZ2bnNKclNVN0tZNmhGeFFYOWd1YldFNEZiYmtSam9RRVpsNFNaSnpyR0xMZl9DVENSYXM1UVZSa1JqMjV4RHpIUmk2TFlwVmRYeWNfN3E5QUNSVEhUQkZKdzk0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-06-002",
+    "date": "2026-12-06",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "BMW Wins in 32% BEV Share European Market — October EV Sales Update",
+    "summary": "<p>BEVs remain in high demand in Europe, with pure electrics reaching a record 32% share last month thanks to 358,000 fully electric passenger cars being registered in Europe. That is a 53%(!) increas",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/05/bmw-wins-in-32-bev-share-european-market-october-ev-sales-update/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "daqo-2026-12-05-001",
     "date": "2026-12-05",
     "companies": [
@@ -233,6 +269,44 @@
       {
         "name": "google_news_solar",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PUnhwUndVVjJ5cFFIWnlVZnBQR1kxMkg4Z0J2ZzduenRjRmVNWkRUeHdCNlJaLWU1VzBMY2pOWjlBWjYxdDJvdVdUQzZreFItR0d1WWs4V25jdWFtUXI4dkgzUDhmQk5UNk05LUc4NVh5ZVBpcTZwdE9BNGo?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "meyer_burger-2026-12-05-014",
+    "date": "2026-12-05",
+    "companies": [
+      "meyer_burger"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Meyer Burger Technology AG (M6Y.MU) Seasonal returns chart - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5scDdVVGt2aUV1MHJCNXlyaTQyMkNIV2tadTdGWUFxOW1wdWJrTmV5SXE5UUN1c2w3RFAyY3dxMVI1aWI4QkVHd3BJX25KU0kyV3ZzU0F0ZlkwNEQwb0N3WklBeFA?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "meyer_burger",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5scDdVVGt2aUV1MHJCNXlyaTQyMkNIV2tadTdGWUFxOW1wdWJrTmV5SXE5UUN1c2w3RFAyY3dxMVI1aWI4QkVHd3BJX25KU0kyV3ZzU0F0ZlkwNEQwb0N3WklBeFA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-05-015",
+    "date": "2026-12-05",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Alaska researchers test solar panels under 50 pounds per square foot of snow, revealing hidden electrical damage with infrared imaging - Energies Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN2lIenpfQlpVbWRNZ3JISEthYTdKZU9QNlQwSm9LbzJ2MUNWZTE4Q093ZG9CUGVMTlMxYUlGT25KY1FrdmRZYUwzNEZqb0dlUUlTZ1poWXhubHdOT1VMdFBGOXFPcU1UUFV2dkp4dX",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yN2lIenpfQlpVbWRNZ3JISEthYTdKZU9QNlQwSm9LbzJ2MUNWZTE4Q093ZG9CUGVMTlMxYUlGT25KY1FrdmRZYUwzNEZqb0dlUUlTZ1poWXhubHdOT1VMdFBGOXFPcU1UUFV2dkp4dXR6LWdvUmZrNGZHZ0Q4Vlk?oc=5",
         "type": "rss"
       }
     ]
@@ -962,6 +1036,45 @@
       {
         "name": "google_news_solar",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQXzAtN3F6eEt6QzF4TXVObmlVSkh0ckcwTGRUbk9taUMwNzM5Nzk1LWRLV1NGV3NWNEJpVzdBSDFFUzNWUzRQR2hSdk1RQV9ZVGU0aUNkWUlUc3ducTZqelNUU3hyclcwNVNadWEyWXRmWW5jMkRYRDdYTzhVdGFoMnFXVlFNc1NndVZBem1aT2oxa01KV2lpVThBWVJJQU14UENkM0YtQjlIUDN1S0VpWGVEaW9pQ0I2d1FMN3R1dDFzUU9pb1pWdUlwcw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sungrow-2026-12-04-040",
+    "date": "2026-12-04",
+    "companies": [
+      "sungrow"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sungrow, Actuate announce 380 MW storage BESS transaction in Spain - Evertiq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNRzJhMnRlcnJzTktJT2hJRmdTVmhTcFZUZkRHQ2ZsdVlickdvX2ZmTjNZejhFcXJkVE5uZUpHTUNfWW44OFJjbFZPbGZUd08wTlhhLTFNejEyMndzUWc0TmFCSDhINURuTlpOcUZaT2",
+    "sources": [
+      {
+        "name": "sungrow",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRzJhMnRlcnJzTktJT2hJRmdTVmhTcFZUZkRHQ2ZsdVlickdvX2ZmTjNZejhFcXJkVE5uZUpHTUNfWW44OFJjbFZPbGZUd08wTlhhLTFNejEyMndzUWc0TmFCSDhINURuTlpOcUZaT2Q2N2VjZTZWWGN6SGtCU0RSbTdxYXpQbnU3U0JJQURWT2gzcHhSS25fTFpvSDU5cnQ3MUc4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-041",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "PTV. . #PTVNewsTonight | DOE strengthens consumer safeguards for households and businesses through rooftop installations - Facebook",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZzRzTVdoRFlYVkVxTGV0WkR0aGM1RnZGejlDVDlyMFRVQzUwNkRLd3VNUGhMWTVxT2tRZG51bC1id3pfMFNmNWhuOXR6UUV6MEF4eXJ3ZFNBTkktVG5YTXdxc1o4cklqVmlyN3kwbH",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZzRzTVdoRFlYVkVxTGV0WkR0aGM1RnZGejlDVDlyMFRVQzUwNkRLd3VNUGhMWTVxT2tRZG51bC1id3pfMFNmNWhuOXR6UUV6MEF4eXJ3ZFNBTkktVG5YTXdxc1o4cklqVmlyN3kwbHd5MmlsQUlILW12ZjA4RTQ3MVM3SExEV3QzV2RheTlCTjFZcWFyN19pbDdyT1pfbml3NTNiSGY4dFhQZllGR1dJbUFCVWJnQllTM3ViSEcxeXZpWXEzT0I4VnRjMXRGOGpOWnc?oc=5",
         "type": "rss"
       }
     ]
