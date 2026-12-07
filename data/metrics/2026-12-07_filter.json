@@ -1,0 +1,15 @@
+{
+  "total_raw": 423,
+  "dup_title": 207,
+  "no_date": 0,
+  "too_old": 124,
+  "gate1_fail": 51,
+  "gate2_fail": 4,
+  "passed": 37,
+  "gate2_samples": [
+    "Array Technologies Inc. Research & Ratings | ARRY - Barron's",
+    "Array Technologies (ARRY) Stock Chart - Stock Titan",
+    "Don’t miss out on Climate XChange’s huge EV giveaway in its 11th Annual Raffle",
+    "97% of homeowners are interested in battery storage. Here’s what to do about it."
+  ]
+}
