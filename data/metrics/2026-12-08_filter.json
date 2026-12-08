@@ -1,0 +1,14 @@
+{
+  "total_raw": 422,
+  "dup_title": 200,
+  "no_date": 0,
+  "too_old": 128,
+  "gate1_fail": 43,
+  "gate2_fail": 3,
+  "passed": 48,
+  "gate2_samples": [
+    "Britain backs 12 big batteries and a pumped hydro comeback",
+    "Don’t miss out on Climate XChange’s huge EV giveaway in its 11th Annual Raffle",
+    "97% of homeowners are interested in battery storage. Here’s what to do about it."
+  ]
+}
