@@ -1,0 +1,12 @@
+{
+  "total_raw": 423,
+  "dup_title": 211,
+  "no_date": 0,
+  "too_old": 129,
+  "gate1_fail": 36,
+  "gate2_fail": 1,
+  "passed": 46,
+  "gate2_samples": [
+    "Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record"
+  ]
+}
