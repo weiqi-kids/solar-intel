@@ -1,5 +1,555 @@
 [
   {
+    "id": "unknown-2026-12-10-001",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "968 Options Chain — HKEX:968 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9qZFhnZVVQbDZtbXZTTWtWNkVUVHMyOUpNTTF0QlBqeHJGSGtBcnRod1FFVGNndG1kQ0lMcjY4cHVTTkotMkg2b2RDNFc1aGZ5ZzBvYWszcEpLeGs5b1BFVEpzOTZGMWZtX2c4?oc=5\"",
+    "sources": [
+      {
+        "name": "xinyi_solar",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qZFhnZVVQbDZtbXZTTWtWNkVUVHMyOUpNTTF0QlBqeHJGSGtBcnRod1FFVGNndG1kQ0lMcjY4cHVTTkotMkg2b2RDNFc1aGZ5ZzBvYWszcEpLeGs5b1BFVEpzOTZGMWZtX2c4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-10-002",
+    "date": "2026-12-10",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "3GY.HA interactive stock chart | GCL Technology Holdings Ltd. R stock - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aRFVQZFpHZmR3R2FDdXVhWExyRjliNWkxMFJNUk1YLVFncGZlOG80alcxRVpsSGg3bVJJS2hTenFkelFjWEsxY0ppYnlzVENkeGsw?oc=5\" target=\"_blank\">3GY.HA interact",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aRFVQZFpHZmR3R2FDdXVhWExyRjliNWkxMFJNUk1YLVFncGZlOG80alcxRVpsSGg3bVJJS2hTenFkelFjWEsxY0ppYnlzVENkeGsw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "meyer_burger-2026-12-10-003",
+    "date": "2026-12-10",
+    "companies": [
+      "meyer_burger"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Meyer Burger Technology AG (M6Y.MU) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lOXljOGdpM004NWJhYjRjVnV1VnVRZS1maVZVR1cyTC16Qkx0aVVzNkFBT3hSR3lPRHV4ZW1SZFE4cTlfMnpDUTJIRS1yWG51NUYySVJXRkk2WlkzNUxvSDNVVDE?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "meyer_burger",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lOXljOGdpM004NWJhYjRjVnV1VnVRZS1maVZVR1cyTC16Qkx0aVVzNkFBT3hSR3lPRHV4ZW1SZFE4cTlfMnpDUTJIRS1yWG51NUYySVJXRkk2WlkzNUxvSDNVVDE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "longi-2026-12-10-004",
+    "date": "2026-12-10",
+    "companies": [
+      "longi"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "After Solar Capacity Overtakes Coal in China, LONGi's Li Zhenguo Says Solar-Storage Integration Is the Only Way Forward - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5tMzBrQ1dQd2REblR1eWFoWmNFVWVZeFplUEtBZ0pwUV9Jbkl2V3ZicXJSYTMtaVZqN1ZXMGxuNkFwWk15b0F3S1pVZE85dmtGNjBZRDQzUkxPQ094elpxQzdYalhIeW54VWFmdFRTel",
+    "sources": [
+      {
+        "name": "longi",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tMzBrQ1dQd2REblR1eWFoWmNFVWVZeFplUEtBZ0pwUV9Jbkl2V3ZicXJSYTMtaVZqN1ZXMGxuNkFwWk15b0F3S1pVZE85dmtGNjBZRDQzUkxPQ094elpxQzdYalhIeW54VWFmdFRTelpwTG1EVXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-005",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Publisher’s pick: Building a global brand",
+    "summary": "<p>After announcing our 2026 pv magazine Award winners last week, we’re taking a closer look at the winners and runners up in each category. Today the Publisher's Pick category, chosen by pv magazine ",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/10/publishers-pick-building-a-global-brand/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-006",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rystad forecasts 159 GW of new battery storage and 462 GW of solar in 2027",
+    "summary": "<p>Rystad Energy says it expects 159 GW of new battery storage and 462 GW of solar capacity additions worldwide in 2027, while rising battery penetration reshapes electricity price patterns and data c",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-007",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "trade_tariff",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project",
+    "summary": "<p>The seventh phase of the Mohammed bin Rashid Al Maktoum Solar Park will combine 3.2 GW of solar capacity with a 1.6 GW battery energy storage system.</p>\n<p>The post <a href=\"https://www.pv-magazin",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-008",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Australia’s Edify Energy wins 3.8 GWh across state tenders",
+    "summary": "<p>Australian renewable energy developer Edify Energy has secured four long-term energy service agreements in New South Wales, covering 540 MW of solar and battery projects with 3,785 MWh of storage c",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/10/australias-edify-energy-wins-3-8-gwh-across-state-tenders/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-009",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chile receives 11 bids in 2.6 TWh annual electricity tender",
+    "summary": "<p>Chile's 2026/01 electricity supply tender seeks 2,625 GWh per year for regulated customers under 15-year contracts starting in 2029 and 2030, with battery storage eligible to back supply obligation",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/10/chile-receives-11-bids-in-2-6-twh-annual-electricity-tender-2/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-010",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "EU targets solar inverters in push to cut high-risk dependencies",
+    "summary": "<p>The European Commission has named inverters as one of two supply chains needing faster action under its new DiversifyEU package, citing dependency of 80% for solar inverters and 60% for battery sto",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-011",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Swiss manufacturer installs 115 kW adaptive solar facade at new factory",
+    "summary": "<p>Swiss pressure measurement technology company Keller Pressure has installed a 115 kWp adaptive solar facade at its new production facility in Winterthur, Switzerland, featuring 3,488 movable back-c",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/10/swiss-manufacturer-installs-115-kwp-adaptive-solar-facade-at-new-factory/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "array-2026-12-10-012",
+    "date": "2026-12-10",
+    "companies": [
+      "array"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Masdar inks PPA for 400 MW floating PV project in Malaysia",
+    "summary": "<p>The floating solar array will be built on the reservoir home to the 944 MW Murum hydropower plant in the Malaysian state of Sarawak.</p>\n<p>The post <a href=\"https://www.pv-magazine.com/2026/12/10/",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/10/masdar-inks-ppa-for-400-mw-floating-pv-project-in-malaysia/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-013",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "German study puts co-located battery revenues within 4% of standalone",
+    "summary": "<p>German energy marketer Suena Energy found that co-located solar-plus-storage projects generated revenues just 3.9% below those of standalone batteries in the 12 months to June 2026, with real-time ",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-014",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Nicaragua targets 100 MW of battery storage capacity by June 2027",
+    "summary": "<p>Nicaragua plans to install 100 MW of battery energy storage systems (BESS) by June 2027, with six-and-a-half-hour discharge duration, as the government also targets nearly 400 MW of installed solar",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/10/nicaragua-targets-100-mw-of-battery-storage-capacity-by-june-2027/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-015",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "GameChange Energy showcases eBOS and transformer solutions at RE+",
+    "summary": "At RE+ 2026, GameChange Energy showcased its expanded portfolio under its new brand and announced a first for its tracker business.",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/10/gamechange-energy-showcases-ebos-and-transformer-solutions-at-re/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-016",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Utility-scale project roundup: Michigan grid additions, Illinois solar, Texas corporate procurement and more",
+    "summary": "From multi-site utility builds and utility-scale solar commissioning to corporate virtual power purchase agreements and third-party portfolio servicing, developers are deploying solar across the Midwe",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/10/utility-scale-project-roundup-michigan-grid-additions-illinois-solar-texas-corporate-procurement-and-more/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-017",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Affordable Wire Management introduces medium-voltage BESS routing, pile-mounted hangers and connector thermal gear",
+    "summary": "The company added open-channel Strata components, multi-circuit Pinyon mounts and Bonsai PV connector accessories.",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/10/affordable-wire-management-introduces-medium-voltage-bess-routing-pile-mounted-hangers-and-connector-thermal-gear/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-018",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Inox Solar Americas announces 987 MW in module supply agreements",
+    "summary": "The latest announcement brings the company’s total supply agreements announced in 2026 to more than 2.55 GW, with deliveries of modules produced at the company’s North Carolina module assembly facilit",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/10/inox-solar-americas-announces-987-mw-in-module-supply-agreements/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "enphase-2026-12-10-019",
+    "date": "2026-12-10",
+    "companies": [
+      "enphase"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Enphase and WeaveGrid partner to introduce new virtual power plant options",
+    "summary": "The two companies are expanding upon their collaboration in Maine’s Small Battery Program, joining forces to offer more capacity to help utilities address load growth and new options for owners of eli",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/10/enphase-and-weavegrid-partner-to-introduce-new-virtual-power-plant-options/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-020",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BMW’s new i3 is getting a wagon sibling — Here’s an early look",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-i3-wagon.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">The new <a href=",
+    "sources": [
+      {
+        "name": "electrek_solar",
+        "url": "https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-021",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Heybike-Anker-eufy-Autel-Greenworks-GDs-FI.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-bloc",
+    "sources": [
+      {
+        "name": "electrek_solar",
+        "url": "https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-022",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "IMIP Develops Large-Scale Solar Power Plant in Southeast Asia - Renewable Energy Magazine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNX05oZ3V5TGVSR29Sd1YyYjVOcDYwWXRXOEVaRFIyUjk0TDBEX3ItWmpZekZ5T2x4QzB2Tk1HWEIwS0FQWVhvN1BIT1VydHpXaVhEUGd1NUdxWHl3WUgzOVYyZ3hkbmxHX2l0T2hXck",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX05oZ3V5TGVSR29Sd1YyYjVOcDYwWXRXOEVaRFIyUjk0TDBEX3ItWmpZekZ5T2x4QzB2Tk1HWEIwS0FQWVhvN1BIT1VydHpXaVhEUGd1NUdxWHl3WUgzOVYyZ3hkbmxHX2l0T2hXckd6bW53WGdYV3VWcUltOFQxMjJEaExWVkp6aUgxOFVRNWQxSzhQUEE5SjBoMmQ5MjRyTFRpUA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-023",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "ZOUPW 430W Bifacial Foldable Solar Panel Review: Portable Solar Power for Camping, RVs and Home Backup - Gearbrain",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE8zMDhYenBMRmlJY0RSdERnRVR1dG05cVdxeDhOOGZzcEsxbHVnT0ZheHgwRjVzdDNhZnNqQ0lrMW1jNXNHVDhlRzVpRkR0UC01REJoT1ZWODFZYVk4WGQtT3NGWjZQOFh3SURFX2ttM2",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zMDhYenBMRmlJY0RSdERnRVR1dG05cVdxeDhOOGZzcEsxbHVnT0ZheHgwRjVzdDNhZnNqQ0lrMW1jNXNHVDhlRzVpRkR0UC01REJoT1ZWODFZYVk4WGQtT3NGWjZQOFh3SURFX2ttM2FmbENSa044Nm9QdXhRbDTSAX5BVV95cUxNc1lRQlVXQ0JOb3pWYjIxZTRNRXhFQUFhVUJ4SlZEd0d1azVld19CU1BQLWhwd0UzSFJxYVo2am1xdEdiN3paWENUT3hBdHFwcnVpaVFVdmU0d1c5M0ZzSFhoemlVQWtjN2hCYjJISUdFbHpfenJTOWxSbFdpOXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-024",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "module_price",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "How Have Solar Panel Prices Changed in Mexico? - Mexico Business News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQa250ekNUWTFISEROVzVRUW9QbjVTRV9acWtSdVNLeVU0RDJ3bzdDWFNaS1J5amNPLV9XRVAtY0ZHZE1WaW9TVlJrZldoS0dOUmo0MEJsMmdIZl9iNFVER3lRTGtSM2l4WEpjYS1seX",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa250ekNUWTFISEROVzVRUW9QbjVTRV9acWtSdVNLeVU0RDJ3bzdDWFNaS1J5amNPLV9XRVAtY0ZHZE1WaW9TVlJrZldoS0dOUmo0MEJsMmdIZl9iNFVER3lRTGtSM2l4WEpjYS1seXJWbVlibURlUFlyMS04T09oM2JSdWVkX0ZsMnV5ajcwckN0ZDJf?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-025",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Questa approves Kit Carson Electric solar agreement - The Taos News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUFFDd0NyZTRBbUdnUkpXdVdGRlducE9MdEctNTItQ0ZfRVNZVUtrTU0xaWRfSC1acGlXNmNhR3I5dFhja3Rib0sxdE9hNTJBYkZmNXp5bVR6d1c4eDJNUUd3RHFmWHpRR2VsY1FJcX",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUFFDd0NyZTRBbUdnUkpXdVdGRlducE9MdEctNTItQ0ZfRVNZVUtrTU0xaWRfSC1acGlXNmNhR3I5dFhja3Rib0sxdE9hNTJBYkZmNXp5bVR6d1c4eDJNUUd3RHFmWHpRR2VsY1FJcXJKMlBEU3B3bmo5ZWFhZ2c4UU4zM251VkRDdnM5R0FUVmpHdUx4WE9QTlo1dGI1Y1dfdTB5V0F0UzU2LURCOUlLT3V4R2NobzR3dUdRS1A5OGFlZHB3Vi1JMU53cUtyQ3N0X09mRmdxSkFOMEE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-026",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "UtmoLight claims 23% higher energy yield for perovskite solar modules than TOPCon panels in one-month field test - pv magazine Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb2dUVXc5cUxtNzR0VDJxMlU2Q0R5YldFYjRGR1ZTZUd2bFEwZFhtMWEyUkFuUFB5dUp4Y2w0dEdZZFRmYWtRdWpYWURVekFITWt5UGhfMk5PTkVOcEJVazBnWmYzbGFKbHhYQ05rMG",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNb2dUVXc5cUxtNzR0VDJxMlU2Q0R5YldFYjRGR1ZTZUd2bFEwZFhtMWEyUkFuUFB5dUp4Y2w0dEdZZFRmYWtRdWpYWURVekFITWt5UGhfMk5PTkVOcEJVazBnWmYzbGFKbHhYQ05rMGVtdkg2VkNCeHFOSTU2dU9wcjRTLWR3RjNjWTFya1ppNXpQN05RZDZMQnhFQWM3dHcycGpGNlViOXdua05uRjl0QUFiMlM0R3JfTm1rdzB0VEt3WE9rY244X1BreUNPeDEzS3JoT2xEY1FhTGtHTzR5ejVKcHQxQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "solaredge-2026-12-10-027",
+    "date": "2026-12-10",
+    "companies": [
+      "solaredge"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Dual Tilt Made Simple: How SolarEdge Duo and PanelClaw Unlock More Energy from the Same Roof",
+    "summary": "<p>Dual tilt PV is the norm in Europe but rare in the U.S. due to design and stringing limitations. The SolarEdge Duo Power Optimizer removes these constraints, and together with PanelClaw’s clawFRplu",
+    "sources": [
+      {
+        "name": "solar_power_world",
+        "url": "https://www.solarpowerworldonline.com/2026/12/dual-tilt-made-simple-how-solaredge-duo-and-panelclaw-unlock-more-energy-from-the-same-roof/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-028",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kyon starts building 200MWh battery in Germany; Alight building 60MWh in Finland",
+    "summary": "IPPs Kyon Energy and Alight have launched construction on large-scale BESS projects in Germany and Finland.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/kyon-starts-building-200mwh-battery-in-germany-alight-building-60mwh-in-finland/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-029",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders",
+    "summary": "New South Wales selected record volumes of wind and solar PV alongside 12.3GWh of long-duration energy storage for support in its most recent tenders.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-10-030",
+    "date": "2026-12-10",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Sierra Club Argues for Less Fossil Fuels, Lower Costs in Court",
+    "summary": "<p>WASHINGTON, D.C. — Today, the Sierra Club and partner organizations argued at the United States Court of Appeals for the D.C. Circuit challenging the Federal Energy Regulatory Commission’s approval",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/10/sierra-club-argues-for-less-fossil-fuels-lower-costs-in-court/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "longi-2026-12-09-001",
     "date": "2026-12-09",
     "companies": [
@@ -764,6 +1314,24 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "array-2026-12-09-043",
+    "date": "2026-12-09",
+    "companies": [
+      "array"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Array Technologies, Inc. (ARRY) stock price, news, quote and history - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zTGJycGsybmlGQWRDcFZVSlhOM3NXYksxR2cxYXJTSlVvemVtbVl5eHVXek43djVvY0ZrT1lKY25lNVpJZFNKME03b1FILTc4NjlXU2xQdEd0Mm1HalZJQ05n?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "array",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zTGJycGsybmlGQWRDcFZVSlhOM3NXYksxR2cxYXJTSlVvemVtbVl5eHVXek43djVvY0ZrT1lKY25lNVpJZFNKME03b1FILTc4NjlXU2xQdEd0Mm1HalZJQ05n?oc=5",
         "type": "rss"
       }
     ]
@@ -1586,6 +2154,46 @@
     ]
   },
   {
+    "id": "xinyi_solar-2026-12-08-046",
+    "date": "2026-12-08",
+    "companies": [
+      "xinyi_solar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Xinyi Solar Holdings Limited (0968/HKD) Stock Price Prediction for 2027, 2030-2040 - Traders Union",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZajNobDV4UkNqbF91dHpwLXB6QTFNd1pUX2tGckJGT1RaM1k5b1hoSWNKaWJSZUhTZ3FSLWlqU0pfaHZ2MWJlWVRWV3RucXhHRE5OTFhIWVQxUXBSS2xaV0FweW4?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "xinyi_solar",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZajNobDV4UkNqbF91dHpwLXB6QTFNd1pUX2tGckJGT1RaM1k5b1hoSWNKaWJSZUhTZ3FSLWlqU0pfaHZ2MWJlWVRWV3RucXhHRE5OTFhIWVQxUXBSS2xaV0FweW4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "daqo-2026-12-08-047",
+    "date": "2026-12-08",
+    "companies": [
+      "daqo"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Stock Market Week 49/26: RENIXX Extends Recovery – Bloom Energy Gains 34 Percent, Green Plains and Grenergy Strong, XPeng and Daqo New Energy Under Pressure - renewable-energy-industry.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAJBVV95cUxOSVpwSTJMU2k5LVJwclhyTV9KdWVuRkg3dDB6alJyYmJxM01qSnpJTWRCYWU2T0llZFZGQy1GNGI2c291TGZ2aFc1MmZrbHk4ZFB1X0Eybm9qcWtKT2NqTGhVNGJ6MFpraTEtTzBSV3",
+    "sources": [
+      {
+        "name": "daqo",
+        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOSVpwSTJMU2k5LVJwclhyTV9KdWVuRkg3dDB6alJyYmJxM01qSnpJTWRCYWU2T0llZFZGQy1GNGI2c291TGZ2aFc1MmZrbHk4ZFB1X0Eybm9qcWtKT2NqTGhVNGJ6MFpraTEtTzBSV3BZbkwxZmxoUHNlSFl2ekEwdEFpQ2tqY2xQRnpuUGI2VVlHOGcwT1dLdG5VS2FwNUthSW5HQ1pFMmowUzZ0dzZ4cnNfOVhDRlI5LXRWTEgyM2FZZndsVnBGQkdQb0tzLXp0NkxROFF1YzB1NlJpRXNYZmJaTEdsNEpNaDNMUk9OTjJKTzlocjdLMnVGalFIU2FEMjBENjliSURfMGdjSks3VWVpS2YwdXBPVTNTWXdWbzMzTlpOd0NmTkkyTkhsOG10TXVSZUdRMzJuSHJj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "daqo-2026-12-07-001",
     "date": "2026-12-07",
     "companies": [
@@ -2155,6 +2763,26 @@
       {
         "name": "google_news_solar",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYjhlRTZBS1A4NUpyclBsUzl4cWtHVUxRMXpYODlzd3RCUVM2M0I2ZHI2WklNbkhsN3NsZ2RnU3c4dmtfWkpORU01bzI2TmxUMU9sZWpSZ3Q2SERkYTg2QmFiWmpNUmRMTlhXaU9FRENXY0xtYWxWUkpEdzA0X1hlWlFnZ0hzY0Frd3d3YkxnajJ3WmJZN1hvbWNUdHVUeGdnOHZXUXBR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "xinyi_solar-2026-12-07-032",
+    "date": "2026-12-07",
+    "companies": [
+      "xinyi_solar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Xinyi Solar Holdings Stock Climbs 1.9% in Hong Kong - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2dwNGE5MENkekllZDRWMlF3R09aa0RZU2VKR3B1ajJVd3k0WU1Ia2JnanNWbjZDZTZRbW95ZElNdThCbTJrWjJkNTJQc0ZCdXJrQkFZSDBFYVUtVWtrbVd4aEp1cjAyM2xORjE1Wk",
+    "sources": [
+      {
+        "name": "xinyi_solar",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2dwNGE5MENkekllZDRWMlF3R09aa0RZU2VKR3B1ajJVd3k0WU1Ia2JnanNWbjZDZTZRbW95ZElNdThCbTJrWjJkNTJQc0ZCdXJrQkFZSDBFYVUtVWtrbVd4aEp1cjAyM2xORjE1WkY1eVVMUnlIZjdNd0lSS1ZLdmxCUnljLWpjWVJ6ZGQyTkhrUWV2YXlobzN3?oc=5",
         "type": "rss"
       }
     ]

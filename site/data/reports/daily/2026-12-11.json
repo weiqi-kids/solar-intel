@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:49:59.323173Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 424,
+    "dup_title": 218,
+    "too_old": 126,
+    "gate1_blocked": 43,
+    "gate2_blocked": 3,
+    "passed": 34,
+    "pass_rate": "16.5%",
+    "gate2_block_rate": "1.5%",
+    "gate2_samples": [
+      "US wind power jumped 9.4% – here’s what to expect in 2027",
+      "Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record",
+      "The Anker SOLIX S5000 Portable Power Station — CleanTechnica Tested"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-11 無太陽能產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,14 @@
+{
+  "total_raw": 424,
+  "dup_title": 218,
+  "no_date": 0,
+  "too_old": 126,
+  "gate1_fail": 43,
+  "gate2_fail": 3,
+  "passed": 34,
+  "gate2_samples": [
+    "US wind power jumped 9.4% – here’s what to expect in 2027",
+    "Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record",
+    "The Anker SOLIX S5000 Portable Power Station — CleanTechnica Tested"
+  ]
+}
