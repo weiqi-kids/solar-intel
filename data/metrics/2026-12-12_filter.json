@@ -1,0 +1,14 @@
+{
+  "total_raw": 423,
+  "dup_title": 215,
+  "no_date": 0,
+  "too_old": 126,
+  "gate1_fail": 41,
+  "gate2_fail": 3,
+  "passed": 38,
+  "gate2_samples": [
+    "Array Technologies, Inc. (ARRY) latest stock news and headlines - Yahoo Finance UK",
+    "US wind power jumped 9.4% – here’s what to expect in 2027",
+    "The Anker SOLIX S5000 Portable Power Station — CleanTechnica Tested"
+  ]
+}

@@ -1,5 +1,678 @@
 [
   {
+    "id": "unknown-2026-12-12-001",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "234 Solar Panels Drive Energy Transformation for 97 Homes in Añaza - Tenerife Weekly News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR3FYcUxRNmpuamZTS2t6U2N2Ml9qZ1UyMGJsMERBUHpnWFVvUzdVbnRhN1o1dEtxc2lSd19xSU9jenBhMWFZR3RCU3ZQNjBuek5xOWdya2xhYXo3RnZxRTJ0SnU0N0ZZUEQyNF92Q1",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR3FYcUxRNmpuamZTS2t6U2N2Ml9qZ1UyMGJsMERBUHpnWFVvUzdVbnRhN1o1dEtxc2lSd19xSU9jenBhMWFZR3RCU3ZQNjBuek5xOWdya2xhYXo3RnZxRTJ0SnU0N0ZZUEQyNF92Q1FKYk1rMVp1cl9QVS12NnJkUTRJQUJNbTZDalNuNXZkWHNMempGdzE5QV93X0RBVVJTbkVCRElQNWU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "daqo-2026-12-11-001",
+    "date": "2026-12-11",
+    "companies": [
+      "daqo"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "DAQO New Energy Corp. Stock 12‑Month Price Target Cut to $17.8, Implies 108% Upside - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUWxHdTlNRTNGY2dwLW4zWTBnclZsancycGQ2aVd6ajRSeVdoX0hFU2NWWGJXMGZSVE9GN1ZZNkZZaF9uLUx0ckRiV21hblFwRHk3YWVSbkhYdmdjSk1McFUzY1h3dFF1dE1xVUJvcE",
+    "sources": [
+      {
+        "name": "daqo",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUWxHdTlNRTNGY2dwLW4zWTBnclZsancycGQ2aVd6ajRSeVdoX0hFU2NWWGJXMGZSVE9GN1ZZNkZZaF9uLUx0ckRiV21hblFwRHk3YWVSbkhYdmdjSk1McFUzY1h3dFF1dE1xVUJvcEwzQjI1UE5nd2RFQml0YTg2dHVLRjNBSU5weHRYRURnUUV3QzY5M2tuNWFBcEhOZjgzTDlwTnZDeVVBRHUzMlVOSXFWdG9FMldoal9sWnFLTmQtTW9hVTBsRERUT1pXaW8wc0dEbHF3VUk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "daqo-2026-12-11-002",
+    "date": "2026-12-11",
+    "companies": [
+      "daqo"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "DAQO New Energy (NYSE:DQ) Stock Price Up 5.9% - Still a Buy? - MarketBeat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPc21KYkp5WDhQNUNMQmVLeUFPUTBuTDQydURDUzlnSFJCZzhpcXdKXzZoelE5Vjk1cG1UeWNmbG1PVG9Mc3psNU1QR0dxQks2V05IWDlPRkxxUWE1WmZrbmxjeGwwTE5RVG9DLTlmen",
+    "sources": [
+      {
+        "name": "daqo",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc21KYkp5WDhQNUNMQmVLeUFPUTBuTDQydURDUzlnSFJCZzhpcXdKXzZoelE5Vjk1cG1UeWNmbG1PVG9Mc3psNU1QR0dxQks2V05IWDlPRkxxUWE1WmZrbmxjeGwwTE5RVG9DLTlmendESFJHVm1jR0pkdVVuZ0FiTmR1a0tCLWlZc3I0cExvVnc3ckU4enYwV0VKZ1lmcERBMmxrZlpZNVF2NjdNVFhkRFVfTQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "daqo-2026-12-11-003",
+    "date": "2026-12-11",
+    "companies": [
+      "daqo"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "DAQO New Energy Corp.: 12-Monats-Kursziel auf $17,8 gesenkt, Aufwärtspotenzial von 108% - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5zWVRjVXlxWmliY3ZCNWE0TFI4MnhIaWdNM3BGbXdxRDM4cDJTUWtyWVFqOEVOdHVVYnFjR2VPRWFGMVlka29OdTR4aDFHQ2p5Z3AydFZEaFc0RjR5UFk1eGM3NTBnZ2xURkFJd21B?o",
+    "sources": [
+      {
+        "name": "daqo",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zWVRjVXlxWmliY3ZCNWE0TFI4MnhIaWdNM3BGbXdxRDM4cDJTUWtyWVFqOEVOdHVVYnFjR2VPRWFGMVlka29OdTR4aDFHQ2p5Z3AydFZEaFc0RjR5UFk1eGM3NTBnZ2xURkFJd21B?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "longi-2026-12-11-004",
+    "date": "2026-12-11",
+    "companies": [
+      "longi"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "LONGi to Launch LONGi eHome One-Stop Residential Energy Solution in the Philippines - The Manila Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSk5DTkkzOFVZbEpLWDZ1VEhjUWMwblhJMkhDSVdhZGItSVl6N2RhVlJfbzlqUERodWJEd3RsUmdVV0J1NW0zMGw0alVkMUVhQkhNZEllLXBidjRxNXpPcWVEeTBLTWFQUVZhbHMxNj",
+    "sources": [
+      {
+        "name": "longi",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSk5DTkkzOFVZbEpLWDZ1VEhjUWMwblhJMkhDSVdhZGItSVl6N2RhVlJfbzlqUERodWJEd3RsUmdVV0J1NW0zMGw0alVkMUVhQkhNZEllLXBidjRxNXpPcWVEeTBLTWFQUVZhbHMxNjJqVkQ2d1JBMkNEbG9MZU1ZemRoemQ3VlJwTlpKRTZ2aUp4eVZKU3oyZUQ1SERhVEhlU0tidC1Yb25YQkc5emdYTF9xd0FjM1JsQjJZdmZ6amFueUQwbXFudGs3cDlwSmROdWV2U2VlUEVzcjRhZEtVSjR3T1F1cTdnYnfSAe8BQVVfeXFMTzR3SFM0LWc3TWY4cW4yRUItZ1J2Y0tOeXBLbC1Dc1FVU0FzUm5nTGV2SHRUaS1TcWpvNV9zTGlRdEdKeVRpYWhLSkloYnhCb0h2WjB6RGhVZ1otNzd6QjV0VWhPcDNUdFVzMEU0TV9IdnBUT0YzWDA3b3cwbWZGelE0RDRDWVNCMUNhN3BNZGszRm53MUpQZXREQ3pNcWxnNng5ckNTakhkQmFuSllWekRpT0Nqd1lXTnBPUlZJUVlXSjlxTGo3WG5WUWhTRTVySXlMYzIxNmlub1hNV3ZwSFkxZnVXeFdEdUlaeFFLVE0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-005",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China Three Gorges Selects Three Suppliers for 5.24 GW of Solar Modules - energynews.pro",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTFjQlJfdGtwQUZHM2dvTEdsTHNCbWRXNXZlX092Z1FUOEpKd3pxX3loVHV3eTIzUFBXVnpsTDB0d0xwQ3NnakpuV0V6WlQzU05rcm9aNm95eEg5dGx4VF9jNkhyc0o2ZlA5Z190aG",
+    "sources": [
+      {
+        "name": "trina",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTFjQlJfdGtwQUZHM2dvTEdsTHNCbWRXNXZlX092Z1FUOEpKd3pxX3loVHV3eTIzUFBXVnpsTDB0d0xwQ3NnakpuV0V6WlQzU05rcm9aNm95eEg5dGx4VF9jNkhyc0o2ZlA5Z190aGhpWHBGdkk2MGQ2SnhCTzhSeGpEZlZQNm5zY2V5cDhLRWtPT3dGa3hqM3lpMnM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "array-2026-12-11-006",
+    "date": "2026-12-11",
+    "companies": [
+      "array"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Array Technologies, Inc. Common Stock (ARRY) Stock Price and Data - Business Insider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOT0hNbS1TX0xGbXJKZDhXWE5NMjV2UnREaWdRQ1NNZzdzcFVaY2tvdjY0U3FTRnkxT044YjRMRW12OUt4Q1ZOQkktb2FQeEFwMHNYczJSUFZyanppa2p0RlBwVXZ1NU84?oc=5\" tar",
+    "sources": [
+      {
+        "name": "array",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOT0hNbS1TX0xGbXJKZDhXWE5NMjV2UnREaWdRQ1NNZzdzcFVaY2tvdjY0U3FTRnkxT044YjRMRW12OUt4Q1ZOQkktb2FQeEFwMHNYczJSUFZyanppa2p0RlBwVXZ1NU84?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-007",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Projects: Rapid rollout",
+    "summary": "<p>After announcing our 2026 pv magazine Award winners last week, we’re taking a closer look at the winners and runners up in each category. Today the Projects category is up. Keep an eye out for the ",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/11/projects-rapid-rollout/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-008",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11%",
+    "summary": "<p>Sri Lanka's government says a bid in its second battery tender came in about 11% below the first round's selected price, as it plans to expand grid-connected storage from 160 MW to 1,245 MW by 2029",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/11/sri-lanka-plans-1-2-gw-of-batteries-as-storage-bid-drops-11/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-009",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chinese PV Industry Brief: PV exports up 16.9% as output falls",
+    "summary": "<p>The China Photovoltaic Industry Association (CPIA) says China's PV export value rose 16.9% year on year in the first 10 months of 2026 despite lower manufacturing output, while China Three Gorges h",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/11/chinese-pv-industry-brief-pv-exports-up-16-9-as-output-falls/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-010",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "EU cross-border tender backs eight solar projects in Finland, Bulgaria",
+    "summary": "<p>The third round of the EU’s cross-border renewable energy program is investing €31.2 million ($33.8 million) across seven solar projects in Finland and one solar-plus-storage project in Bulgaria wi",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/11/eu-cross-border-tender-backs-eight-solar-projects-in-finland-bulgaria/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-011",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Atmospheric rivers, Super El Niño bring 20-year irradiance lows to four US states",
+    "summary": "<p>In a new weekly update for <b>pv magazine</b>, Solcast, a DNV company, reports that Washington, Oregon, Nevada and Florida each recorded their lowest November irradiance in 20 years.</p>\n<p>The pos",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/11/atmospheric-rivers-super-el-nino-bring-20-year-irradiance-lows-to-four-us-states/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-012",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "trade_tariff",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "EU reforms electricity grid tariffs and connection rules",
+    "summary": "<p>EU energy ministers have agreed to revise electricity network charges and connection rules, allowing targeted tariffs for large consumers and prioritizing projects ready to connect, while setting t",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-013",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Taiwan eases permitting requirements for building-mounted solar",
+    "summary": "<p>The Taiwanese government is exempting exterior wall-mounted solar PV systems from miscellaneous building licenses providing installations meet clearance and structural safety rules.</p>\n<p>The post",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/11/taiwan-eases-permitting-requirements-for-building-mounted-solar/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-014",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The next evolution for solar cells",
+    "summary": "<p>Despite tough market conditions and talk of perovskite tandem technology coming to the market, cell and module manufacturers are still pushing for higher performance from silicon modules. And, as w",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/11/the-next-evolution-for-solar-cells/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-015",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "UrbanChain signs 200 GWh PPA for UK solar and wind",
+    "summary": "<p>Energy supplier inks five-year power purchase agreement (PPA) with Dankse Commodities following a tender by Renewabl. The tender called for a winter shaped profile to more closely match generation ",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/11/urbanchain-signs-200-gwh-ppa-for-uk-solar-and-wind/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-016",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Finnish solar park starts building 30 MW/60 MWh battery",
+    "summary": "<p>Alight’s first co-located battery project in Finland will share an existing grid connection with its 101 MW solar park. Commercial operation is targeted for the final quarter of next year.</p>\n<p>T",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/11/finnish-solar-park-starts-building-30-mw-60-mwh-battery/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-017",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "trade_tariff",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Soaring gas turbine costs and grid bottlenecks accelerate VPP adoption",
+    "summary": "At an RMI event hosted by Jigar Shah, managing director Mark Dyson argued that surging electricity demand favors solar, storage, and flexible loads, provided U.S. utilities and regulators modernize pl",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/11/soaring-gas-turbine-costs-and-grid-bottlenecks-accelerate-vpp-adoption/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-018",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Atmospheric rivers, Super El Niño bring 20-year irradiance lows to four U.S. states",
+    "summary": "In a new weekly update for <b>pv magazine</b>, Solcast, a DNV company, reports that Washington, Oregon, Nevada and Florida each recorded their lowest November irradiance in 20 years.",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/11/atmospheric-rivers-super-el-nino-bring-20-year-irradiance-lows-to-four-us-states/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-019",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "More than half of C&I companies plan to pursue onsite power as grid constraints tighten, survey finds",
+    "summary": "A new survey of 213 commercial and industrial energy decision makers published by Bloom Energy finds 51% are pursuing primary onsite generation for new or expanded facilities, with fully onsite-powere",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/11/more-than-half-of-ci-companies-plan-to-pursue-onsite-power-as-grid-constraints-tighten-survey-finds/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-020",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "RETC expands solar product certification capabilities under Nationally Recognized Testing Laboratory status",
+    "summary": "OSHA recognition as a Nationally Recognized Testing Laboratory enables RETC to certify qualifying solar equipment for North America while pairing safety compliance with beyond-certification reliabilit",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/11/retc-expands-solar-product-certification-capabilities-under-nationally-recognized-testing-laboratory-status/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-021",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Alberta outlook leans on gas as data centers drive demand to 2050",
+    "summary": "The Alberta grid operator says it expects gas-fired generation to meet much of the Canadian province's data center-driven demand growth through 2050, while solar and battery storage each reach about 3",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/11/alberta-outlook-leans-on-gas-as-data-centers-drive-demand-to-2050/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-022",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Idaho turns to solar + storage to ease a looming power shortfall",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Blacks-Creek-Energy-Center-Pic-1.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragrap",
+    "sources": [
+      {
+        "name": "electrek_solar",
+        "url": "https://electrek.co/2026/12/11/idaho-turns-to-solar-storage-to-ease-a-looming-power-shortfall/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-023",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BMW now offers some of the longest-range EVs, several with 400 miles or more",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-longest-range-EVs.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">BMW’s N",
+    "sources": [
+      {
+        "name": "electrek_solar",
+        "url": "https://electrek.co/2026/12/11/bmw-offers-longest-range-evs-400-miles/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-024",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CN takes delivery of its first-ever 2.7 MWh Wabtec electric switcher locomotive",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/cn_train.png?w=1600\" /></div><p class=\"wp-block-paragraph\">Canadian National (CN) became the latest North Ameri",
+    "sources": [
+      {
+        "name": "electrek_solar",
+        "url": "https://electrek.co/2026/12/11/cn-takes-delivery-of-its-first-ever-2-7-mwh-wabtec-electric-switcher-locomotive/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-025",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Solar Panel Contractor/Antitrust: Federal Court Addresses Challenge to City of New York Bidding Process - JD Supra",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPWFZ3U0prMkhKQmdHOTNBRVhXcDVwU1BYeURhZnU1ZW1walRRZ0dQajBOUS1aSEZZRXEyRHVPaWFKeGVJZFQtRjJkSHAtQ3BjTnk5Z0hNTjE4WDU3WFZVSFdEZjZzNmo4V0xXQlRWbV",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWFZ3U0prMkhKQmdHOTNBRVhXcDVwU1BYeURhZnU1ZW1walRRZ0dQajBOUS1aSEZZRXEyRHVPaWFKeGVJZFQtRjJkSHAtQ3BjTnk5Z0hNTjE4WDU3WFZVSFdEZjZzNmo4V0xXQlRWbVN1OFA5eUZ6bUUtNkZrY2VEYQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-026",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "8 Questions to Ask Before Choosing Fixed-Tilt or Tracking Solar - Energies Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQY3V0NmRvTW9XOU1saHRBdDNqdzlrQXJHR3RRU3FjWVUtdFVZaE52UllpQ1VMOHJBbGJDNmstX2Q5UGc4dDFqajJEZUZtaWlaT3lTOTJfd05iS3pfSnJwMlNibUFvbHdQMmI4VDdHbG",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY3V0NmRvTW9XOU1saHRBdDNqdzlrQXJHR3RRU3FjWVUtdFVZaE52UllpQ1VMOHJBbGJDNmstX2Q5UGc4dDFqajJEZUZtaWlaT3lTOTJfd05iS3pfSnJwMlNibUFvbHdQMmI4VDdHbGo5LTZ3Z1VPd3FkTDZ1bTMxUWE1QnAtMTVnLVVaclFUVk1OSHZt?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-027",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Local fury can’t stop solar farm at ‘Pride and Prejudice’ estate - The Advocate & Democrat",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPTV9TcnRaR2pEYWVLbjVBc2p0YzhCY3JuLW1IZmlrSHlDdWFucU9jdEY2dVdTODdydmJlVXZTNF9ESlhhQ0pMZ0JZaHItUFgtQ3dyWXVRSDZSZFZZbFcyN0prWElja3FQYnk2VDZLUH",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTV9TcnRaR2pEYWVLbjVBc2p0YzhCY3JuLW1IZmlrSHlDdWFucU9jdEY2dVdTODdydmJlVXZTNF9ESlhhQ0pMZ0JZaHItUFgtQ3dyWXVRSDZSZFZZbFcyN0prWElja3FQYnk2VDZLUHFEQmRMTGxfdlNicWpyOGp2dTFjSXMzRTRsYWkxd19XZkJCSVRjNjBuM2d3ZjFqdkk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-028",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Model estimates 41.8% of urban rooftop solar potential is economic - Bioengineer.org",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNRG04WXQ1QS1MdEROU2JvN25DLXFrNG5zRkhhaFJTcGdiRXM5RlBHZnZ1ODJUNnhGWmNVTmktMG5GRXp0eko3cVpBNlk0QzVqU3QwMmk3eFZ2LV9rZ0t4U293Wnp5STFqbXZSZHVvOE",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRG04WXQ1QS1MdEROU2JvN25DLXFrNG5zRkhhaFJTcGdiRXM5RlBHZnZ1ODJUNnhGWmNVTmktMG5GRXp0eko3cVpBNlk0QzVqU3QwMmk3eFZ2LV9rZ0t4U293Wnp5STFqbXZSZHVvOEhQdDBrOERrYVE1cUdJNTM1aUVrY1hrUVVyYmRsNjViVHNiZXli?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-029",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Voltec Solar invests €1.5m as it unveils a lightweight 7.5 kg aluminium-framed module - AL Circle",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNTWFHQXVzREFKSS1DU1pnRWNGdlFhU3RPQnFGblhjMTNsekJRUDlQNXFva0tCSUg4bVVuNjYzZEt2VVMxRjBuUk1xNVFnUkhocENTcS1WWG43TS1vbE5PSE55aDlHZEZGMDNiWDNWUW",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTWFHQXVzREFKSS1DU1pnRWNGdlFhU3RPQnFGblhjMTNsekJRUDlQNXFva0tCSUg4bVVuNjYzZEt2VVMxRjBuUk1xNVFnUkhocENTcS1WWG43TS1vbE5PSE55aDlHZEZGMDNiWDNWUWVjWXNVbVppMnV5OTdWcld6ME9DS2hHSWZWc2tFN3hSUHctcXVmQ2o1Q0ZQdnYtX3VMaXJxX1RNNVFXTmxzOWlTdzJPLW1BenRNMThQV3ZB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-030",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "25% efficiency: Slowing crystal growth helps perovskite solar cells retain 98% of power - Interesting Engineering",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmNUY1hFTHhtZ2lMY05RVno4X0V0Ym90NG1SZVdDV3c2Q082TVRBSVRoSmV6X0t3ekVHb1lUUWM4ajdOa29MMzFpS25SOVlDMk1JeUlyWnN0NG90cDdfVW9uZmhyc2RQek9IaEhfOX",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmNUY1hFTHhtZ2lMY05RVno4X0V0Ym90NG1SZVdDV3c2Q082TVRBSVRoSmV6X0t3ekVHb1lUUWM4ajdOa29MMzFpS25SOVlDMk1JeUlyWnN0NG90cDdfVW9uZmhyc2RQek9IaEhfOXRzV1RFQmo3YWNoNjdxWXdlQWx3bzdYU1Rs?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-031",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "‘Solarmaxxing’: Singapore’s all-out drive to turn sunshine into power - The Business Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM1FEcjFoaENfNmtIcnp3TVBaZ2lfYmpxUFFSbUY1NjM4eWgtSXg0b1plRUFkVHl4NW5UUzR5T1p1WHphd2xKdF9oMUZqYmNHUGU2UlV5Vl91UkxQNlAySm5MQ092VlFzUVRzNHNSZW",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM1FEcjFoaENfNmtIcnp3TVBaZ2lfYmpxUFFSbUY1NjM4eWgtSXg0b1plRUFkVHl4NW5UUzR5T1p1WHphd2xKdF9oMUZqYmNHUGU2UlV5Vl91UkxQNlAySm5MQ092VlFzUVRzNHNSZWVDWGNUQnBXbzd1U3dzV3BUNmJPVVlkTW16cmZ0SFlmWmljQWZPTWZoZmtPd19aYVdNNnJiZ2NzNkFaMTA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-032",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Arevon brings utility-scale solar facility online in Illinois",
+    "summary": "<p>This week, Arevon Energy, Inc. announced the start of commercial operations at its first utility-scale solar facility in Illinois. The 124 megawatt (MWdc) Big Muddy Solar Project in Jackson County ",
+    "sources": [
+      {
+        "name": "solar_power_world",
+        "url": "https://www.solarpowerworldonline.com/2026/12/arevon-brings-new-utility-scale-solar-facility-online-in-illinois/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-033",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "New York Power Authority targets 2.8GW of new battery storage in draft strategic plan",
+    "summary": "The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-034",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors",
+    "summary": "Battery manufacturer and system integrator Saft will supply battery energy storage system (BESS) equipment for two projects in Japan totalling 100MW/200MWh.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-035",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CATL opens 6.9GWh battery cell factory in Indonesia serving EV and BESS markets",
+    "summary": "CATL has inaugurated a cell manufacturing plant in Indonesia, with a ceremony attended by the Southeast Asian country’s president, Prabowo Subianto.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-036",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Britain’s Grid Flexibility Savings Are Not a Revenue Forecast",
+    "summary": "<p>Grid flexibility can defer investment and lower system costs. Providers still need contracts and enough margin to deliver the service.</p>\n<p>The post <a href=\"https://cleantechnica.com/2026/12/11/",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/11/britain-grid-flexibility-savings-not-revenue-forecast/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-10-001",
     "date": "2026-12-10",
     "companies": [],
@@ -2189,6 +2862,26 @@
       {
         "name": "daqo",
         "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOSVpwSTJMU2k5LVJwclhyTV9KdWVuRkg3dDB6alJyYmJxM01qSnpJTWRCYWU2T0llZFZGQy1GNGI2c291TGZ2aFc1MmZrbHk4ZFB1X0Eybm9qcWtKT2NqTGhVNGJ6MFpraTEtTzBSV3BZbkwxZmxoUHNlSFl2ekEwdEFpQ2tqY2xQRnpuUGI2VVlHOGcwT1dLdG5VS2FwNUthSW5HQ1pFMmowUzZ0dzZ4cnNfOVhDRlI5LXRWTEgyM2FZZndsVnBGQkdQb0tzLXp0NkxROFF1YzB1NlJpRXNYZmJaTEdsNEpNaDNMUk9OTjJKTzlocjdLMnVGalFIU2FEMjBENjliSURfMGdjSks3VWVpS2YwdXBPVTNTWXdWbzMzTlpOd0NmTkkyTkhsOG10TXVSZUdRMzJuSHJj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sungrow-2026-12-08-048",
+    "date": "2026-12-08",
+    "companies": [
+      "sungrow"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sungrow Power Supply : Advances Grid-Forming Technologies and Solar-plus-Storage Solutions at India Innovation Summit 2026 - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT3lGUjRwNlFXcS0waDJYNXFRd3ZNc2QweVpxUm9XQ1UwM05qSGx5OTMwazFKUVRidTdobVd5STRqZ0tObmVSeUItOXhjbnpqc0ZIRzFHTHBlMVdlajZjTUZDbC1jVFBsWFV5NlFOcE",
+    "sources": [
+      {
+        "name": "sungrow",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT3lGUjRwNlFXcS0waDJYNXFRd3ZNc2QweVpxUm9XQ1UwM05qSGx5OTMwazFKUVRidTdobVd5STRqZ0tObmVSeUItOXhjbnpqc0ZIRzFHTHBlMVdlajZjTUZDbC1jVFBsWFV5NlFOcEJWUW1qcGxPN2swOWNqLVpnMFNuaTNmemJEYjRUVEt5QkhwbG5zMGNFNzVmb2lVVkJUbVlRc3FLZU16ODc1NlNzOHc5MG05MkU0ZXhGVlQwbTh6TVZkNnRMSlJaNWFQdzc5aHRVQXpJSFNuODA0QnhoMEducXo?oc=5",
         "type": "rss"
       }
     ]

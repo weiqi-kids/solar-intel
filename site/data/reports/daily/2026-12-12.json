@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:57:38.903860Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-12-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "234 Solar Panels Drive Energy Transformation for 97 Homes in Añaza - Tenerife Weekly News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR3FYcUxRNmpuamZTS2t6U2N2Ml9qZ1UyMGJsMERBUHpnWFVvUzdVbnRhN1o1dEtxc2lSd19xSU9jenBhMWFZR3RCU3ZQNjBuek5xOWdya2xhYXo3RnZxRTJ0SnU0N0ZZUEQyNF92Q1FKYk1rMVp1cl9QVS12NnJkUTRJQUJNbTZDalNuNXZkWHNMempGdzE5QV93X0RBVVJTbkVCRElQNWU?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 423,
+    "dup_title": 215,
+    "too_old": 126,
+    "gate1_blocked": 41,
+    "gate2_blocked": 3,
+    "passed": 38,
+    "pass_rate": "18.3%",
+    "gate2_block_rate": "1.4%",
+    "gate2_samples": [
+      "Array Technologies, Inc. (ARRY) latest stock news and headlines - Yahoo Finance UK",
+      "US wind power jumped 9.4% – here’s what to expect in 2027",
+      "The Anker SOLIX S5000 Portable Power Station — CleanTechnica Tested"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為太陽能產業通用相關動態：「234 Solar Panels Drive Energy Transformation for 97 Homes...」。主要關注主題為太陽能產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "234 Solar Panels Drive Energy Transformation for 97 Homes in Añaza - Tenerife...（太陽能產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
