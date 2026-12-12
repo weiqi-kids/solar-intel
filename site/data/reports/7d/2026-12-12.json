@@ -4,7 +4,7 @@
     "start": "2026-12-06",
     "end": "2026-12-12"
   },
-  "generated_at": "2026-12-12T00:57:39.019703Z",
+  "generated_at": "2026-12-12T23:29:24.366425Z",
   "highlights": [
     {
       "rank": 1,
@@ -27,10 +27,10 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "industry_general": {
-      "this_week": 115,
+      "this_week": 124,
       "last_week": 103,
-      "week_over_week_change": "+12%",
-      "sentiment_this_week": 0.01
+      "week_over_week_change": "+20%",
+      "sentiment_this_week": 0.03
     },
     "installation_demand": {
       "this_week": 5,
@@ -90,9 +90,9 @@
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 197,
+        "this": 207,
         "last": 205,
-        "change_pct": -3.9
+        "change_pct": 1.0
       }
     }
   },
@@ -124,17 +124,17 @@
     },
     {
       "date": "2026-12-11",
-      "event_count": 36,
+      "event_count": 37,
       "sentiment_avg": 0.0
     },
     {
       "date": "2026-12-12",
-      "event_count": 1,
-      "sentiment_avg": 0.0
+      "event_count": 10,
+      "sentiment_avg": 0.27
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-06 ~ 2026-12-12）共 197 則事件，重點為「BMW Wins in 32% BEV Share European Market — Oct...」。Canadian Solar、大全新能源情緒偏負面，建議留意相關風險。",
+    "summary": "本週（2026-12-06 ~ 2026-12-12）共 207 則事件，重點為「BMW Wins in 32% BEV Share European Market — Oct...」。Canadian Solar、大全新能源情緒偏負面，建議留意相關風險。",
     "watchlist": [
       {
         "company": "大全新能源",
