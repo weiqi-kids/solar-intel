@@ -1,5 +1,99 @@
 [
   {
+    "id": "trina-2026-12-13-001",
+    "date": "2026-12-13",
+    "companies": [
+      "trina"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Primer: Trina Solar (688599 CH) - Dec 2026 - Smartkarma",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQM1h2WVNieXN4RE9DV2Y2T1hVZXNRNTE5MUE5bWFDMVhKWUZiRWFaTFpLcEk5SVptbWpXUVYxNlNBMDVXVWc1T0U2Tm0taWI5RTdWQ0xoV3A5UDRjTmlHc25HZExrRmxHck5TM0pnRj",
+    "sources": [
+      {
+        "name": "trina",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM1h2WVNieXN4RE9DV2Y2T1hVZXNRNTE5MUE5bWFDMVhKWUZiRWFaTFpLcEk5SVptbWpXUVYxNlNBMDVXVWc1T0U2Tm0taWI5RTdWQ0xoV3A5UDRjTmlHc25HZExrRmxHck5TM0pnRjRiT0tFVzBDWEEwTVdMWk5YeVBmZ0VjLWhTejMxNTVNV0FnbnN2Z2wyTmVmcXBNUWpYV2JmQ181QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-002",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "R.Power locks in 15 long-term power deals covering 204 MWp of solar capacity - Energies Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1FVno0SHNDTDlhRjZ6cU5ZRXl0NGRpQjE2eVdpMjdjWk5JOXhRemUwZUJjNFJCd3huR3JtbnFYWGV4WUd4WmRzdGxzMjJwaXkwZEFkQzZIVnQtWGx0UVBVSTFFZ1p2cWRZOHNnVF9mdm",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FVno0SHNDTDlhRjZ6cU5ZRXl0NGRpQjE2eVdpMjdjWk5JOXhRemUwZUJjNFJCd3huR3JtbnFYWGV4WUd4WmRzdGxzMjJwaXkwZEFkQzZIVnQtWGx0UVBVSTFFZ1p2cWRZOHNnVF9mdmQzc1lEYVo1a1RrSHFFZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-003",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "HyperStrong targets the next energy frontier",
+    "summary": "<p>The growing demand for reliable, flexible energy storage is creating opportunities well beyond traditional renewable energy applications. At the RE+ conference last month, energy storage manufactur",
+    "sources": [
+      {
+        "name": "solar_power_world",
+        "url": "https://www.solarpowerworldonline.com/2026/12/hyperstrong-targets-the-next-energy-frontier/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-004",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Turning a landfill into local clean energy Massachusetts town activates 3.4-MW solar-plus-storage project",
+    "summary": "<p>A former municipal landfill in Holliston, Massachusetts, is getting a second life as a renewable energy resource. The Town of Holliston and Onyx Renewables have announced the activation of the Mars",
+    "sources": [
+      {
+        "name": "solar_power_world",
+        "url": "https://www.solarpowerworldonline.com/2026/12/turning-a-landfill-into-local-clean-energy/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-13-005",
+    "date": "2026-12-13",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
+    "summary": "<p>Eastern German utility LEAG signed an agreement in early December 2026 to build a 1-gigawatt, 4-gigawatt-hour battery energy storage facility at its Boxberg power plant in Saxony. Once completed, t",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-12-001",
     "date": "2026-12-12",
     "companies": [],
@@ -175,6 +269,188 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/11/australia-progresses-to-its-renewable-energy-target-despite-obstacles-naysayers/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-12-011",
+    "date": "2026-12-12",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "GCL Technology Holdings Ltd (3GY.HA) company profile and facts - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JUmcxMUlLM2I1WDB0bFhBZjlUSUlpakdWU1RNQzQ2REdpWlRDaGJ0RGV5MTE4OFhuRkpRMzI2MEtwcUJXUXgwVkNkaDlPSG1BRDVqRVZUSzBUenpxVDFN?oc=5\" target=\"_blank\"",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JUmcxMUlLM2I1WDB0bFhBZjlUSUlpakdWU1RNQzQ2REdpWlRDaGJ0RGV5MTE4OFhuRkpRMzI2MEtwcUJXUXgwVkNkaDlPSG1BRDVqRVZUSzBUenpxVDFN?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-12-012",
+    "date": "2026-12-12",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "GCL Technology Holdings Ltd (3GY.HA) latest stock news and headlines - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RZlZoNDdrMHFoYmU2U3BTd1dvSkNsMU12VUpiWTdBYWJkb0lvNDJzd1VHS0htTXNaNFkxZ1otX05VZHNWeEIydzhyUUxHMTB5bXVFVjA5STBGc00?oc=5\" target=\"_blank\">GCL ",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RZlZoNDdrMHFoYmU2U3BTd1dvSkNsMU12VUpiWTdBYWJkb0lvNDJzd1VHS0htTXNaNFkxZ1otX05VZHNWeEIydzhyUUxHMTB5bXVFVjA5STBGc00?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-12-013",
+    "date": "2026-12-12",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "GCL Technology Holdings Ltd (3GY.HA) interactive stock chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2cTFpSG53MkRlZm0xVDV3cUdfNUh3SnJvSGE2Rk5RaldDZmZISkYtQXdRZUJXVWw0SGxPcFBSQjNPUmZhTXlRa2xsdVJGZi0zU1FCcVNHYTdpNWN1?oc=5\" target=\"_blank\">GCL",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2cTFpSG53MkRlZm0xVDV3cUdfNUh3SnJvSGE2Rk5RaldDZmZISkYtQXdRZUJXVWw0SGxPcFBSQjNPUmZhTXlRa2xsdVJGZi0zU1FCcVNHYTdpNWN1?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-12-014",
+    "date": "2026-12-12",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "GCL Technology Holdings Ltd (3GY.HA) analyst ratings, estimates and forecasts - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVNEpMeUo2SlZ4RGdGQVJWUXFmLU5HcmpHNlgzclFQNC1LbUZ4SFZnOHVYZEVsakNNRUlDejdOODByeHUyNGRtMFlnOFZtMzJYbEJaTTRtdzhsTmxWcWRLXw?oc=5\" target=\"_blan",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVNEpMeUo2SlZ4RGdGQVJWUXFmLU5HcmpHNlgzclFQNC1LbUZ4SFZnOHVYZEVsakNNRUlDejdOODByeHUyNGRtMFlnOFZtMzJYbEJaTTRtdzhsTmxWcWRLXw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-12-015",
+    "date": "2026-12-12",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "GCL Technology Holdings Ltd (3GY.HA) cash flow - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0dzk3X2U3R2d4bzIyZWhhLVhsamxuQzI1bll0M3F6T2F3OHBTMnF0Z1llQ1JBckFOY01GdEdsTE9aTXNFVFdWaWJSWmtEeC1hdVYxQkd4QXNVbUEyYlpIMFlR?oc=5\" target=\"_bl",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0dzk3X2U3R2d4bzIyZWhhLVhsamxuQzI1bll0M3F6T2F3OHBTMnF0Z1llQ1JBckFOY01GdEdsTE9aTXNFVFdWaWJSWmtEeC1hdVYxQkd4QXNVbUEyYlpIMFlR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-12-016",
+    "date": "2026-12-12",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "GCL Technology Holdings Limited (3GY.F) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE93T0cyR25ZcU9OTkJNVWZWY29kYVpIWngyeWk3WUQyM05wc3RIV3pzLXpDNHhLekd0clRLVWoxR21iVlhWSFNmdTFsU3p6SWJuaXYteWxmTzVCU3dpd285TF94Zw?oc=5\" target=\"_",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93T0cyR25ZcU9OTkJNVWZWY29kYVpIWngyeWk3WUQyM05wc3RIV3pzLXpDNHhLekd0clRLVWoxR21iVlhWSFNmdTFsU3p6SWJuaXYteWxmTzVCU3dpd285TF94Zw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-12-017",
+    "date": "2026-12-12",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "GCL Technology Holdings Ltd (3GY.HA) stock historical prices and data - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zWjg3NmNsUUxQRG16RGl4SWo5a25udVNHTklTT2g0R1hBR0pBYVdrLU5PY3RobE1EWVBrd2FsOUhScDJpd3ZiM05jU3A5YzA3eGxWcEs4MEJFbHo4S1h3?oc=5\" target=\"_blank\"",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zWjg3NmNsUUxQRG16RGl4SWo5a25udVNHTklTT2g0R1hBR0pBYVdrLU5PY3RobE1EWVBrd2FsOUhScDJpd3ZiM05jU3A5YzA3eGxWcEs4MEJFbHo4S1h3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-12-018",
+    "date": "2026-12-12",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "GCL Technology Holdings Ltd (3GY.HA) income statement - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wVlBOTUVpNWFsMFRtYW5CN3BYUS16akFzckZqWnFKSXNUcDZFaVRDUFVndE1KMVY2andiaGIwVmdhcWYxMlJjVmhncTc1a1dNa2VOYUdIU1ZrOThadV9paUxtOA?oc=5\" target=\"_",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wVlBOTUVpNWFsMFRtYW5CN3BYUS16akFzckZqWnFKSXNUcDZFaVRDUFVndE1KMVY2andiaGIwVmdhcWYxMlJjVmhncTc1a1dNa2VOYUdIU1ZrOThadV9paUxtOA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-12-019",
+    "date": "2026-12-12",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "GCL Technology Holdings Ltd (3GY.HA) balance sheet - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOUkFJMmRRSE9CdTdBNkc1SjNUNllVbE5kSWtwOVZ5bS1tM1BFU1ZpTWJuZ09FU1F4TU4wZGJBY09KcFU4Rk1zcHpWU2QwUkthbkgyNG5hMDI2aXJtZk4zV2JoZGh1RDQ?oc=5\" targ",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOUkFJMmRRSE9CdTdBNkc1SjNUNllVbE5kSWtwOVZ5bS1tM1BFU1ZpTWJuZ09FU1F4TU4wZGJBY09KcFU4Rk1zcHpWU2QwUkthbkgyNG5hMDI2aXJtZk4zV2JoZGh1RDQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-12-020",
+    "date": "2026-12-12",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "(NXT) as a Liquidity Pulse for Institutional Tactics - Stock Traders Daily",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTdFeFpIMzB4Q1Y2NFJIU3NQdmJCU2NQU2cxangwZk94bE9abVJscUlrT3VGNWlDRy1nb3NyT2RseFp0ZEFybm55eGxqYTJMQ1FQZXc5S0VXeXFqaU9sazQ3bHdILWg0SFdEbkNyYk",
+    "sources": [
+      {
+        "name": "nextracker",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTdFeFpIMzB4Q1Y2NFJIU3NQdmJCU2NQU2cxangwZk94bE9abVJscUlrT3VGNWlDRy1nb3NyT2RseFp0ZEFybm55eGxqYTJMQ1FQZXc5S0VXeXFqaU9sazQ3bHdILWg0SFdEbkNyYkh4bXlqVkhiQ0E3SkNxZW5wLVFxYXhRNGk3dTFDTWtsS05kQ0hMNnBLMmRsTUlaU3RUN01qQ2tiRDdjbWhDVXRYdWhja1JOdlAyblZHMXFTUHBUSS16QmJIbEV3?oc=5",
         "type": "rss"
       }
     ]
@@ -848,6 +1124,78 @@
       {
         "name": "gcl",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XdGZNUk5Eck1Id0xUTDNiRHFjZHhsVlFTSDJFaG1RRk9aR0FxdWEzNGkyc2l2eUNRbU9uMVdiTXNPWUtxQnBXUmphWlFzVEpYVE5pTkFERXhYYlVxdEtXVmpYcw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "daqo-2026-12-11-038",
+    "date": "2026-12-11",
+    "companies": [
+      "daqo"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Daqo New Energy (DQ) Stock Price, News & Analysis - StockTitan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE84b3dCRGpqVTRmMU9XUm04UXZmSU5iY3Y1anlnMXRjenRfajVHSm51YUVCWGtzQjZHZlRGLV9xLUw4TVlrZ1Y5TkpxdktlTW5n?oc=5\" target=\"_blank\">Daqo New Energy (DQ",
+    "sources": [
+      {
+        "name": "daqo",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84b3dCRGpqVTRmMU9XUm04UXZmSU5iY3Y1anlnMXRjenRfajVHSm51YUVCWGtzQjZHZlRGLV9xLUw4TVlrZ1Y5TkpxdktlTW5n?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-039",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "China Solar Chiefs Propose Energy Storage as Engine for Growth - Bloomberg.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFc5NEFSRUp6a2ZBNFZzUlZyQmowTWVrSkxVZGFXcUdjUndvR3poN2lNSUF4SGc4d2hJWXdOQTRBeUcySUNwNDZtUEJCMlVER2FvSWlHQWNRNFFXbEF0U3lmZ1NGUkdCejBEODhUdW",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFc5NEFSRUp6a2ZBNFZzUlZyQmowTWVrSkxVZGFXcUdjUndvR3poN2lNSUF4SGc4d2hJWXdOQTRBeUcySUNwNDZtUEJCMlVER2FvSWlHQWNRNFFXbEF0U3lmZ1NGUkdCejBEODhUdWVMc3NwOUZFSDJlTlhvNk5tdUpucFpoR2dGbGUyTWozZXJJVUpPUXozWmsxb0xFRXpyX1pFdkFERlJtcGoyeTREVlRMdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-11-040",
+    "date": "2026-12-11",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "3GY.HA Interactive Stock Chart | GCL Technology Holdings Ltd. R Stock - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiZDJnRllVaTNrV1c0ZGhLVl9Ta0JvbVpSOEZWV2g1Sl9KektfcVIzWk1JaW1sQVdVeDJDeWlQNnl5YTl3RTExVTBTUnpLY1E?oc=5\" target=\"_blank\">3GY.HA Interactive S",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiZDJnRllVaTNrV1c0ZGhLVl9Ta0JvbVpSOEZWV2g1Sl9KektfcVIzWk1JaW1sQVdVeDJDeWlQNnl5YTl3RTExVTBTUnpLY1E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-11-041",
+    "date": "2026-12-11",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Local fury can’t stop solar farm at ‘Pride and Prejudice’ estate - Indiana Gazette Online",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMnk3Y1Z4VGV2SFhnQjJJTzZZdmh0SjdINlBFS2ZiWjJlVlI4ck1KU3Rfd2dnLWRjVHI0M2xwV011aHRfV3N2dm81ekM5WHVHU1RnVl9Fd0Ixbk5xWFAxUm04cTJibU04WnpTUUNUVU",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMnk3Y1Z4VGV2SFhnQjJJTzZZdmh0SjdINlBFS2ZiWjJlVlI4ck1KU3Rfd2dnLWRjVHI0M2xwV011aHRfV3N2dm81ekM5WHVHU1RnVl9Fd0Ixbk5xWFAxUm04cTJibU04WnpTUUNUVU5kZG5CU3ZhQ01MV3hoaW5sWjlOcDNXdURmVGxxaklySGVReWhPV0dfT1NUZEY0YW1JOTY4V05CckZJZHVmbEkzdzFkUk5LOVh6cV9iT3ZvdW85ZmM2MzRNSUtkZjlCeUxnVExtNy0tSW1XQmJKT1dOTGdiUDNNUQ?oc=5",
         "type": "rss"
       }
     ]
