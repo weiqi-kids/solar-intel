@@ -1,0 +1,14 @@
+{
+  "total_raw": 402,
+  "dup_title": 203,
+  "no_date": 0,
+  "too_old": 109,
+  "gate1_fail": 44,
+  "gate2_fail": 3,
+  "passed": 43,
+  "gate2_samples": [
+    "Primer: Xinjiang Daqo New Energy Lt (688303 CH) - Dec 2026 - Smartkarma",
+    "New York’s largest offshore wind farm is now online",
+    "Kia’s first hydrogen-powered EV spotted, and it’s a Carnival [Images]"
+  ]
+}
