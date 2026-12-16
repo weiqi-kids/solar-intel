@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-16",
+  "date_range": {
+    "start": "2026-12-10",
+    "end": "2026-12-16"
+  },
+  "generated_at": "2026-12-16T03:19:14.252862Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "gcl-2026-12-14-001",
+      "date": "2026-12-14",
+      "title": "DB Downgrades XINYI SOLAR (00968.HK) to Hold on Persistent Low Capacity Utilization in Solar Sector; Cuts GCL TECH (03800.HK) TP to HKD0.7 - AAstocks",
+      "importance_score": 0.7
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 21,
+      "last_week": 169,
+      "week_over_week_change": "-88%",
+      "sentiment_this_week": 0.13
+    },
+    "installation_demand": {
+      "this_week": 2,
+      "last_week": 10,
+      "week_over_week_change": "-80%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "trina": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "longi": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "jinko": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 172,
+        "last": 220,
+        "change_pct": -21.8
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-10",
+      "event_count": 30,
+      "sentiment_avg": 0.12
+    },
+    {
+      "date": "2026-12-11",
+      "event_count": 43,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-12",
+      "event_count": 20,
+      "sentiment_avg": 0.13
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 5,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 39,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 33,
+      "sentiment_avg": 0.11
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 2,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-10 ~ 2026-12-16）共 172 則事件，重點為「DB Downgrades XINYI SOLAR (00968.HK) to Hold on...」。太陽能產業通用、裝機需求為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "天合光能",
+        "reason": "本週有 1 則相關事件，建議持續追蹤動態。"
+      },
+      {
+        "company": "隆基綠能",
+        "reason": "本週有 1 則相關事件，建議持續追蹤動態。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

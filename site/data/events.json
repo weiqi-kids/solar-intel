@@ -1,5 +1,43 @@
 [
   {
+    "id": "unknown-2026-12-16-001",
+    "date": "2026-12-16",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China’s securities regulator launches probe into solar power tycoon Zhu Gongshan - South China Morning Post",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaEdqZnVhM0R6a0YydjJaYVozazdiZmx5cElBb2ZkRFliaEhKbnpLcnVoODcwSnBmejJnc1Nmb2V2TkNrTWlUV1ZtdWRKX1UyOTNLSVhIUktHeU1xU05aNm9xelZYTE42MlYxa2d3U3",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaEdqZnVhM0R6a0YydjJaYVozazdiZmx5cElBb2ZkRFliaEhKbnpLcnVoODcwSnBmejJnc1Nmb2V2TkNrTWlUV1ZtdWRKX1UyOTNLSVhIUktHeU1xU05aNm9xelZYTE42MlYxa2d3U3VETjlNQnpWTkwyc25vbHEtaktJWThhWWtDMml6QUhBZzlZbUt1RnVmcmIyN09pVmE1VHhEdHFMWWx4RXQyNlI1MndvdVlreFpCZWhULW1jZXJpcWluOU5pQVJnMnZ3Sm910gHQAUFVX3lxTE1Ib1hBdW9vLU03bldUZzdQWHRVSjhfeF9LcExTTE82N3ZoUGxEOE1SNVhFM3l5TjFJQlRtd29aYzF3T0ItbjhQSW9KLUZiTjZCY1drUVM3TWNnOFV1X2tpMHpldG5LejE5a3ZHN3I4cHNqYkFBUHQzbGdLa0g3WUNMZmdsQTdGbldzQUJ6NkNFU2dLSzRGTVhWM0c0eGhiOExrTWVaa1I0RkwtWEkxLXd0VXdOQ2lRN1J6OVlKbllCckdudXprXzdjdjNEVmFZZUY?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jinko-2026-12-16-002",
+    "date": "2026-12-16",
+    "companies": [
+      "jinko"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "JinkoSolar to supply Tiger Neo Modules for 10.25MW solar project in Kenya - Green Building Africa",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQZVVDTDE5RndVdXZwX3ZKRTQxYlM2bnFVeF9WNG1FdDBERHRWenVJUkpweW9Wb00tR2FjbmxXYTE1NTVkRERrWXFFTTVVYVJZMHByRG84MlJUcDFsRWNXWmVydGZkNnhOSll2Z0JKVj",
+    "sources": [
+      {
+        "name": "jinko",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZVVDTDE5RndVdXZwX3ZKRTQxYlM2bnFVeF9WNG1FdDBERHRWenVJUkpweW9Wb00tR2FjbmxXYTE1NTVkRERrWXFFTTVVYVJZMHByRG84MlJUcDFsRWNXWmVydGZkNnhOSll2Z0JKVjVjeW9IR1FDV0Q4X1JXZmlYeHUyZ3NjZFp3TlJ1Z0tDblE5MFA5eC15ck50VHBnbXMwbTFZemVyV0ZTREs0d091b3d3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "longi-2026-12-15-001",
     "date": "2026-12-15",
     "companies": [
@@ -69,6 +107,538 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/14/7-solar-facts-every-new-policymaker-needs-to-know/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-15-005",
+    "date": "2026-12-15",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "GCL Group and Zhu Gongshan Face China Securities Regulatory Commission Investigation Over Suspected Disclosure Violations; GCL Integration Shares Under Pressure - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1GWlpzeTF3RGlRMk1HbmZZYjdBcmlqWDRycEZ6S3FTUV9ocnhGY21OZXZEVDFROGRGMWxzaWQ5SkFqUVA1eWEtU1duYUc4dGxFY1gxTi1RVHppWmwzVHFDY2xYa3RTbFRGUzgzejh0Tz",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GWlpzeTF3RGlRMk1HbmZZYjdBcmlqWDRycEZ6S3FTUV9ocnhGY21OZXZEVDFROGRGMWxzaWQ5SkFqUVA1eWEtU1duYUc4dGxFY1gxTi1RVHppWmwzVHFDY2xYa3RTbFRGUzgzejh0TzhkOG8wbGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-15-006",
+    "date": "2026-12-15",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "GCL System Integration, Its Controlling Shareholder, and Actual Controller Under Investigation for Suspected Information Disclosure Violations | Quick Read of Announcement - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOV191ZnBJZXR0bnRDZFY4Z2pPTlMtZS12M0VnWkxFVFlrR1dvc1lNMmJkMTJKNDNla2V0a3NXX0VjTVZDVlFwQ1FhN09LS0F1TzU1TTF4Rlp4bUprcmhUY0xoZXR4RmROT1JGZkd2Tl",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV191ZnBJZXR0bnRDZFY4Z2pPTlMtZS12M0VnWkxFVFlrR1dvc1lNMmJkMTJKNDNla2V0a3NXX0VjTVZDVlFwQ1FhN09LS0F1TzU1TTF4Rlp4bUprcmhUY0xoZXR4RmROT1JGZkd2Tlo4WnN1dHRzeFUwTmtQUG1QVmxzbHBmUlg3dnJadEtzeTdvTE1KblZHT2d5Wkk4cENwZ1pFOXlSbElkY3YyenNYNS1xUzZYSDl3UTc0M1pTQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ja_solar-2026-12-15-007",
+    "date": "2026-12-15",
+    "companies": [
+      "ja_solar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "JA Solar Technology Co., Ltd. announces an Equity Buyback for 45,045,045 shares, representing 1.36% for CNY 400 million. - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOazBrQWJnQ1RBSDNDbVdtbm5WYnN2TGdNNzJJTE5vVGJoQUp6RTAtMS1GM3B0M2RxWnotbjFKaldEWlNfTTd6SjlzUVV3aVNldFRYNjlfS2tXWUhiRXFkZkZyUEFBZlNCeUVaTWgzSE",
+    "sources": [
+      {
+        "name": "ja_solar",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOazBrQWJnQ1RBSDNDbVdtbm5WYnN2TGdNNzJJTE5vVGJoQUp6RTAtMS1GM3B0M2RxWnotbjFKaldEWlNfTTd6SjlzUVV3aVNldFRYNjlfS2tXWUhiRXFkZkZyUEFBZlNCeUVaTWgzSENRV1dhQlZDVG9zS19WcjFpekxJTUhWSE5rZnktX2wwemJjdWNNb0VPWEJoVEFHczFvSVhPY0FXbXlxcnVWYlZDcWgxcS1kNXd3ZkpmZHBWeURqZHJZamt2NzliVG9GcVVLVlRFcTNpWTNGclI3cF83VQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jinko-2026-12-15-008",
+    "date": "2026-12-15",
+    "companies": [
+      "jinko"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "JinkoSolar Holding Co Ltd (ZJS1.HA) Seasonal returns chart - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NMkJ4WktYTEU2eHdnT3VhckNCU1dGQk1FTWdhRXRvRUpLNkUtSHBTa0ZmSEp4eEhubHREX0c4aFktVFFhbVl0XzllamtiYU1ubS1SaEwtSy1ISTZITDI1anhDdkxaUQ?oc=5\" targe",
+    "sources": [
+      {
+        "name": "jinko",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NMkJ4WktYTEU2eHdnT3VhckNCU1dGQk1FTWdhRXRvRUpLNkUtSHBTa0ZmSEp4eEhubHREX0c4aFktVFFhbVl0XzllamtiYU1ubS1SaEwtSy1ISTZITDI1anhDdkxaUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jinko-2026-12-15-009",
+    "date": "2026-12-15",
+    "companies": [
+      "jinko"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Jinko ESS Expands its AIDC Strategy in Australia with Multiple MOUs - ESS News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNcE9GbzRRdy1IVHBWRkhOcDFKRjU5V3Jld2pDV2NCNnQ5OUFvWWg0ZzZNdHhwN2xCVHo5T1dEUkZWN3d0T181U0JPclJRTC1WSEd5UGs4QUZwVUdXa0poaDBRVG5VSk5mdVhrcWI5Um",
+    "sources": [
+      {
+        "name": "jinko",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcE9GbzRRdy1IVHBWRkhOcDFKRjU5V3Jld2pDV2NCNnQ5OUFvWWg0ZzZNdHhwN2xCVHo5T1dEUkZWN3d0T181U0JPclJRTC1WSEd5UGs4QUZwVUdXa0poaDBRVG5VSk5mdVhrcWI5UmZydF9rWk0zclJMZG9QVXVWcXdlVHNIQ3NGajBLc1pNUm4zV3JyV01aaG5LX0NaeF9zcVc1STNyMA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "array-2026-12-15-010",
+    "date": "2026-12-15",
+    "companies": [
+      "array"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "JP Morgan lowers Array Technologies price target to $7, keeps neutral - scanx.trade",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDdZMXpuc2UwYWx6RDY2OGJmYlY3T01FaEtxUGdnVWFzZzVfTjlEc3dtM3MxTWNJMkx1dy1LcWo2MndDZjUyTU1XZ2dRXzdUMHpLRWZxTF9JSU0yNDVvci1UYWl0cmVBR3lfaUFpWC",
+    "sources": [
+      {
+        "name": "array",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaDdZMXpuc2UwYWx6RDY2OGJmYlY3T01FaEtxUGdnVWFzZzVfTjlEc3dtM3MxTWNJMkx1dy1LcWo2MndDZjUyTU1XZ2dRXzdUMHpLRWZxTF9JSU0yNDVvci1UYWl0cmVBR3lfaUFpWC1UeGNNOGpOc1g1ZjdvZGoyRXNidEtrenE1OVRoYVk4dnVzdG5iMkRmdkNKckljVjFibWVHalNyUTBJN1dsUFFzanAyazBnaUJmZWE0Y3FMcmJtekhYbXBn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "array-2026-12-15-011",
+    "date": "2026-12-15",
+    "companies": [
+      "array"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "ARRAY Technologies to participate in four investor conferences in September - scanx.trade",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3VVcmdvOGJjREU4dFNMVk1tLWctM3QtQXpaeGJHMk53QWV4UHBFMGZGMjZIRE9JSFNjVFNsLVRhOVZXbWRqZVVZN1d0RWlhZmxmLXVxUkZyb1FHaDZNdUpHRC1QV2dJOXVocEFJYU",
+    "sources": [
+      {
+        "name": "array",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3VVcmdvOGJjREU4dFNMVk1tLWctM3QtQXpaeGJHMk53QWV4UHBFMGZGMjZIRE9JSFNjVFNsLVRhOVZXbWRqZVVZN1d0RWlhZmxmLXVxUkZyb1FHaDZNdUpHRC1QV2dJOXVocEFJYUp1OXpqMFNrSFAyQklrblloN2o2TUZsUFM4WkR3dU9PN2E3U0FZa3ZsdFhNTG1NOFNzbnRpUDR0YVc0c0ItT3NDekRkSUtiSFNfN2paa29BdUw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-012",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Africa to add over 1.5 GW of batteries in 2026",
+    "summary": "<p>Rystad Energy expects Africa to add more than 1.5 GW of battery storage in 2026, led by mining demand in the Democratic Republic of Congo and solar-plus-storage projects in Egypt, as deployment exp",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/15/africa-to-add-over-1-5-gw-of-batteries-in-2026/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-013",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "European Parliament moves to strengthen EU content requirements for renewables auctions",
+    "summary": "<p>The European Parliament is seeking stricter EU content requirements for renewable energy auctions, covering at least 40% of annual auction volumes or 8 GW per member state. The proposed measures al",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/15/european-parliament-moves-to-strengthen-eu-content-requirements-for-renewables-auctions/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-014",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Irish renewable generators should be compensated for curtailment, finds EU court",
+    "summary": "<p>The highest court in the European Union found in favor of a group of Irish renewable generators who took a case against the Irish energy regulator, the CRU, over the regulator’s interpretation of I",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/15/irish-renewable-generators-should-be-compensated-for-curtailment-finds-eu-court/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-015",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Currys first UK high street retailer to sell plug-in solar",
+    "summary": "<p>One and two-module kits available to consumers in Great Britain via home delivery or from more than 40 stores. The launch sees plug-in solar kits appear in physical retail stores for the first time",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/15/currys-first-uk-high-street-retailer-to-sell-plug-in-solar/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "longi-2026-12-15-016",
+    "date": "2026-12-15",
+    "companies": [
+      "longi"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "LONGi to launch Hi-MO X12 in Europe in January",
+    "summary": "<p>The company’s new module series, which breaks with conventional module design to increase power and efficiency, will make its European debut in Switzerland in January 2027. </p>\n<p>The post <a href",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/15/longi-to-launch-hi-mo-x12-in-europe-in-january/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-017",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "EU’s solar market to contract in 2027",
+    "summary": "<p>SolarPower Europe expects EU solar additions this year to exceed last year’s record by 0.1% but predicts installations will fall next year before plateauing through to 2030, leaving the bloc short ",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/15/eus-solar-market-to-contract-in-2027/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-018",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "German customs block €500,000 shipment of solar inverters",
+    "summary": "<p>German customs authorities have halted the import of a shipment of solar inverters from Chinese manufacturer Sigenergy over missing regulatory documentation. The company says the required documents",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/15/german-customs-block-e500000-shipment-of-solar-inverters/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-019",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "T1 Energy announces submission of Section 232 onshoring plan with Department of Commerce",
+    "summary": "The submission, which follows the Commerce Department’s publication of Procedures To Apply for Company-Specific Onshoring Agreements on December 8, makes T1 the first module maker to publicly announce",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/15/t1-energy-announces-submission-of-section-232-onshoring-plan-with-department-of-commerce/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-020",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SPR opens new solar panel recycling facility in California",
+    "summary": "The company announced the expansion at RE+ 26, where it offered show attendees insights into recycling and reuse of aging solar assets in the U.S.",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/15/spr-opens-new-solar-panel-recycling-facility-in-california/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-021",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "House passes bipartisan farm bill reversing USDA restrictions on rural solar",
+    "summary": "The Farm, Food, and National Security Act of 2026 passed the U.S. House in a 376–43 vote, voiding the USDA’s October Rural Energy for America Program (REAP) rule and restoring federal grant and loan e",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/15/house-passes-bipartisan-farm-bill-reversing-usda-restrictions-on-rural-solar/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-022",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Replacing Southeastern air conditioners at time of failure with heat pumps for customer savings and grid capacity",
+    "summary": "Nearly 8 million Southeastern households could cut their electric bill by $250 per year by replacing their central air conditioner at the time of failure with a single-speed heat pump, two energy poli",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/15/replacing-failed-air-conditioners-with-heat-pumps-in-the-southeast-for-customer-savings-and-grid-capacity/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-023",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "BMW’s new i3 Touring leaks in a patent filing",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-i3-Touring-patent-design.jpg?quality=82&#038;strip=all&#038;w=1290\" /></div><p class=\"wp-block-paragraph\">L",
+    "sources": [
+      {
+        "name": "electrek_solar",
+        "url": "https://electrek.co/2026/12/15/bmws-new-i3-touring-leaks-patent-filing/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-024",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Anker SOLIX Christmas Sale: 5kWh S5000 power station exclusive $940 off, Segway MUXI + MUXI Pro e-bike lows, more",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Anker-SOLIX-Segway-EcoFlow-Worx-EGO-GDs-FI.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-bloc",
+    "sources": [
+      {
+        "name": "electrek_solar",
+        "url": "https://electrek.co/2026/12/15/anker-solix-christmas-sale-5kwh-s5000-power-station-segway-muxi-muxi-pro-e-bike-more/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-025",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "PAREI and Needham Electric partner to install solar panel at Plymouth library - The Laconia Daily Sun",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAJBVV95cUxPT3hmNHowSnZFbzdXc3BvTHNTR2xHakRWZ0ZvUFoxOEVNODBVRldJbldhY1VRMHRmbjMydlNRQlA5WjlHaE85eHZnaExfLVZsdFMySGpQZ2llemxGTmdQU0JlQmhHTThVQVJ2UjgyU3",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPT3hmNHowSnZFbzdXc3BvTHNTR2xHakRWZ0ZvUFoxOEVNODBVRldJbldhY1VRMHRmbjMydlNRQlA5WjlHaE85eHZnaExfLVZsdFMySGpQZ2llemxGTmdQU0JlQmhHTThVQVJ2UjgyU3N0dWtmME5kci1xZ0FBM3h1OWJIZEZqazZ1SDlGWEJqd0l4bHlOMGQ1RVl2NHdLa2pKTHlaNVB0WFI3S054YWl5NWZxTTl0Wk11TDBmb1lTa3Q2VXJGZXFuRVRPa1hpYlNzYm5xNElERXVDYUdJZTFINl8yTjRpOGo5OE9tSTJzUTNjRFJGTEo2VG05MWVGbmdublNkLVc1VEdBRnM1aG8xVg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-026",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Home solar power and the PUD perspective - Columbia Gorge News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMUtsRXZSejg1dDdlbXpDNEdsOVdrYkFLZ2ZGdElJRV82Z090bU8yNjNiWjYxNjU5aEpYNk5IZU9zeE1xckpXZXB3Ump4d1o1R3J4bS1WWUVCQnlmUlhhOXl4RDg0V2oxWVdRQW9vWC",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMUtsRXZSejg1dDdlbXpDNEdsOVdrYkFLZ2ZGdElJRV82Z090bU8yNjNiWjYxNjU5aEpYNk5IZU9zeE1xckpXZXB3Ump4d1o1R3J4bS1WWUVCQnlmUlhhOXl4RDg0V2oxWVdRQW9vWC1HdGJJODlLa0pWbVRJZEZpcVplSlBsVUtaQV9YT1RQRzlmWUFkYXZubHpTZUdWUFliMnBpajhFVFNMenR6T3g4dkF5QS1IbExaYVA2QnhXWklDREhwZnNTQw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-027",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "trade_tariff",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Dubai Picks Masdar for a 3.2 GW Solar Park Phase at a Record Solar-Plus-Storage Tariff - Nature World News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPNmw2aVRBc3lHMVdjNVFWcDBkWUc0NmVrN0d2WG05eUJTN2hhY3ZZWG44bWY5ZkxWQ3JjSm9laklyMF81UzFoajNtMEM1OWt2RjJkSDUyV25yMElvbUZBNHhIenpFLTIxTEs1MHRFX2",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNmw2aVRBc3lHMVdjNVFWcDBkWUc0NmVrN0d2WG05eUJTN2hhY3ZZWG44bWY5ZkxWQ3JjSm9laklyMF81UzFoajNtMEM1OWt2RjJkSDUyV25yMElvbUZBNHhIenpFLTIxTEs1MHRFX2FROVNMeUJFMjFRNndrYnZtMVBpVjkwSW03czZ5MmlERjFjZ1VYNWxjVjg5akNrc3RnZm55MTk5N011QkV4cVFkaV9MT1ROZWdBOGxwQm5temFrNU9WWnRraFZKM3J2b2M?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-028",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China unveils 5MW solar-storage systems for new and existing plants - Interesting Engineering",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHZldnRtOHBnVW1nWndvcmQzVDJHR0xkVXhyZlBPbWQzUk15aDZPTkJZMHhDWnZvVEY2NFA2RDNicEhwUHQzWGVob0VHRHUxOTNKNzVmMG1FR2xwM25IUExmSUJ2U2F6UkNGVHowN1",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHZldnRtOHBnVW1nWndvcmQzVDJHR0xkVXhyZlBPbWQzUk15aDZPTkJZMHhDWnZvVEY2NFA2RDNicEhwUHQzWGVob0VHRHUxOTNKNzVmMG1FR2xwM25IUExmSUJ2U2F6UkNGVHowN1JROUlPdzVJSXNuZzN1eG5tbHpB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-029",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Green Science Alliance has begun Demonstration Testing on the Efficiency of a New 3D, Jungle-Gym-Style Solar Power System - StreetInsider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxPYUJpZzBNUFZYYVRUQjZuTVp6NU95eG51cWFjb3ZmOXBzam5CcHdBbzBLQlJZbWhxcGF0X0NpUndFN1ZRZ192UmMtOVJiSWhvQVFJUmNGUmN6aThrMkthUXJkS1hDd19QNTBVYlpGTE",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPYUJpZzBNUFZYYVRUQjZuTVp6NU95eG51cWFjb3ZmOXBzam5CcHdBbzBLQlJZbWhxcGF0X0NpUndFN1ZRZ192UmMtOVJiSWhvQVFJUmNGUmN6aThrMkthUXJkS1hDd19QNTBVYlpGTEN3cmRhOFVTc1NlbXpHODhKeXlMYkZzSFdfZFEyelkwQWp3QkNSUjNxZGtiQUlBM1FPZWZ2X2thQ3JVT0g3bkdVVWtTcXVIRDJzYmxQZVVPSl83RDZKNl9hM20tV3VqbXZxUWxnYzMtVnp5N3JLeXp2Y3JwbFNNdmtzUFNWNk42enRMNzRkOFpjX2ZDcVNYNHc0VnlRZURqMG5xZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-030",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "China expands renewable power with innovative applications to drive global green transition - 巴士的報",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRGF0Um9TMW1qNlVuTjV4SlZWdEkxMS1ZQk51ZklKLXNPcFJmYUtTYjBCSHNDTWtCVTJ2WFlXRVZPWGwwakVWQjhuMlo2ZFNRVjVNUmtONElBU0VQZnIwRk45T19KeDhRbUdVdUdJV0",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRGF0Um9TMW1qNlVuTjV4SlZWdEkxMS1ZQk51ZklKLXNPcFJmYUtTYjBCSHNDTWtCVTJ2WFlXRVZPWGwwakVWQjhuMlo2ZFNRVjVNUmtONElBU0VQZnIwRk45T19KeDhRbUdVdUdJV0RmR2YwX29mYzR5RGk0MjNGdzN0MHdHNnJ4d2lvZktoSVloVmhQTk9QaWNIQmVDclpBZFEycm9DbTF3U3FYMnR3Y1ZQc1o0emJJTEMtcHNFNXZGWDVMZkVDaXFRTEJnblJpWldHTHdmcS1OMUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-031",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Aypa Power receives County approval for 9.2GWh California BESS project",
+    "summary": "Developer-operator Aypa Power has received approval for its 1,150MW/9,200MWh Euismod Energy Storage Project in Kern County, California, US.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/aypa-power-receives-county-approval-for-9-2gwh-california-bess-project/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-032",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Energy Vault gets AEMO connection approval for 1GWh build-own-operate BESS project in NSW, Australia",
+    "summary": "Energy Vault has secured grid connection approval for its 125MW/1,000MWh Stoney Creek BESS in New South Wales (NSW), Australia.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/energy-vault-aemo-connection-approval-1gwh-stoney-creek-bess-nsw-australia/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-15-033",
+    "date": "2026-12-15",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Australia’s NEM BESS fleet earns AU$35.38 million in November as capture climbs to 50%",
+    "summary": "Australia's grid-scale BESS fleet earned an estimated AU$35.38 million (US$23.05 million) in the NEM in November 2026.",
+    "sources": [
+      {
+        "name": "energy_storage_news",
+        "url": "https://www.energy-storage.news/australia-nem-bess-revenue-november-2026-nempulse/",
         "type": "rss"
       }
     ]
@@ -755,6 +1325,42 @@
       {
         "name": "energy_storage_news",
         "url": "https://www.energy-storage.news/video-the-next-generation-of-bess-from-integrated-storage-solutions-to-grid-forming-capabilities/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-14-038",
+    "date": "2026-12-14",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "GCL Technology Holdings Ltd (3GY.HA) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xRWZObzZSNmZmZEJMUkJibUZqQlRWOXlBS2tqYUdreWl5d29DSUxVQ3FReFhnVW5HdllBVXB1WUFyT2x5ZjV6a0E5Z1dYMzlMbFdGUVF6TXBMbjQ?oc=5\" target=\"_blank\">GCL ",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xRWZObzZSNmZmZEJMUkJibUZqQlRWOXlBS2tqYUdreWl5d29DSUxVQ3FReFhnVW5HdllBVXB1WUFyT2x5ZjV6a0E5Z1dYMzlMbFdGUVF6TXBMbjQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-14-039",
+    "date": "2026-12-14",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Núñez de Balboa photovoltaic plant - www.iberdrolaespana.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQdU43cFotVzRnSFRuS3EyV3kwVVYyZThvNXhvR0pENlBTSjAtc2dyN3hQeV96djY5U1JSVWJMN3JreG9PajZJdk1uSDBPU2F1YWN5S0JpazFNS1dTWUswRHVHS3E4LTMzNzM4TzRrX2",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdU43cFotVzRnSFRuS3EyV3kwVVYyZThvNXhvR0pENlBTSjAtc2dyN3hQeV96djY5U1JSVWJMN3JreG9PajZJdk1uSDBPU2F1YWN5S0JpazFNS1dTWUswRHVHS3E4LTMzNzM4TzRrX25oWEpjcXIzc1J6OGJ4N0FqQWFGUTFNVWowUjZlZGU4dnYzdmdfMEVuNUx4bzZ6anBKZGRSNGZWY1QyZm14X2IwZzNpNngzQQ?oc=5",
         "type": "rss"
       }
     ]
