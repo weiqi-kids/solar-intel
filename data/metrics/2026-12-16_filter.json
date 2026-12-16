@@ -1,11 +1,11 @@
 {
-  "total_raw": 372,
-  "dup_title": 191,
+  "total_raw": 694,
+  "dup_title": 349,
   "no_date": 0,
-  "too_old": 96,
-  "gate1_fail": 46,
-  "gate2_fail": 6,
-  "passed": 33,
+  "too_old": 174,
+  "gate1_fail": 90,
+  "gate2_fail": 7,
+  "passed": 74,
   "gate2_samples": [
     "Xinjiang Daqo New Energy Co.,Ltd.(SHSE: 688303) dropped from SSE 180 Index - www.marketscreener.com",
     "Primer: Xinjiang Daqo New Energy Lt (688303 CH) - Dec 2026 - Smartkarma",
