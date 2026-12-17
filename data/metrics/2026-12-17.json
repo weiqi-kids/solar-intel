@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-17",
+  "total_events": 31,
+  "by_company": {
+    "tongwei": {
+      "count": 1,
+      "sentiment_avg": 0.5
+    },
+    "gcl": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "ja_solar": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "array": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 31,
+      "sentiment_avg": 0.09
+    },
+    "trade_tariff": {
+      "count": 1,
+      "sentiment_avg": 1.0
+    },
+    "installation_demand": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

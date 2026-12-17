@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T14:44:44.878364Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-17-008",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Irish solar capture rates plummet to record low of 81% in 2026",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "trade_tariff",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026/"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-17-009",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Solar drives generation record for UK renewables",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.75
+      },
+      "source_url": "https://www.pv-magazine.com/2026/12/17/solar-drives-generation-record-for-uk-renewables/"
+    },
+    {
+      "rank": 3,
+      "event_id": "tongwei-2026-12-17-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "China Solar PV News Snippets: Tongwei’s 490 W TNC 2.0 FULLX Module Enters Mass Production & More - TaiyangNews",
+      "companies": [
+        "tongwei"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaExsSzdrX0ZiVjBib2V2dzBMOGt0ckluWkNTV241MGFkS3BqQTI4YlVCLUI5NUNPeVVDX3NBa2lEdVNpRUxSSjNMb1Qwd2FVTzRDb29MM3dwbFpPZzI2UFRsUDdqT1NhVkpONXd5WFl4RTc1b1pIdkR5WFZUNEcxUkJseXU?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "gcl-2026-12-17-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "GCL System Integration faces disclosure probe by Chinese regulator - Solarbytes",
+      "companies": [
+        "gcl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkdrbTJRMFJMUnFqRXg4eGdvZlhqT0RJTzljNVZ2dU10SGl6QmhwQ01RWFRsekE3RG5fNzZDTnNwdDU3cEFjU245SmRNazlZeXE0b25DeERjQ2xRbkJObW5uZ2V1WmxsSnNKSXh0VHVyREo1VVk0bHpXb2ZuTjl2dmtycmpJN2ZJYXJ2ZlFCaWlBcUNIU2F5U2Z4SDFTWTBzdG5SMllfZmVKNnV3MDJJRQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "ja_solar-2026-12-17-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "JA Solar sets a date for its technological leap: 670 W and 25% efficiency in 2027 - Energía Estratégica",
+      "companies": [
+        "ja_solar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSXplR25wUFJXLW9hc3lHNktDa2NRVUtYbEZ0eFJaNURCNE5pTlI3N1JVbDV1RkRDQlRrQWxTWHYtdVdnNkxXckI3eFpQM2d5d195QVJwUFhGZ2lQTmRuTHgtSG95eXY5aS16MHNuRmRnWGVseFJtb0JqbzcxQ1lCYUdrM1lKRDNFQkV2ZElOSzY3dEtYNHlwVVpmVUxnYThqeUJSVnRZRzVYNk8temd0M2ExSDAya1M4SmFB?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 31,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.09,
+      "sentiment_7d_avg": null
+    },
+    "trade_tariff": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    },
+    "installation_demand": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 31,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 27,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "tongwei",
+        "count": 1
+      },
+      {
+        "id": "gcl",
+        "count": 1
+      },
+      {
+        "id": "ja_solar",
+        "count": 1
+      },
+      {
+        "id": "array",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 31
+      },
+      {
+        "id": "installation_demand",
+        "count": 3
+      },
+      {
+        "id": "trade_tariff",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 422,
+    "dup_title": 221,
+    "too_old": 111,
+    "gate1_blocked": 42,
+    "gate2_blocked": 2,
+    "passed": 46,
+    "pass_rate": "22.9%",
+    "gate2_block_rate": "1.0%",
+    "gate2_samples": [
+      "Array Tech upgraded by Morgan Stanley with a new price target - Quantisnow",
+      "EU warns member states over transposing building energy rules"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 31 則事件，焦點為通威、協鑫科技、晶澳科技相關動態：「Irish solar capture rates plummet to record low of 81% in...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Irish solar capture rates plummet to record low of 81% in 2026（貿易關稅、太陽能產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Solar drives generation record for UK renewables（太陽能產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "裝機需求持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

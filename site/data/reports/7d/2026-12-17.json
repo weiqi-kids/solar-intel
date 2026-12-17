@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-17",
+  "date_range": {
+    "start": "2026-12-11",
+    "end": "2026-12-17"
+  },
+  "generated_at": "2026-12-17T14:44:44.969303Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "trina-2026-12-16-013",
+      "date": "2026-12-16",
+      "title": "Nextracker, and Trina Solar Compete for Position as the Solar PV Market Advances Toward USD 753.9 Billion, Reports FMI - EIN News",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 89,
+      "last_week": 155,
+      "week_over_week_change": "-43%",
+      "sentiment_this_week": 0.07
+    },
+    "installation_demand": {
+      "this_week": 8,
+      "last_week": 9,
+      "week_over_week_change": "-11%",
+      "sentiment_this_week": 0.0
+    },
+    "module_price": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "trade_tariff": {
+      "this_week": 1,
+      "last_week": 4,
+      "week_over_week_change": "-75%",
+      "sentiment_this_week": 1.0
+    }
+  },
+  "company_7d_summary": {
+    "trina": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "longi": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "jinko": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "gcl": {
+      "event_count": 9,
+      "sentiment_avg": 0.11,
+      "rank": 1
+    },
+    "nextracker": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "array": {
+      "event_count": 2,
+      "sentiment_avg": 0.25,
+      "rank": 4
+    },
+    "sungrow": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "tongwei": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 8
+    },
+    "ja_solar": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 229,
+        "last": 222,
+        "change_pct": 3.2
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-11",
+      "event_count": 43,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-12",
+      "event_count": 20,
+      "sentiment_avg": 0.13
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 5,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 42,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 34,
+      "sentiment_avg": 0.1
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 54,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 31,
+      "sentiment_avg": 0.09
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-11 ~ 2026-12-17）共 229 則事件，重點為「Nextracker, and Trina Solar Compete for Positio...」。Array Technologies、通威表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "協鑫科技",
+        "reason": "本週出現 9 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "天合光能",
+        "reason": "受元件價格議題影響，供應鏈壓力可能上升。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
