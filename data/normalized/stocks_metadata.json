@@ -1,8 +1,8 @@
 {
   "xinyi_solar": {
     "earliest": "2013-12-12",
-    "latest": "2026-12-17",
-    "count": 3206,
+    "latest": "2026-12-18",
+    "count": 3207,
     "history_complete": true
   },
   "daqo": {
@@ -13,32 +13,32 @@
   },
   "tongwei": {
     "earliest": "2004-03-02",
-    "latest": "2026-12-17",
-    "count": 5571,
+    "latest": "2026-12-18",
+    "count": 5572,
     "history_complete": true
   },
   "gcl": {
     "earliest": "2007-11-13",
-    "latest": "2026-12-17",
-    "count": 4709,
+    "latest": "2026-12-18",
+    "count": 4710,
     "history_complete": true
   },
   "longi": {
     "earliest": "2012-04-11",
-    "latest": "2026-12-17",
-    "count": 3568,
+    "latest": "2026-12-18",
+    "count": 3569,
     "history_complete": true
   },
   "ja_solar": {
     "earliest": "2010-08-10",
-    "latest": "2026-12-17",
-    "count": 3970,
+    "latest": "2026-12-18",
+    "count": 3971,
     "history_complete": true
   },
   "trina": {
     "earliest": "2020-06-10",
-    "latest": "2026-12-17",
-    "count": 1583,
+    "latest": "2026-12-18",
+    "count": 1584,
     "history_complete": true
   },
   "canadian_solar": {
@@ -61,8 +61,8 @@
   },
   "risen": {
     "earliest": "2010-09-02",
-    "latest": "2026-12-17",
-    "count": 3953,
+    "latest": "2026-12-18",
+    "count": 3954,
     "history_complete": true
   },
   "maxeon": {
@@ -73,8 +73,8 @@
   },
   "yuan_jing": {
     "earliest": "2014-09-19",
-    "latest": "2026-12-17",
-    "count": 2984,
+    "latest": "2026-12-18",
+    "count": 2985,
     "history_complete": true
   },
   "enphase": {
@@ -97,8 +97,8 @@
   },
   "sungrow": {
     "earliest": "2011-11-02",
-    "latest": "2026-12-17",
-    "count": 3673,
+    "latest": "2026-12-18",
+    "count": 3674,
     "history_complete": true
   },
   "nextracker": {
