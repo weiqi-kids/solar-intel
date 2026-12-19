@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-19",
+  "total_events": 6,
+  "by_company": {},
+  "by_topic": {
+    "industry_general": {
+      "count": 6,
+      "sentiment_avg": 0.17
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
