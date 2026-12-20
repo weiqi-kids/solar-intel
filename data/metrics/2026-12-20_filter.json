@@ -1,0 +1,16 @@
+{
+  "total_raw": 421,
+  "dup_title": 258,
+  "no_date": 0,
+  "too_old": 108,
+  "gate1_fail": 39,
+  "gate2_fail": 5,
+  "passed": 11,
+  "gate2_samples": [
+    "BNP Paribas Downgrades Array Technologies(ARRY.US) to Hold Rating - Moomoo",
+    "Morgan Stanley upgrades Array Technologies to Overweight from Equal-Weight, keeps price target at $6",
+    "Sungrow Power Supply Co. Ltd. TDR Overview (SUNGROW80) - Barron's",
+    "Storage takes center stage in Italy",
+    "Rivian says R2 is coming to Canada in mid-2027, still without a price"
+  ]
+}
