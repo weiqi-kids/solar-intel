@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T17:23:27.428969Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "array-2026-12-21-012",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "How a 350 MW solar farm in China powered its own maintenance",
+      "companies": [
+        "array",
+        "sungrow"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.pv-magazine.com/2026/12/21/how-a-350-mw-solar-farm-in-china-powered-its-own-maintenance/"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-21-006",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Yantai Field Test: Tiger Neo 3.0 Delivers a 6.38% Per-Watt Energy Yield Gain in Low-Light Hours, Outperforming N-type BC Modules Across the Board - pv magazine Global",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNeE1yYVJnMTdmZlNNNVlQNnhuU0F1SHBfRVZBVHYwS3gwZzFpamZ3SUJfd2VaNTlNSml4cC01YlVOLTdpUmk1cmpMdmo1VnI3RnZHZWgxRG4wSE1vOWEwSVZNa2c0YzdMS3phM0xMbGJQazZVMTlOV3BLUzhXLUhSbHhTaFRlV1ZvTjdvdHI5RjRxSlRKYzNxZW9oM21nbElNV2FKQldUQmJKU0JDZU9IOHRfX1hzSkFCbDB4WEFVS1RfeUw2ZnhaVDRibjlvRXdVQnh1Nmw0V0t1MklGYnJJTFlvU05LYkZCZ25EZW55VzVJSTVUSllWdUd6enVQYld3c01tSnh6eUVXbEpicGVOc211X0Y?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "xinyi_solar-2026-12-21-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Xinyi Solar Holdings Limited (0968/HKD) Stock Price History & Data - Traders Union",
+      "companies": [
+        "xinyi_solar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UNU51UWIzMWR2bUY0WnJWSEJXTGl6VjRFaUZseTlTUGNGTkVDQmhSWGxxS25MYWNiQ2Q0aDdyTG1LNmViTGVPYVVPc1VsTlItSDdjR3VremJjc1lDOFNOZ3pwVW0zUVRWMEY4?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-21-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "DQ Rejected at $9.88 Resistance, $7.39 Support Next - Stock Traders Daily",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNjJndkIwc1IteVNhVUl6eV9IdVlTM0dMdDF4VXhESG9HMjJUUFo5cVlMODdNZjQxTGdrc1lEbGdBaV9XNFp5ZjBIWWNadlJsc3pXNllWRE1lZ2t4WlZQc0EzNlVPeGswR3V0ZXVCcGdYSjFIS3pVSVpfYVI2RkMzd1lPbmhiU3A1N21jTzZNUjRfZ1M4Y1NLdWNENHQ4NFZ3SmpKdjhNQU5vUHJLejRJR0N4eGh0dw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "gcl-2026-12-21-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "GCL’s Chairman Makes First Public Appearance Since Being Placed Under China Investigation - 一财全球Yicai Global",
+      "companies": [
+        "gcl"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaXVGTkF4QXhpd3p4Z2FnSkhqSlJzdkdrRlRSbEpHSkd3cWZ2SVJPZHpKZzB0Qk1jV3BId2lBTEZpUmIzMkxfVzlIY1ZWaDZob2h0UVlXR3M1eDlscVFXSXA5WEZsNHpfTWFUWTVOSXI3MlV3a29nUVA5VmxwR2w1Sm5BNWpFcnVrVjhTZnUyX3pmYXpqY3VNVDQ1VHRpeHNmeXpDNnN4eUxlbUgwLXF2UE1qYkhZWWE3YU9iVkxObG1xTUZjZzdoTjdYUkRaVldjc0FnVEZhWHdGQQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 36,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.08,
+      "sentiment_7d_avg": null
+    },
+    "trade_tariff": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "installation_demand": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 36,
+    "sentiment_distribution": {
+      "positive": 5,
+      "neutral": 31,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "xinyi_solar",
+        "count": 1
+      },
+      {
+        "id": "gcl",
+        "count": 1
+      },
+      {
+        "id": "longi",
+        "count": 1
+      },
+      {
+        "id": "array",
+        "count": 1
+      },
+      {
+        "id": "sungrow",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 36
+      },
+      {
+        "id": "trade_tariff",
+        "count": 2
+      },
+      {
+        "id": "installation_demand",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 422,
+    "dup_title": 230,
+    "too_old": 104,
+    "gate1_blocked": 37,
+    "gate2_blocked": 6,
+    "passed": 45,
+    "pass_rate": "23.4%",
+    "gate2_block_rate": "3.1%",
+    "gate2_samples": [
+      "ARRAY Technologies to Participate in Upcoming Investor Conference - Yahoo Finance Singapore",
+      "BNP Paribas Downgrades Array Technologies(ARRY.US) to Hold Rating - Moomoo",
+      "ARRAY to Attend Goldman Sachs Investor Conference Jan. 7 - StockTitan",
+      "Morgan Stanley upgrades Array Technologies to Overweight from Equal-Weight, keeps price target at $6",
+      "Sungrow Power Supply Co. Ltd. TDR Overview (SUNGROW80) - Barron's"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 36 則事件，焦點為信義光能、協鑫科技、隆基綠能相關動態：「How a 350 MW solar farm in China powered its own maintenance」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "How a 350 MW solar farm in China powered its own maintenance（太陽能產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Yantai Field Test: Tiger Neo 3.0 Delivers a 6.38% Per-Watt Energy Yield Gain ...（太陽能產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "裝機需求持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

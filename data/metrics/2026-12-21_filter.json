@@ -1,0 +1,16 @@
+{
+  "total_raw": 422,
+  "dup_title": 230,
+  "no_date": 0,
+  "too_old": 104,
+  "gate1_fail": 37,
+  "gate2_fail": 6,
+  "passed": 45,
+  "gate2_samples": [
+    "ARRAY Technologies to Participate in Upcoming Investor Conference - Yahoo Finance Singapore",
+    "BNP Paribas Downgrades Array Technologies(ARRY.US) to Hold Rating - Moomoo",
+    "ARRAY to Attend Goldman Sachs Investor Conference Jan. 7 - StockTitan",
+    "Morgan Stanley upgrades Array Technologies to Overweight from Equal-Weight, keeps price target at $6",
+    "Sungrow Power Supply Co. Ltd. TDR Overview (SUNGROW80) - Barron's"
+  ]
+}
