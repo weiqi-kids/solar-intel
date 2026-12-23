@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-23",
+  "date_range": {
+    "start": "2026-12-17",
+    "end": "2026-12-23"
+  },
+  "generated_at": "2026-12-23T15:20:54.091560Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "array-2026-12-17-032",
+      "date": "2026-12-17",
+      "title": "Array Technologies raised ahead of Shoals merger, SolarEdge cut at Morgan Stanley (ARRY) - Seeking Alpha",
+      "importance_score": 0.7
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 165,
+      "last_week": 58,
+      "week_over_week_change": "+184%",
+      "sentiment_this_week": 0.06
+    },
+    "trade_tariff": {
+      "this_week": 8,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.06
+    },
+    "installation_demand": {
+      "this_week": 5,
+      "last_week": 5,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.3
+    },
+    "grid_parity": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "tongwei": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 7
+    },
+    "gcl": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "ja_solar": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "array": {
+      "event_count": 8,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "trina": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "jinko": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "sungrow": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "xinyi_solar": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "longi": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "maxeon": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 235,
+        "last": 238,
+        "change_pct": -1.3
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-17",
+      "event_count": 45,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-18",
+      "event_count": 53,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-19",
+      "event_count": 16,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-20",
+      "event_count": 7,
+      "sentiment_avg": 0.25
+    },
+    {
+      "date": "2026-12-21",
+      "event_count": 43,
+      "sentiment_avg": 0.1
+    },
+    {
+      "date": "2026-12-22",
+      "event_count": 41,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-23",
+      "event_count": 30,
+      "sentiment_avg": 0.08
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-17 ~ 2026-12-23）共 235 則事件，重點為「Array Technologies raised ahead of Shoals merge...」。通威表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "Array Technologies",
+        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "晶科能源",
+        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "陽光電源",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

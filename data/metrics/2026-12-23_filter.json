@@ -1,0 +1,16 @@
+{
+  "total_raw": 422,
+  "dup_title": 223,
+  "no_date": 0,
+  "too_old": 111,
+  "gate1_fail": 39,
+  "gate2_fail": 7,
+  "passed": 42,
+  "gate2_samples": [
+    "Daqo New Energy Corp. Stocks - Oninvest",
+    "ARRAY Technologies to Participate in Upcoming Investor Conference - StreetInsider",
+    "ARRAY Technologies to Participate in Upcoming Investor Conference - www.marketscreener.com",
+    "BNP Paribas Downgrades Array Technologies(ARRY.US) to Hold Rating - Moomoo",
+    "Morgan Stanley upgrades Array Technologies to Overweight from Equal-Weight, keeps price target at $6"
+  ]
+}
