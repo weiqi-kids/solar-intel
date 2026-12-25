@@ -13,8 +13,8 @@
   },
   "tongwei": {
     "earliest": "2004-03-02",
-    "latest": "2026-12-24",
-    "count": 5576,
+    "latest": "2026-12-25",
+    "count": 5577,
     "history_complete": true
   },
   "gcl": {
@@ -25,20 +25,20 @@
   },
   "longi": {
     "earliest": "2012-04-11",
-    "latest": "2026-12-24",
-    "count": 3573,
+    "latest": "2026-12-25",
+    "count": 3574,
     "history_complete": true
   },
   "ja_solar": {
     "earliest": "2010-08-10",
-    "latest": "2026-12-24",
-    "count": 3975,
+    "latest": "2026-12-25",
+    "count": 3976,
     "history_complete": true
   },
   "trina": {
     "earliest": "2020-06-10",
-    "latest": "2026-12-24",
-    "count": 1588,
+    "latest": "2026-12-25",
+    "count": 1589,
     "history_complete": true
   },
   "canadian_solar": {
@@ -61,8 +61,8 @@
   },
   "risen": {
     "earliest": "2010-09-02",
-    "latest": "2026-12-24",
-    "count": 3958,
+    "latest": "2026-12-25",
+    "count": 3959,
     "history_complete": true
   },
   "maxeon": {
@@ -97,8 +97,8 @@
   },
   "sungrow": {
     "earliest": "2011-11-02",
-    "latest": "2026-12-24",
-    "count": 3678,
+    "latest": "2026-12-25",
+    "count": 3679,
     "history_complete": true
   },
   "nextracker": {

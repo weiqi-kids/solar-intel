@@ -1,5 +1,62 @@
 [
   {
+    "id": "ja_solar-2026-12-25-001",
+    "date": "2026-12-25",
+    "companies": [
+      "ja_solar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "[SMM PV News] PV + New Materials | Successful Grid Connection of Jingruiteng Wuxi JA Solar Weilan 4.7 MW Distributed PV Project - Shanghai Metals Market",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowJBVV95cUxQNXhMYVQzS0FqeVQwYVczTExONGZjREdmeDVDNEYyMlhhV1V2MXNiY2c5MUZvWFNqTzlYYi1HOFU1T1ZWUkxTRHZrQWhFSjBCUU14VXJaRzhycVhuWEpaS012RjQ0N3hxTDhJbEwyaE",
+    "sources": [
+      {
+        "name": "ja_solar",
+        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNXhMYVQzS0FqeVQwYVczTExONGZjREdmeDVDNEYyMlhhV1V2MXNiY2c5MUZvWFNqTzlYYi1HOFU1T1ZWUkxTRHZrQWhFSjBCUU14VXJaRzhycVhuWEpaS012RjQ0N3hxTDhJbEwyaEN3bS1xUVlMamViamJIU1Jqblo5WTdTSUFxb3VpUlp1MjhGcDBsOHo4djZmMjR4Nk51eVlBbWxheF8wYU5hNGRLVUg1aDVKVV82YjFhTEpHbWVLZDcyUDlTbDV5U182RHBjT2JxV2NYc1MzVm9sZ3lEVVF3dDRUYlNXZmxfczFvYXhvRjNpZkFpTDV3dV9IS0wtN1lndVdQNkVGRnNBck12aGE4dDVjeW5NdVV3Um5GV2NsTFk?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-002",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Agrivoltaic system increases grape production at Spanish vineyard",
+    "summary": "<p>A 10.4 kWp pilot agrivoltaic installation at Cortijo El Cura Eco-Bodega in Almería, Spain, increased Merlot grape production by 2.2% compared with an unshaded control area. The study also found hig",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/25/agrivoltaic-system-increases-grape-production-at-spanish-vineyard/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-25-003",
+    "date": "2026-12-25",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Abandoned coal ash dump gets second life as 140,000-panel solar plant - Interesting Engineering",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5Xd0tGanVocGZqLU5ZcHRfX1FMMS1ZTzFuOTYxVmhCVlp4TDgtWERPbzEwdmFSYmNqSE9WbjFobG51cFZpdXB3cnc0V1RDa3NfOGZUWTBsMjNfUXllQWFSa01KZmh4SjlDclZWXzJYR0",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Xd0tGanVocGZqLU5ZcHRfX1FMMS1ZTzFuOTYxVmhCVlp4TDgtWERPbzEwdmFSYmNqSE9WbjFobG51cFZpdXB3cnc0V1RDa3NfOGZUWTBsMjNfUXllQWFSa01KZmh4SjlDclZWXzJYR0pZTnplMDFXNnFR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-24-001",
     "date": "2026-12-24",
     "companies": [],
@@ -158,6 +215,120 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/23/american-solar-energy-society-opens-call-for-participation-for-solar-2027/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "trina-2026-12-24-010",
+    "date": "2026-12-24",
+    "companies": [
+      "trina"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Trina Solar Ltd Class A Market Cap – SSE:688599 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFBnN2pVMnpITXZmNkh2NXpWaDFEUExyZHp3SExkdHlDSXhVbHBNcXc2RWt5V1psNFRsMHdaYXJleXBObUE1NGtmczNwR2lsM3Z0MEFuM1lWQUQtNkxOdGlNaVJqakswbW5IOS1pc1RTZH",
+    "sources": [
+      {
+        "name": "trina",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnN2pVMnpITXZmNkh2NXpWaDFEUExyZHp3SExkdHlDSXhVbHBNcXc2RWt5V1psNFRsMHdaYXJleXBObUE1NGtmczNwR2lsM3Z0MEFuM1lWQUQtNkxOdGlNaVJqakswbW5IOS1pc1RTZHNMZjJmNldlSA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "jinko-2026-12-24-011",
+    "date": "2026-12-24",
+    "companies": [
+      "jinko"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Redefining Solar Performance in Africa: JinkoSolar’s Joanna Zhuo on Tiger Neo 3.0 and the 2027 Outlook - SolarQuarter",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdWlnWjVueFpyc2dlSEVXVU5ZR1FleGdnMm5GTm9xcHdZYmZYaE5BUXg4QkNiRDhtd3VIa093SUNCcTJSSURCLWtJMDRiNG92cFRRUVI5QUszYldiaFlEeDdzX1VzTUdwWkZRdlR2Yk",
+    "sources": [
+      {
+        "name": "jinko",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdWlnWjVueFpyc2dlSEVXVU5ZR1FleGdnMm5GTm9xcHdZYmZYaE5BUXg4QkNiRDhtd3VIa093SUNCcTJSSURCLWtJMDRiNG92cFRRUVI5QUszYldiaFlEeDdzX1VzTUdwWkZRdlR2Ykd1dXdZLWFZeUxlVjFTRGhDNy1LelVmR2pMNmUwaUNoTkRCamRXR1pCMHFQZXJpa3RGRXlqaTRHTWVWQ1ZWTzdKWFBsRmFTa2ZVSjREdmhyOFdPZmZWZEdVSS1Va0RuV1NVM2Iw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "maxeon-2026-12-24-012",
+    "date": "2026-12-24",
+    "companies": [
+      "maxeon"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Maxeon Solar Technologies, Ltd. (5QJ1.F) insider ownership and holdings - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE41SFFQdVRaWkpzLWltNTZkVWV6Und2aG5zZDU5UkQ0N0l3azZFaDNEeC0wS3AzdnJpT2lja0RQOUE0QXpORTZiaVlhMmpCOTc2NFo4RmlpQmVEWkNCRjhkWkdpZmwxbFow?oc=5\" tar",
+    "sources": [
+      {
+        "name": "maxeon",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41SFFQdVRaWkpzLWltNTZkVWV6Und2aG5zZDU5UkQ0N0l3azZFaDNEeC0wS3AzdnJpT2lja0RQOUE0QXpORTZiaVlhMmpCOTc2NFo4RmlpQmVEWkNCRjhkWkdpZmwxbFow?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-013",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "One of the US’s largest solar farms just added 2 million panels",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Mammoth-Solar_5-1.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\" id=\"h-\">Indi",
+    "sources": [
+      {
+        "name": "electrek_solar",
+        "url": "https://electrek.co/2026/12/24/one-of-the-us-largest-solar-farms-just-added-2-million-panels-mammoth/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-014",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "MVRDV \"pushes the boundaries of what we see as normal\" with photovoltaic-covered building in Taiwan - Dezeen",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5rbEJOZHpHRTQtNU5UNWxmM01rVzlLUEZHS2J5TFhxeTN6UWEyOVRTdjluMEZfbTBJd0tUVnNGRXBaMUlCZGZjTmpvd0F3cXZRQXJuNjc1dTd5TTctY2dGaEN6Tmg4Zjh0NE5aRG9IOA",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rbEJOZHpHRTQtNU5UNWxmM01rVzlLUEZHS2J5TFhxeTN6UWEyOVRTdjluMEZfbTBJd0tUVnNGRXBaMUlCZGZjTmpvd0F3cXZRQXJuNjc1dTd5TTctY2dGaEN6Tmg4Zjh0NE5aRG9IOA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-24-015",
+    "date": "2026-12-24",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "‘We came up with the recipe for the perfect solar panel in Ireland’ - pv magazine Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT1lSZ2Fobl94N1N3dUczWEtrTy1wenBTNnFPSnE4QnNEQUNaQ2tVck5wNVJ4cnRoZ25nSDFUbkY3YlExZVVySnIycnpyLXlpb1JPTVlBNWRYRV9SYkZfS3Zab2h1WTJxaVlrN3pvWE",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT1lSZ2Fobl94N1N3dUczWEtrTy1wenBTNnFPSnE4QnNEQUNaQ2tVck5wNVJ4cnRoZ25nSDFUbkY3YlExZVVySnIycnpyLXlpb1JPTVlBNWRYRV9SYkZfS3Zab2h1WTJxaVlrN3pvWEZBaUFEdEFad3NQZVBJaURCbUVjNVpjcHVQYnFudTA5NE9MOGtQLW9mU0tLM21McEF3cjZ4c0d2OUE?oc=5",
         "type": "rss"
       }
     ]
@@ -930,6 +1101,84 @@
     ]
   },
   {
+    "id": "xinyi_solar-2026-12-23-043",
+    "date": "2026-12-23",
+    "companies": [
+      "xinyi_solar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Xinyi Solar Holdings Ltd (13X.HM) company profile and facts - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vX0xsT2Zmc1dTWlJFM0VhYm85TXZlYUZRR2tza21kYnJqZ2dPdGZvUjJLNDctRkdRTW16dG1qWmIwenhOTUpKOTRtUEJPcEstR0J5S194LWowUHJmZnBB?oc=5\" target=\"_blank\"",
+    "sources": [
+      {
+        "name": "xinyi_solar",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vX0xsT2Zmc1dTWlJFM0VhYm85TXZlYUZRR2tza21kYnJqZ2dPdGZvUjJLNDctRkdRTW16dG1qWmIwenhOTUpKOTRtUEJPcEstR0J5S194LWowUHJmZnBB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-23-044",
+    "date": "2026-12-23",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "GCL Technology Holdings Limited Market Cap – HKEX:3800 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBONnloNFRoeFdJWVFwUmlBd2QwZVpMajVpUEF0LUpXU1ZWc214SFVxSW5sWW44aHRudFBkTE5fVTlQeW4teHVYWERkbkRNN1FtODIxc0hsQTNveW9rbXpDb2FxWGRKX1phYU5HT3I4ck",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBONnloNFRoeFdJWVFwUmlBd2QwZVpMajVpUEF0LUpXU1ZWc214SFVxSW5sWW44aHRudFBkTE5fVTlQeW4teHVYWERkbkRNN1FtODIxc0hsQTNveW9rbXpDb2FxWGRKX1phYU5HT3I4ckN3U1dZWEhB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ja_solar-2026-12-23-045",
+    "date": "2026-12-23",
+    "companies": [
+      "ja_solar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "JA Solar Technology Co., Ltd. Class A Market Cap – SZSE:002459 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE54dS1POFUtdFhfenF1cnB6ZldULUEwQmctSEd5cUV4TG5vZXNRQXZRdkNFWThxVk1hZERUdFBERmE5U0hXVTV6YlZHcjZ3UkZ0Y2Zta1pyS1FvSFg4UjY4cVNIRzFyd205YlZ5QlhCQl",
+    "sources": [
+      {
+        "name": "ja_solar",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54dS1POFUtdFhfenF1cnB6ZldULUEwQmctSEd5cUV4TG5vZXNRQXZRdkNFWThxVk1hZERUdFBERmE5U0hXVTV6YlZHcjZ3UkZ0Y2Zta1pyS1FvSFg4UjY4cVNIRzFyd205YlZ5QlhCQl9lWlQ5d3dFZ2tR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "maxeon-2026-12-23-046",
+    "date": "2026-12-23",
+    "companies": [
+      "maxeon"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Maxeon Solar Technologies, Ltd. Market Cap – LS:A40P1Y - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBheUdEbFEzWmtzT2xDZ05qaGpxLVNsQ0ZiQVRyRzByOEtYRkdXR19tdEItNnNxTkpUSXVKMkFBdjJKNlB3OEJySVAyMjZWbnJIbVpycU1XSDA2X2RCcWYtVmlCckFJYUh1SWJScy1kSn",
+    "sources": [
+      {
+        "name": "maxeon",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBheUdEbFEzWmtzT2xDZ05qaGpxLVNsQ0ZiQVRyRzByOEtYRkdXR19tdEItNnNxTkpUSXVKMkFBdjJKNlB3OEJySVAyMjZWbnJIbVpycU1XSDA2X2RCcWYtVmlCckFJYUh1SWJScy1kSnJtS0QzUlpF?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "xinyi_solar-2026-12-22-001",
     "date": "2026-12-22",
     "companies": [
@@ -1686,6 +1935,24 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/22/hydrogen-fuel-cell-tram-trains-korea-china-romania-italy/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "longi-2026-12-22-042",
+    "date": "2026-12-22",
+    "companies": [
+      "longi"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "LONGi Green Energy Technology Co., Ltd. Class A Market Cap – SSE:601012 - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5VWDlPcFlTQ0FzS2xPd0lQSDJ2eUw4NC16YnJ5VGxHaU5HX0swUzdrTmhwRkVid1dsM05vVkM2YkJnNXdpTzM5eWgzS2NDdnFaeE9HTGJfN2NyU25Sa3RtTmd5MjN4d3BpYXNPcjJfeH",
+    "sources": [
+      {
+        "name": "longi",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VWDlPcFlTQ0FzS2xPd0lQSDJ2eUw4NC16YnJ5VGxHaU5HX0swUzdrTmhwRkVid1dsM05vVkM2YkJnNXdpTzM5eWgzS2NDdnFaeE9HTGJfN2NyU25Sa3RtTmd5MjN4d3BpYXNPcjJfeHpQUW9iYm42bg?oc=5",
         "type": "rss"
       }
     ]
@@ -2610,6 +2877,26 @@
     ]
   },
   {
+    "id": "meyer_burger-2026-12-20-008",
+    "date": "2026-12-20",
+    "companies": [
+      "meyer_burger"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Meyer Burger (Holding) court approves $1.65 million allowed WARN claim taking 65% of unsecured payouts until paid - ElevenFlo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBWSlVsVFktZ1BtaTJfWG1BQ1V6Xy1hWld4RHRpWjN4THVJekFhYXgwRGxOUWFzVUZNY3NwTlVTeHI1Z0dqQktoR09sejNSNlJIMzZxRGJ4UHMwUU9hVFhPOU54X1RsMVcwS3hpc1NHOU",
+    "sources": [
+      {
+        "name": "meyer_burger",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWSlVsVFktZ1BtaTJfWG1BQ1V6Xy1hWld4RHRpWjN4THVJekFhYXgwRGxOUWFzVUZNY3NwTlVTeHI1Z0dqQktoR09sejNSNlJIMzZxRGJ4UHMwUU9hVFhPOU54X1RsMVcwS3hpc1NHOUZxaHVwamc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "unknown-2026-12-19-001",
     "date": "2026-12-19",
     "companies": [],
@@ -2905,6 +3192,46 @@
       {
         "name": "risen",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMUVBUTg3bkZabmR3Sk00TUd6TUptTV9YX2dGczR5MzFaSzI2Vjl0VmZmOUhITlV1OFNIU3ZKTVByakJSeGs0TUFMaG9saWkzNWJrcDFIdGFuVFBtcnJTTGs2aDlwYVFwOWN5X3BYa2hhQ0VBdUVhLW5oZFoxS1JqdmpZMTZxV0lmQVd5TFRKWEpCUGFtNEE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "xinyi_solar-2026-12-19-017",
+    "date": "2026-12-19",
+    "companies": [
+      "xinyi_solar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "XINYI SOLAR HLDG UNSP/ADR (XISHY) Stock Price and Data - Business Insider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5lUm5WajktQnRyUzFhNHJ2aFFPRVNJR3lhNnFuc3JZdUc5NTBpYmh1WFpxRmpLUU1oRUdsQmx1OUVFcnFRNzRkWFlvbW9pcGdaM3gtRXByWFJYRXREdmNXTmxnckFfZVpKc0E?oc=5\" ",
+    "sources": [
+      {
+        "name": "xinyi_solar",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lUm5WajktQnRyUzFhNHJ2aFFPRVNJR3lhNnFuc3JZdUc5NTBpYmh1WFpxRmpLUU1oRUdsQmx1OUVFcnFRNzRkWFlvbW9pcGdaM3gtRXByWFJYRXREdmNXTmxnckFfZVpKc0E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "gcl-2026-12-19-018",
+    "date": "2026-12-19",
+    "companies": [
+      "gcl"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "GCL TECHNOLOGY HLDGS LTD (GCPEF) Stock Price and Data - Business Insider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFB2dldzVmVDNzRaSThUVktNRW5GQ1gzNnEzRkxIVWo1TEJTSlZ2MW1aV3luS2l6RVhXYUhBb01ROUsyMDc0VGZHbDYtdWE5dUI0TF9TdzZjcVkyb3FWbUxRbDJ0aDU3NVZxeVE?oc=5\" ",
+    "sources": [
+      {
+        "name": "gcl",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2dldzVmVDNzRaSThUVktNRW5GQ1gzNnEzRkxIVWo1TEJTSlZ2MW1aV3luS2l6RVhXYUhBb01ROUsyMDc0VGZHbDYtdWE5dUI0TF9TdzZjcVkyb3FWbUxRbDJ0aDU3NVZxeVE?oc=5",
         "type": "rss"
       }
     ]

@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-25",
+  "date_range": {
+    "start": "2026-12-19",
+    "end": "2026-12-25"
+  },
+  "generated_at": "2026-12-25T15:19:54.215083Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "array-2026-12-21-012",
+      "date": "2026-12-21",
+      "title": "How a 350 MW solar farm in China powered its own maintenance",
+      "importance_score": 0.7
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 112,
+      "last_week": 123,
+      "week_over_week_change": "-9%",
+      "sentiment_this_week": 0.04
+    },
+    "trade_tariff": {
+      "this_week": 8,
+      "last_week": 1,
+      "week_over_week_change": "+700%",
+      "sentiment_this_week": -0.06
+    },
+    "installation_demand": {
+      "this_week": 2,
+      "last_week": 9,
+      "week_over_week_change": "-78%",
+      "sentiment_this_week": 0.5
+    }
+  },
+  "company_7d_summary": {
+    "xinyi_solar": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "gcl": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "longi": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "array": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "sungrow": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "trina": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "jinko": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "maxeon": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "ja_solar": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 175,
+        "last": 263,
+        "change_pct": -33.5
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-19",
+      "event_count": 18,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-20",
+      "event_count": 8,
+      "sentiment_avg": 0.22
+    },
+    {
+      "date": "2026-12-21",
+      "event_count": 43,
+      "sentiment_avg": 0.1
+    },
+    {
+      "date": "2026-12-22",
+      "event_count": 42,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-23",
+      "event_count": 46,
+      "sentiment_avg": 0.11
+    },
+    {
+      "date": "2026-12-24",
+      "event_count": 15,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-25",
+      "event_count": 3,
+      "sentiment_avg": 0.17
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-19 ~ 2026-12-25）共 175 則事件，重點為「How a 350 MW solar farm in China powered its ow...」。事件量較上週減少，市場進入觀望階段。",
+    "watchlist": [
+      {
+        "company": "信義光能",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Array Technologies",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "晶科能源",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
