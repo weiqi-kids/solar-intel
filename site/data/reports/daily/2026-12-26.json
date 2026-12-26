@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:33:23.176870Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-26-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Santa Fe inaugurated a $6.5 million photovoltaic park that will generate clean energy for 3,200 homes - Noticias Ambientales",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQLUZlcl9mV1U5R2VKb0NHbVFyeDlYSUtOaTJZaDd6Z3FfZ0xEQXc1Tjh4NWlNanV5Yi11VlJ6aDAzVzk5dkg4aGN4dU1XVDRDZVNhT2FSci01bi1JdDU5c2lXS2tWMzN5aTF1aU9NZFhfWURfWm12OU1jYjgzNk5qZjhZbzktUDREWG5ha041VWVZSUUwRGExSnJpMjkzZWtoSWZ5OXNyUUFkMTJBWlpMV2JPcmp6ZDI3ellCMUhZcFplOHIwYy1KVzl0c0JvOXlBSTgzQUx30gHbAUFVX3lxTE9mekV4RlQyZTBKYUUtblNESWQ1SVpzT2xENEltc0NZZGFMOWQta3BEdUFTUXR4em5MbmVaVXc2V2g3QUFaYXY2bDl4TkVtTnp6MEZNWnRwQllTRDBmTmRhRHJlWWU1STdFOU5FQXJCSk9POXppOWZ6ckRDQ3dGOVVOX1ZIYzJuZVBFNDVPQXUxVkhsNjRSd1RGRjFGd2ZJSl9aTWVuLU1VdDBuOXYwLVZSaXBNcXE3cUFLTkpRTWw5VHktQWRfNDMwVFF6YjYtRTJqOWhkV2F5OU43Yw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-26-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Évora City Council issues unfavorable opinion on €475 million solar power plant project - Portugal Resident",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR3RMajZRa1o5aW0teGpfdUJsVXFxQ2QtNldKaE9KSVloaEY4X3AtVUpYRWgtci1wcm4yQUZ0NG42aGpDa3MwTEV3bFktZHQwSElaMnJnMkdhT2RuTWdmR0Y2bHI3Z0dIQy1majB5T09RVDJtdGFqWmk0aExpMTVOOEh6bWdUXzZPTDRrUVpGTm9lZHlneXUtZk9OVVBDMnRaQ2RidlowUTU3VEJrTXJGQko4dFBwOGRlMXZJVzhB?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-26-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.17,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 422,
+    "dup_title": 260,
+    "too_old": 113,
+    "gate1_blocked": 34,
+    "gate2_blocked": 11,
+    "passed": 4,
+    "pass_rate": "2.5%",
+    "gate2_block_rate": "6.8%",
+    "gate2_samples": [
+      "DQ: Daqo New Energy Corp. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+      "What Daqo New Energy (DQ) Bears Spotted Before A 68% Slide - Yahoo Finance",
+      "Xinjiang Daqo New Energy Co. Ltd. Class A Market Cap – SSE:688303 - TradingView",
+      "Daqo New Energy Corp. (5DQ2.MU) Seasonal returns chart - Yahoo Finance UK",
+      "Daqo New Energy Corp. (5DQ2.MU) Seasonal returns chart - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為太陽能產業通用相關動態：「Santa Fe inaugurated a $6.5 million photovoltaic park tha...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Santa Fe inaugurated a $6.5 million photovoltaic park that will generate clea...（太陽能產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Évora City Council issues unfavorable opinion on €475 million solar power pla...（太陽能產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
