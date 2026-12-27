@@ -1,0 +1,16 @@
+{
+  "total_raw": 382,
+  "dup_title": 231,
+  "no_date": 0,
+  "too_old": 93,
+  "gate1_fail": 36,
+  "gate2_fail": 16,
+  "passed": 6,
+  "gate2_samples": [
+    "DQ: Daqo New Energy Corp. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+    "What Daqo New Energy (DQ) Bears Spotted Before A 68% Slide - Yahoo Finance",
+    "Xinjiang Daqo New Energy Co. Ltd. Class A Market Cap – SSE:688303 - TradingView",
+    "Daqo New Energy Corp. (0I74.IL) Seasonal returns chart - Yahoo Finance UK",
+    "Daqo New Energy Corp. (5DQ2.MU) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}

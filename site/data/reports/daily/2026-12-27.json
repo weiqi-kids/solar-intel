@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T14:57:22.051470Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-27-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Switzerland's railway tracks have solar panels & trains can run right over them. Internet says US could cr - The Economic Times",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQWThTay10UkEtREtTRXFDMzM5eXdlZlZHUW1ZRWlJU2pudmJWcjRmdWZDdzJzMlZjNkFpajFVVUh2a0Z0eGdCUDhMbnpad1RIaWVJU19relZhUFVjQi1TcWdvVnRwN2xxWWpkcXNlUkNQSzBtcEdJaWlUSGpoTnBNWUhvbXhVbjlWM3RCbmlOWGhfUzNKcTJZdGh1UnV6QVdlRnhncUt2cE9NOU85TXZ0YmtjZmxVNlNIUjI1VTNvWFJSUlg4M1psa094Q21MUjUxa0h2cGdobTIyV0NpUjZTVEtxdk90ejIwWEtIcl9CVmJUVTlENUVhMG1UdjhnRUJlTlVyQXRqd2NSbzUwLTFpdEJVN3pkVWVaZGFvTXRGWTE2U3JHbzVNWGI0M0psdEZld1J3WVRvSEsyYk81ZkQzOHU3LWk3eXIyTUJSMjVaLV9sMndvTWJkVHFzdzZKRS1xV0RpTFBB0gHrAkFVX3lxTE1wNzdpTHZDb1RuWDhHeDU2aHJYZkRiUmdLUXBuUmFDWlZoNzlJWlByazEyeFpOSjd6YVJEeGU4VE85QUl5YkF0cjNSSWIxRjctS19hQmdIYllHVC11UXMtYzVtcG1zZnpEenFMMGkyTWZQSlpfSDNUTFBSRHdBQndyNnJpLTh2R0JIVXh0UHc1MnRPX0dtVGtsV2xnbERaWVc3S2RSMjU1ZFVtTzhFNGt4Q0t5VE9YakFESlhlZXJXVU44YXRBbmlQQzVPWnpFdDJkZTllNzhaeEpra0QzTmNWTEl3QjZIU0VrR2pkMHBrdm1taGdXZVFoTGFHZEEyTlNLaG40dmt5TUJRWFZxRzlwaXltWkZlUlBzU2dvM0tMb3lkWG1oMlBCYlhkMmlMR2JVT19CbWpHRHRWWTE1LUxOZ2c2ZjJiLTNFMi12T3MzS0kwdVZnbTdFdjBUMmdqbFpQdFc3STVqQU5iSQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-27-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Solar Panels Between Train Tracks? Swiss Railway Experiment Has People Asking How It Works - International Business Times UK",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb3BJbTlhZFNXcGplUFpMOUxnY0RMMDVvaDYxZ2NFNzF0eVlKdjlpSGFvN1p3ZHhXZ1BaQ1lCU21hLVdNQ1NONUR5cjlZWS1WODViZ1A4SnFlM1lfVk9qMHo3NHZoaEpYQkJ5eWpzdHYycEFxMDNjaVNTdWF4NW5VWXpVLUtBNmsyS1hj?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 382,
+    "dup_title": 231,
+    "too_old": 93,
+    "gate1_blocked": 36,
+    "gate2_blocked": 16,
+    "passed": 6,
+    "pass_rate": "4.0%",
+    "gate2_block_rate": "10.6%",
+    "gate2_samples": [
+      "DQ: Daqo New Energy Corp. Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+      "What Daqo New Energy (DQ) Bears Spotted Before A 68% Slide - Yahoo Finance",
+      "Xinjiang Daqo New Energy Co. Ltd. Class A Market Cap – SSE:688303 - TradingView",
+      "Daqo New Energy Corp. (0I74.IL) Seasonal returns chart - Yahoo Finance UK",
+      "Daqo New Energy Corp. (5DQ2.MU) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為太陽能產業通用相關動態：「Switzerland's railway tracks have solar panels & trains c...」。主要關注主題為太陽能產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Switzerland's railway tracks have solar panels & trains can run right over th...（太陽能產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Solar Panels Between Train Tracks? Swiss Railway Experiment Has People Asking...（太陽能產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
