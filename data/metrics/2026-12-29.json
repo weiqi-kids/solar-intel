@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-29",
+  "total_events": 27,
+  "by_company": {
+    "daqo": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    },
+    "xinyi_solar": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "longi": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "ja_solar": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 26,
+      "sentiment_avg": -0.06
+    },
+    "installation_demand": {
+      "count": 2,
+      "sentiment_avg": 0.5
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": [
+    {
+      "from": "daqo",
+      "to": "xinyi_solar",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ]
+}

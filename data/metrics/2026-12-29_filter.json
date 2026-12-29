@@ -1,0 +1,16 @@
+{
+  "total_raw": 422,
+  "dup_title": 216,
+  "no_date": 0,
+  "too_old": 117,
+  "gate1_fail": 36,
+  "gate2_fail": 17,
+  "passed": 36,
+  "gate2_samples": [
+    "What Daqo New Energy (DQ) Bears Spotted Before A 68% Slide - Yahoo Finance",
+    "Daqo New Energy’s Subsidiary Xinjiang Daqo Provides Update on Final Judgement of its Litigation Even",
+    "Daqo New Energy Shares Rise After Court Ruling - www.marketscreener.com",
+    "Daqo New Energy Corp. (0I74.IL) Seasonal returns chart - Yahoo Finance UK",
+    "Daqo New Energy Corp. Stocks - Oninvest"
+  ]
+}
