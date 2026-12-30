@@ -1,0 +1,16 @@
+{
+  "total_raw": 402,
+  "dup_title": 205,
+  "no_date": 0,
+  "too_old": 110,
+  "gate1_fail": 39,
+  "gate2_fail": 9,
+  "passed": 39,
+  "gate2_samples": [
+    "What Daqo New Energy (DQ) Bears Spotted Before A 68% Slide - Yahoo Finance",
+    "Daqo New Energy’s Subsidiary Xinjiang Daqo Provides Update on Final Judgement of its Litigation Even",
+    "Daqo New Energy (DQ) Up 3.6%: GF Value $8.62 vs $10.29 - GuruFocus",
+    "Daqo New Energy Corp. (0I74.IL) Seasonal returns chart - Yahoo Finance UK",
+    "Risen Energy Co., Ltd. Class A Market Cap – SZSE:300118 - TradingView"
+  ]
+}
