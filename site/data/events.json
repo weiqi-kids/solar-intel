@@ -1,5 +1,430 @@
 [
   {
+    "id": "xinyi_solar-2026-12-31-001",
+    "date": "2026-12-31",
+    "companies": [
+      "xinyi_solar"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Xinyi Glass and Xinyi Solar Disclose Malaysian Entities' Solar Panel Pact - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOODhHQXBUOEkzNl9XcFFIenkxZWRjMUd2R0JoNXE4Z0MzTGhJQ0E0Tkp4QlY4Sm1QT3hheFJTRFR0bjlKNFpabUllaFpwNEJLRnR0QWV4X21Rb1IxSERjYmpZWThSal84RW12QUh1Vz",
+    "sources": [
+      {
+        "name": "xinyi_solar",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOODhHQXBUOEkzNl9XcFFIenkxZWRjMUd2R0JoNXE4Z0MzTGhJQ0E0Tkp4QlY4Sm1QT3hheFJTRFR0bjlKNFpabUllaFpwNEJLRnR0QWV4X21Rb1IxSERjYmpZWThSal84RW12QUh1VzN2SDhqbkJxTmN3MzE0MHllZUVZdF9McTdEcUZjLWRHQ2Rlc2ZmY2gyaGI0Q19QRTM0NGk2WWZod2tPZmhzeVZIQW95UEpwM2RjZWdYeTF4NmNKVzQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "tongwei-2026-12-31-002",
+    "date": "2026-12-31",
+    "companies": [
+      "tongwei"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Tongwei begins mass production of residential solar module up to 490 W - energynews.pro",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxObEdvTV9ZY2ZsdTVIc3V3cGY2MklmSXlBa3lwRnRrS0NNUnR6V0dJbnA3ZV9BX2xaNHFpLWttaFgwVWNRRWI1TFVqZHJHRzJKQXNfYUg3d2JNdlJQY25NSW56SjhsUXZXaDZBNVE4T0",
+    "sources": [
+      {
+        "name": "jinko",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObEdvTV9ZY2ZsdTVIc3V3cGY2MklmSXlBa3lwRnRrS0NNUnR6V0dJbnA3ZV9BX2xaNHFpLWttaFgwVWNRRWI1TFVqZHJHRzJKQXNfYUg3d2JNdlJQY25NSW56SjhsUXZXaDZBNVE4T0huT2VjMWw5VVFBUWxGUHg0VUxsODE5R3BfMGcwMjk1SDdHdlRVRlJodw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-003",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Italian capacity market winners detail awards ahead of Terna report",
+    "summary": "<p>Energy companies Zelestra, Edison, A2A and GreenGo have announced their awards in Italy’s 2028 capacity market auction, although grid operator Terna has not named any winners.</p>\n<p>The post <a hr",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/31/italian-capacity-market-winners-detail-awards-ahead-of-terna-report/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-004",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Swiss energy communities could unlock 650 MW of additional solar",
+    "summary": "<p>Researchers in Switzerland have found that energy communities could significantly accelerate rooftop solar deployment, particularly in multifamily buildings. A nationwide simulation estimates that ",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/31/swiss-energy-communities-could-unlock-650-mw-of-additional-solar/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-005",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations",
+    "summary": "<p>Italy could install around 7 GW of solar capacity in 2026, surpassing last year's deployment as utility-scale and commercial projects drive growth and cumulative capacity approaches 50 GW. New ince",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-italy-closes-in-on-7-gw-of-annual-solar-installations/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-006",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal",
+    "summary": "<p>Iron-air batteries attracted commercial agreements covering tens of gigawatt-hours this year, but the multi-day technology still has little public operating data to show.</p>\n<p>The post <a href=\"h",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-iron-air-storage-lands-a-1-gwh-european-deal/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-007",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Waaree expands solar glass supply with new manufacturing venture in India",
+    "summary": "<p>Waaree Energies will take a 26% stake in a joint venture with Vishakha Renewables to build a 900 tpd solar glass plant, securing supply for up to 8 GW of annual module production.</p>\n<p>The post <",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/31/waaree-expands-solar-glass-supply-with-new-manufacturing-venture-in-india/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-008",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "South Korea designates 14 microgrid zones, four with flow batteries",
+    "summary": "<p>The South Korean government has approved local zones where solar and batteries supply apartments, villages and industrial parks directly under regulatory exemptions that allow direct power trading.",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/31/south-korea-designates-14-microgrid-zones-four-with-flow-batteries/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-009",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Qatari researchers slash solar yield prediction errors in desert climates",
+    "summary": "<p>Researchers at Hamad Bin Khalifa University have developed a PV simulation methodology that accounts for seasonal soiling losses and module degradation. Tested against operational data from a syste",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-010",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Energy Shifts 2026: CATL’s 60 GWh deal puts sodium-ion on the grid map",
+    "summary": "<p>Sodium-ion batteries moved from pilot lines to gigawatt-hour supply agreements and grid projects this year, even as they still cost more than lithium iron phosphate.</p>\n<p>The post <a href=\"https:",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-catls-60-gwh-deal-puts-sodium-ion-on-the-grid-map/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-011",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Solar Yearbook 2026: Spain’s solar market hits a turning point",
+    "summary": "<p>Spain’s solar market slowed sharply in 2026 as negative electricity prices, curtailment and falling PPA revenues undermined standalone projects, despite record photovoltaic generation. Battery stor",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-012",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chinese machines behind US solar push could add 30 GW of ingot capacity",
+    "summary": "<p>China shipped 2,266 silicon crystal pullers to the US in five months, but Beijing's proposed export licensing could limit the support the machines need to run.</p>\n<p>The post <a href=\"https://www.",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2026/12/31/chinese-machines-behind-us-solar-push-could-add-30-gw-of-ingot-capacity/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-013",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Will Advanced Energy Storage Decide Which US Solar Projects Get Financed in 2027?",
+    "summary": "Lenders will not reward a battery simply for being present. They will finance projects that prove how it will earn, how it will perform, who stands behind it and how risks are covered. In 2027, that e",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/31/will-advanced-energy-storage-decide-which-us-solar-projects-get-financed-in-2027/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-014",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "The Steel Bottleneck: Why U.S. Solar Projects Face a Delivery-Certainty Test",
+    "summary": "Domestic-content incentives, constrained steel capacity and competing construction demand are turning delivery certainty into a critical risk for the 2027–2029 solar buildout.",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/31/the-steel-bottleneck-why-u-s-solar-projects-face-a-delivery-certainty-test/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-015",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Austrian engineers develop folding solar panels that protect against hail and generate nearly 40% more energy through sun tracking - Energies Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1lVmRwT1pDWVZkbGxjRkMzQXo0aU1Gd3htTDNWOEFBX0hEZ2F0MDRRM2ItYV9DYzNsZFllemVFYWxIN0pmSzd3RTk3bVJlRGlYejBkNVdOWnVqQmw5SnFSdW9ERmNlSmVRcEJsVWlsdl",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lVmRwT1pDWVZkbGxjRkMzQXo0aU1Gd3htTDNWOEFBX0hEZ2F0MDRRM2ItYV9DYzNsZFllemVFYWxIN0pmSzd3RTk3bVJlRGlYejBkNVdOWnVqQmw5SnFSdW9ERmNlSmVRcEJsVWlsdlc3eDFOU2pWWThIRVJiZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-016",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Qatari researchers slash solar yield prediction errors in desert climates - pv magazine Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUVEOEhnT19hTkE1cUx3UGQyZGctbHhKMHI0NkJVRFdhcnROcVlqSzFpQ21zT19nMk5xWmQzdnhZQTN1UmhYREVPaGIzLURRZllPUUtlakNsbk92MFNYSUVDWm5kRHdnZUoyMHNtMm",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUVEOEhnT19hTkE1cUx3UGQyZGctbHhKMHI0NkJVRFdhcnROcVlqSzFpQ21zT19nMk5xWmQzdnhZQTN1UmhYREVPaGIzLURRZllPUUtlakNsbk92MFNYSUVDWm5kRHdnZUoyMHNtMm05andZT2tWUGdjWXpLRWZjLUN0VjRobVU5TjhmOXl1SkVVNmk0cmszMjRrM0xhSXFwU21MaTA1enJqTmhVUzlUaWJVMA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-017",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Solar Energy Opens New Business Opportunities in Spain - International Business Times",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SWRoa1dONXppZ0V6clB6VmM4TmVFSXluSkRhUEhSZUd2SXpUQmRkaFRObXRMV1RlYnBGRW5QRldmbm9LZ0JmbWpTWnpJREZjTG1JbHNiOXJ0RTJCUkozUlRhYW5id3c?oc=5\" targ",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52SWRoa1dONXppZ0V6clB6VmM4TmVFSXluSkRhUEhSZUd2SXpUQmRkaFRObXRMV1RlYnBGRW5QRldmbm9LZ0JmbWpTWnpJREZjTG1JbHNiOXJ0RTJCUkozUlRhYW5id3c?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-018",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Thailand connects solar-plus-storage project supplied with 48 MW by Hanersun - energynews.pro",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOTDFyUklQTDRGM1UtcmVlOFpseDhhM2ZVYl9QVTQyTE5zNHBuUkJUXzZabXQtZDlEd0hBa283TGpaVV84QjVDTU1LRXo2TkI2YUxWRURaLVJPQmcyVVo4blh5MXdsc2ZaalAzR0FVbT",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTDFyUklQTDRGM1UtcmVlOFpseDhhM2ZVYl9QVTQyTE5zNHBuUkJUXzZabXQtZDlEd0hBa283TGpaVV84QjVDTU1LRXo2TkI2YUxWRURaLVJPQmcyVVo4blh5MXdsc2ZaalAzR0FVbThBLTFRSmZfZy05MEJyQU1nWnFJd3MyMnROU3IyQlZxVVJrTXdNY2YzV2pmM1V6ZVFW?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-019",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations - pv magazine Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQUjg0eTVQYXNqRXVvOU8yeEs0X1RXREpDRjhoekN1N2RpX1FETHk0Yms0NzA1RTdGTUFqbjZ6eVNydEpmbjNiM3UwZVhoWFhRUXZYZjdBRGZNZm45c2FzN2lzXzkyMEdnLS1VZm9DY0",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUjg0eTVQYXNqRXVvOU8yeEs0X1RXREpDRjhoekN1N2RpX1FETHk0Yms0NzA1RTdGTUFqbjZ6eVNydEpmbjNiM3UwZVhoWFhRUXZYZjdBRGZNZm45c2FzN2lzXzkyMEdnLS1VZm9DY0RzWHF5eHEtWDFNNVdmNWEzWTh0R2N2R24wT1lzRkNyNnNjbnRveDRRcGdSdE5CS0tOSF80SDdrOTQta1NhbFZBZ2FWRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "longi-2026-12-31-020",
+    "date": "2026-12-31",
+    "companies": [
+      "longi"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "LONGi to supply 88 MWp of solar, 240 MWh of batteries to OX2 - energynews.pro",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOWmk1Ykg2RzMxdmZESXF4N3dHVFhTSDBwYjZRdEpsTkt0cW9qSFJ6OHZiOXFWOW5Cc3VpOTBfU3VDM2JRaTNpYmJmU2ZJQ0xiS2s4b242c3hvamtubHRGTDVWRjJWVDI3QXQzQUc3Wk",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWmk1Ykg2RzMxdmZESXF4N3dHVFhTSDBwYjZRdEpsTkt0cW9qSFJ6OHZiOXFWOW5Cc3VpOTBfU3VDM2JRaTNpYmJmU2ZJQ0xiS2s4b242c3hvamtubHRGTDVWRjJWVDI3QXQzQUc3Wk5oMjBQWTlKMXJhWUFLR1NxdldVcjV0TUhQYlE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-021",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China's solar industry stays in the red as new installations fall 48.34% - energynews.pro",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNZkJaSV8zVUN6eTlFeTdvZTFHYjVGWUgySkNHZm51RHZOUmdKbmFfemVUaWdJcWVTOC1kbm1ubFV5bjVvSFlDanRZN3dfM3BMaF9IVF9lamFpQm1hdUJiS2VuVEFVSlB0MTE1YlNLbG",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZkJaSV8zVUN6eTlFeTdvZTFHYjVGWUgySkNHZm51RHZOUmdKbmFfemVUaWdJcWVTOC1kbm1ubFV5bjVvSFlDanRZN3dfM3BMaF9IVF9lamFpQm1hdUJiS2VuVEFVSlB0MTE1YlNLbGhpQVR6QXpyQjJkNzNtLUp5bjFfME9Cc1J2ZlZQd3JReWJLcGIzanV3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-022",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+    "summary": "<p>AHMEDABAD, India — India added a record 44.7 gigawatts of solar capacity in the first 11 months of 2026, up 27.9% from a year earlier and more than the 37.9 GW installed in all of 2025. Adani Green",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-023",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "PowerStead Heads to Virginia to Help Cut Electric Bills Under Jan. 1 Plug-in Solar Law",
+    "summary": "<p>The veteran-owned company is developing solar kits for sunny balconies, decks, patios and yards ARLINGTON, Virginia — PowerStead Energy plans to bring its plug-in solar kits to Virginia as a new st",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/30/powerstead-heads-to-virginia-to-help-cut-electric-bills-under-jan-1-plug-in-solar-law/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "xinyi_solar-2026-12-30-001",
     "date": "2026-12-30",
     "companies": [
@@ -431,6 +856,160 @@
       {
         "name": "google_news_solar",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd1o0NzRFS09lc1FYdnlBb01QRy04MU9BQi1nVkRWWTRuZGJZTzBuSFNPZDV4SWp2VEJjZXl3WnV3NnVZeG8wa2xra3A2dHBDbGcyd0RuYlVaQU1jWHVnUlhzYi1tZzBBcVlPNDFOUnV3RFNoWFl0NkYzaU44dlR0RU50eURyc1VETks4RUJnWkVCQlZTN3pLMEFyUm1Ub2pIeUgzbmIxUHFLTWt1VXhJbzV2VXRrNDd6MnI5LWJBLTh3Q09uZ050c0ttMHlsWktSRjFYM0RLNNIB3AFBVV95cUxOeEVEaGxqRjlmd0RKM1FXVVBmdzdfQ0RrQm5TSVA4T0NnRnFDaTlaaWNEVmpSVUxoRVEtbWp1SmhLRXhfUW45eGpRNmdIdnlpVUFndzRqenl4SThhT1pTMThCQnp3a0FWdUlMMTk4ZGVDLWxLYjhNeGdNOXZsUXk0eVFQOE95ZHRUNWZLTTFTeEJ6LVRud2VFLWtjOVdRRzVWUVFKLUJlQk14QV8zUjNOMEVWZ0ZCTmdvNkNPSWdpd3Q3U0hVN2lOSWU4OHdacE5MZjRoZERQM1drZ1hy?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "trina-2026-12-30-025",
+    "date": "2026-12-30",
+    "companies": [
+      "trina"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "TrinaSolar — Energy company - Energynews.pro",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1URUE4X3ZOWlNEanA3UGdkcDhPVk9ydUJadE1JLWFRbzg1X0ZqalVqOWJqSnF5X1ZPakVRb01ZMVhjWi1JbkRoUUhvczlTVDJ0R25j?oc=5\" target=\"_blank\">TrinaSolar — En",
+    "sources": [
+      {
+        "name": "trina",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1URUE4X3ZOWlNEanA3UGdkcDhPVk9ydUJadE1JLWFRbzg1X0ZqalVqOWJqSnF5X1ZPakVRb01ZMVhjWi1JbkRoUUhvczlTVDJ0R25j?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "array-2026-12-30-026",
+    "date": "2026-12-30",
+    "companies": [
+      "array"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Citigroup maintains Buy on Array Technologies, cuts target to $7 - scanx.trade",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPTTBwbzk4cXg1NDZhM1hVakdGaUZkSnJZakdRbEdVMWNrLXQtcHQxT2Z1eXJiMkdjMWlXRjdSdDZQTnRWcGphbUptOTc2cVZlV1ZGSEw1dGlZVlJMZXotQVVaSFdaZnJLMTRHMFQxWl",
+    "sources": [
+      {
+        "name": "array",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTTBwbzk4cXg1NDZhM1hVakdGaUZkSnJZakdRbEdVMWNrLXQtcHQxT2Z1eXJiMkdjMWlXRjdSdDZQTnRWcGphbUptOTc2cVZlV1ZGSEw1dGlZVlJMZXotQVVaSFdaZnJLMTRHMFQxWlNKeTJBTGo1b3U2ZkVsYlFScTZ4a2VwWFItMnZueThGWkVoWll0YjZjSENES3JkMTVhLXRCb25JbnJGcjdieHVsM0FOdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "array-2026-12-30-027",
+    "date": "2026-12-30",
+    "companies": [
+      "array"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Array Technologies Agrees to Shoals Technologies Group Merger | ARRY SEC Filing - Form S-4/A - StockTitan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcGhYY3QzOERGS0hHTGp1dXRZNmN6RUJjeUNycWlqT0ZVak1rNEtidVROamJWWS01dmRJX1dRU3VnbllEMTFEMWMyYnluR1N6NkJ0SXkyNjVhYnhCTmdfcGdFa0xnZk9QSGpIX1B4ZH",
+    "sources": [
+      {
+        "name": "array",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcGhYY3QzOERGS0hHTGp1dXRZNmN6RUJjeUNycWlqT0ZVak1rNEtidVROamJWWS01dmRJX1dRU3VnbllEMTFEMWMyYnluR1N6NkJ0SXkyNjVhYnhCTmdfcGdFa0xnZk9QSGpIX1B4ZHZwZXotQmdJMTlfQjFtbTRYXzhlQWxhUEd1akNyRUNsSl9VUW9Sc0VvWWNzV3k0WUFjVk1HcXJQeHFKcnpPYjRIR05CbjFrd0ZKRDB3V05wRVphdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "array-2026-12-30-028",
+    "date": "2026-12-30",
+    "companies": [
+      "array"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "ARRAY Technologies, Shoals Technologies Agree to Stock-for-Stock Merger - Mercom Capital Group",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa2k5akNYc29jZ3ZlRmV5eXhvQ3Z5T0d3blkyQ3U5OUZCNm5STWtsMEQ2WjI5UWRYVnVNTFlaaGdtMVJVRXlqT2pXZzRrR1JpY3owOTZ1N3N0TXFleXJZVThDdnpqRXFiclhGMHNScH",
+    "sources": [
+      {
+        "name": "array",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQa2k5akNYc29jZ3ZlRmV5eXhvQ3Z5T0d3blkyQ3U5OUZCNm5STWtsMEQ2WjI5UWRYVnVNTFlaaGdtMVJVRXlqT2pXZzRrR1JpY3owOTZ1N3N0TXFleXJZVThDdnpqRXFiclhGMHNScHhmWGlEZGpxVWZVYTFweTc4WE4tTzlaSkFvaDVVRjdxeEtOUTBydGRpZTdDRGJGeERhZjlWY3JYV09fbGMwcndDMXdCQkRuRWVoa2Q0aEdFNFpaYTAzVGdveDN4VWVfRDRGRXpkY3FDQUZyeTctcm1QbWp3RkhndGdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "array-2026-12-30-029",
+    "date": "2026-12-30",
+    "companies": [
+      "array"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Optivolt deploys 70 kW solar system at March Air Reserve Base",
+    "summary": "Optivolt has deployed a 70 kW solar array featuring panel-integrated power electronics at March Air Reserve Base in California under a $1.25 million Air Force contract, supporting the Pentagon’s FORTR",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/30/optivolt-deploys-70-kw-solar-system-at-march-air-reserve-base/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-030",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "China just rolled out a massive 25 MW offshore wind turbine",
+    "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Shanghai-Electric-25-MW-wind-turbine.jpg?quality=82&#038;strip=all&#038;w=1200\" /></div><p class=\"wp-block-para",
+    "sources": [
+      {
+        "name": "electrek_solar",
+        "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-031",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Optivolt deploys 70 kW solar system at March Air Reserve Base - pv magazine USA",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2FGV1IwUEN3ZGRTanZISFJkOG1RcUkzT0g5OWdvNHBCQ0xkbnc5VE5WUHlWMHhlaVJrSVdmQlo1RmtuZEtVM3NiZmZRb3RDWGx3VE5GbjVLdVBMQldRdkgtbHk2Q1VicXNnMDhPVD",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2FGV1IwUEN3ZGRTanZISFJkOG1RcUkzT0g5OWdvNHBCQ0xkbnc5VE5WUHlWMHhlaVJrSVdmQlo1RmtuZEtVM3NiZmZRb3RDWGx3VE5GbjVLdVBMQldRdkgtbHk2Q1VicXNnMDhPVDlkZ1ViOVlNdWZqVWEzOUtvZnZ1N0NKbGVlZHV1QUkwTmFqYVhVT0FTX3R1eDhiSXE1bktV?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-30-032",
+    "date": "2026-12-30",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Solar Panels Reshape Alpine Grassland Plant and Microbial Nutrient Patterns - Bioengineer.org",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPWllDMEczLWdpczcwcW9mQzM1VTlGWkxiaVc3cXpGV1Roc3lLaThlTmQ4dGRPVEhVTVlRaGNhT3F6N25zSUFaakZNWHhoTS1QOWRfN01kOWdOOThrbGRIRHhibEtDaEZZMTVlTWt2bE",
+    "sources": [
+      {
+        "name": "google_news_solar",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWllDMEczLWdpczcwcW9mQzM1VTlGWkxiaVc3cXpGV1Roc3lLaThlTmQ4dGRPVEhVTVlRaGNhT3F6N25zSUFaakZNWHhoTS1QOWRfN01kOWdOOThrbGRIRHhibEtDaEZZMTVlTWt2bERZX2JyRGZtQUhlT3ZSb3NaTGs0bndEY3VYY0RvRFlqakpQc2pJdFZlQXBUVE9iYVQxRXc?oc=5",
         "type": "rss"
       }
     ]
@@ -1912,6 +2491,26 @@
       {
         "name": "nextracker",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbXlhZFZJN1UxcW1kZWFzQWluTEQ3cHJhTXp3MWhwdWZhNThWS0pxRE5zeUxrUHZoVFpBWHVqSkdRWHV2TmxXcE5EN3pRbG9nSk5CSVQ2MHc2ZTVLZXBkTW5IbGJOcVM0VUdhUDBpS25WZ1laTlBIRGNUMzlubU5qTHF3ZTRENEVBTG5UX205OXEyQlVy?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "daqo-2026-12-28-042",
+    "date": "2026-12-28",
+    "companies": [
+      "daqo"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Daqo New Energy's subsidiary ordered to pay RMB25.7M in final contract dispute judgment - Mugglehead Investment Magazine",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXdRV2JJMURHVC14cFU0a2FPYUFjMTNsY18xTEV0a0FndXRxcHg4MWdILUFMS2MxVTB6bjNOU25lMGd1Q29ab3M3VU85SWNjUE9Ecmxzc2J5S3NWUy1idS1Wc1pRQkJOdmhPOVZveH",
+    "sources": [
+      {
+        "name": "daqo",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXdRV2JJMURHVC14cFU0a2FPYUFjMTNsY18xTEV0a0FndXRxcHg4MWdILUFMS2MxVTB6bjNOU25lMGd1Q29ab3M3VU85SWNjUE9Ecmxzc2J5S3NWUy1idS1Wc1pRQkJOdmhPOVZveHUtUUdZcjlPa3VDcG5uZVc1YnBPeWNsR2o2NmFDMHdB?oc=5",
         "type": "rss"
       }
     ]

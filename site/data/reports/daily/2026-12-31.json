@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:52:33.654229Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-31-009",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Qatari researchers slash solar yield prediction errors in desert climates",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.pv-magazine.com/2026/12/31/qatari-researchers-slash-solar-yield-prediction-errors-in-desert-climates/"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-31-022",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "installation_demand",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/"
+    },
+    {
+      "rank": 3,
+      "event_id": "xinyi_solar-2026-12-31-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Xinyi Glass and Xinyi Solar Disclose Malaysian Entities' Solar Panel Pact - www.marketscreener.com",
+      "companies": [
+        "xinyi_solar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOODhHQXBUOEkzNl9XcFFIenkxZWRjMUd2R0JoNXE4Z0MzTGhJQ0E0Tkp4QlY4Sm1QT3hheFJTRFR0bjlKNFpabUllaFpwNEJLRnR0QWV4X21Rb1IxSERjYmpZWThSal84RW12QUh1VzN2SDhqbkJxTmN3MzE0MHllZUVZdF9McTdEcUZjLWRHQ2Rlc2ZmY2gyaGI0Q19QRTM0NGk2WWZod2tPZmhzeVZIQW95UEpwM2RjZWdYeTF4NmNKVzQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "tongwei-2026-12-31-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Tongwei begins mass production of residential solar module up to 490 W - energynews.pro",
+      "companies": [
+        "tongwei"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObEdvTV9ZY2ZsdTVIc3V3cGY2MklmSXlBa3lwRnRrS0NNUnR6V0dJbnA3ZV9BX2xaNHFpLWttaFgwVWNRRWI1TFVqZHJHRzJKQXNfYUg3d2JNdlJQY25NSW56SjhsUXZXaDZBNVE4T0huT2VjMWw5VVFBUWxGUHg0VUxsODE5R3BfMGcwMjk1SDdHdlRVRlJodw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-31-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Italian capacity market winners detail awards ahead of Terna report",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.pv-magazine.com/2026/12/31/italian-capacity-market-winners-detail-awards-ahead-of-terna-report/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 23,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    },
+    "installation_demand": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.24,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 23,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 18,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "xinyi_solar",
+        "count": 1
+      },
+      {
+        "id": "tongwei",
+        "count": 1
+      },
+      {
+        "id": "longi",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 23
+      },
+      {
+        "id": "installation_demand",
+        "count": 5
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 381,
+    "dup_title": 186,
+    "too_old": 117,
+    "gate1_blocked": 38,
+    "gate2_blocked": 8,
+    "passed": 32,
+    "pass_rate": "16.4%",
+    "gate2_block_rate": "4.1%",
+    "gate2_samples": [
+      "Daqo New Energy's Subsidiary Xinjiang Daqo Provides Update on Final Judgement of its Litigation Even",
+      "Daqo New Energy’s Subsidiary Xinjiang Daqo Provides Update on Final Judgement of its Litigation Even",
+      "Daqo New Energy Shares Rise After Court Ruling - www.marketscreener.com",
+      "Daqo New Energy (DQ) Up 3.6%: GF Value $8.62 vs $10.29 - GuruFocus",
+      "Risen Energy Co., Ltd. Class A Market Cap – SZSE:300118 - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 23 則事件，焦點為信義光能、通威、隆基綠能相關動態：「Qatari researchers slash solar yield prediction errors in...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Qatari researchers slash solar yield prediction errors in desert climates（太陽能產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout（裝機需求、太陽能產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "裝機需求持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
