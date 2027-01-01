@@ -1,5 +1,188 @@
 [
   {
+    "id": "unknown-2027-01-01-001",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Solar Yearbook 2026: Japan bets on perovskites to reshape its solar industry",
+    "summary": "<p>Japan accelerated its push into perovskite solar in 2026, prioritizing next-generation photovoltaics through new subsidies, research funding and a national target of 20 GW by 2040. Panasonic, Sekis",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-japan-bets-on-perovskites-to-reshape-its-solar-industry/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-002",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing",
+    "summary": "<p>Storage cells rated 500Ah and above passed 10% of utility-scale shipments in the first half of 2026, but the system-level savings the larger format promises remain a forecast.</p>\n<p>The post <a hr",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-larger-storage-cells-reach-volume-production-as-lithium-prices-swing/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-003",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "installation_demand",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
+    "summary": "<p>India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlene",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-004",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Energy Shifts 2026: Grid fees give German batteries a hard deadline",
+    "summary": "<p>Germany's final grid fee rules set a capacity charge for batteries from 2029 and a Dec. 31 investment cutoff for keeping their exemption, but dynamic fees are still to come.</p>\n<p>The post <a href",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-grid-fees-give-german-batteries-a-hard-deadline/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-005",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Mexico selects 11 solar projects in second renewable energy tender",
+    "summary": "<p>The second round of Mexico's mixed-development program selected 11 solar projects and one wind project totaling 2,701 MW, with planned investment of $3.516 billion. A third round is scheduled for J",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/mexico-selects-11-solar-projects-in-second-renewable-energy-tender/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-006",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Solar Yearbook 2026: Mexico revives utility-scale PV development",
+    "summary": "<p>Mexico’s utility-scale solar market regained momentum in 2026 as new public-private investment schemes unlocked gigawatts of renewable energy projects. Major financing deals, regulatory approvals a",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-mexico-revives-utility-scale-pv-development/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-007",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Greece installs record 2.9 GW of solar in first 10 months of 2026",
+    "summary": "<p>Greece has installed more solar in 10 months than in any previous full year, while curtailment has cut income by 30% for projects on feed-in premiums.</p>\n<p>The post <a href=\"https://www.pv-magazi",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-008",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "South Korean investors buy into Australian solar park with 220 MWh BESS",
+    "summary": "<p>South Korean government institution KIND and power producer KOMIPO have become co-owners of Danish developer European Energy’s 130 MW Winton North solar park and 220 MWh battery in Australia.</p>\n<",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-009",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Chile grid restrictions could increase renewable curtailment by 20%",
+    "summary": "<p>New operating measures due to take effect on Jan. 5 could have added 400 GWh to renewable energy curtailment in October and November 2026, while also restricting battery energy storage system (BESS",
+    "sources": [
+      {
+        "name": "pv_magazine",
+        "url": "https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-010",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "trade_tariff",
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Here’s what impacted the solar industry most in 2026",
+    "summary": "From federal bans on foreign-made inverters and Section 232 tariffs to the rise of plug-in balcony solar and DIY heat pumps, pv magazine USA readers focused on policy, supply chain pressure, and resid",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2027/01/01/heres-what-impacted-the-solar-industry-most-in-2026/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "xinyi_solar-2026-12-31-001",
     "date": "2026-12-31",
     "companies": [
@@ -420,6 +603,78 @@
       {
         "name": "cleantechnica",
         "url": "https://cleantechnica.com/2026/12/30/powerstead-heads-to-virginia-to-help-cut-electric-bills-under-jan-1-plug-in-solar-law/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-024",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Temperature-driven cycling and module fuses cut BESS thermal event losses by about 95%",
+    "summary": "A case study shows how an asset owner with more than $100 million invested in unsupported battery storage mitigated HVAC fire risks and preserved insurability.",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/31/temperature-driven-cycling-and-module-fuses-cut-bess-thermal-event-losses-by-about-95/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-025",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Global database tracks nearly 5,000 battery storage projects",
+    "summary": "Blackridge Research’s Battery Storage Projects platform tracks 4,927 grid-scale battery storage projects across 60 countries, covering technical specifications, investment, developers and project deve",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/31/global-database-tracks-nearly-5000-battery-storage-projects/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-026",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Chinese machines behind U.S. solar push could add 30 GW of ingot capacity",
+    "summary": "China shipped 2,266 silicon crystal pullers to the US in five months, but Beijing's proposed export licensing could limit the support the machines need to run.",
+    "sources": [
+      {
+        "name": "pv_magazine_usa",
+        "url": "https://pv-magazine-usa.com/2026/12/31/chinese-machines-behind-us-solar-push-could-add-30-gw-of-ingot-capacity/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-027",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "China’s E-Methanol Gain Is Russia’s LNG Loss As EU Ban Kicks In",
+    "summary": "<p>E-methanol from China -- made with green hydrogen, captured carbon, and wind power -- will help relieve EU gas supplies when a new ban on imported Russian LNG begins in 2027.</p>\n<p>The post <a hre",
+    "sources": [
+      {
+        "name": "cleantechnica",
+        "url": "https://cleantechnica.com/2026/12/31/russia-lng-eu-ban-china-methanol-renewable-ukraine-war/",
         "type": "rss"
       }
     ]

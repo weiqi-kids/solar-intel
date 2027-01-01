@@ -1,0 +1,131 @@
+{
+  "date": "2027-01-01",
+  "date_range": {
+    "start": "2026-12-26",
+    "end": "2027-01-01"
+  },
+  "generated_at": "2027-01-01T16:14:30.334997Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "daqo-2026-12-29-001",
+      "date": "2026-12-29",
+      "title": "Stock Markets, Week 52/26: RENIXX Posts Slight Gain Before Christmas – Xinyi Solar, Nordex and Daqo Top Gainers - renewable-energy-industry.com",
+      "importance_score": 0.7
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 114,
+      "last_week": 112,
+      "week_over_week_change": "+2%",
+      "sentiment_this_week": 0.04
+    },
+    "installation_demand": {
+      "this_week": 13,
+      "last_week": 2,
+      "week_over_week_change": "+550%",
+      "sentiment_this_week": 0.22
+    },
+    "trade_tariff": {
+      "this_week": 2,
+      "last_week": 8,
+      "week_over_week_change": "-75%",
+      "sentiment_this_week": -0.25
+    }
+  },
+  "company_7d_summary": {
+    "daqo": {
+      "event_count": 11,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "jinko": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "xinyi_solar": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "longi": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "ja_solar": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "tongwei": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 6
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 162,
+        "last": 183,
+        "change_pct": -11.5
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-26",
+      "event_count": 5,
+      "sentiment_avg": 0.1
+    },
+    {
+      "date": "2026-12-27",
+      "event_count": 7,
+      "sentiment_avg": 0.07
+    },
+    {
+      "date": "2026-12-28",
+      "event_count": 42,
+      "sentiment_avg": -0.08
+    },
+    {
+      "date": "2026-12-29",
+      "event_count": 39,
+      "sentiment_avg": -0.04
+    },
+    {
+      "date": "2026-12-30",
+      "event_count": 32,
+      "sentiment_avg": 0.14
+    },
+    {
+      "date": "2026-12-31",
+      "event_count": 27,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2027-01-01",
+      "event_count": 10,
+      "sentiment_avg": 0.07
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-26 ~ 2027-01-01）共 162 則事件，重點為「Stock Markets, Week 52/26: RENIXX Posts Slight ...」。通威表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "大全新能源",
+        "reason": "本週出現 11 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "信義光能",
+        "reason": "本週出現 4 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

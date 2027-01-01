@@ -1,0 +1,12 @@
+{
+  "total_raw": 95,
+  "dup_title": 34,
+  "no_date": 0,
+  "too_old": 12,
+  "gate1_fail": 34,
+  "gate2_fail": 1,
+  "passed": 14,
+  "gate2_samples": [
+    "Update: The Latest on China’s 4,000-Meter Flying Generators"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:14:30.238378Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2027-01-01-007",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Greece installs record 2.9 GW of solar in first 10 months of 2026",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.pv-magazine.com/2027/01/01/greece-installs-record-2-9-gw-of-solar-in-first-10-months-of-2026/"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2027-01-01-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Solar Yearbook 2026: Japan bets on perovskites to reshape its solar industry",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "installation_demand",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-japan-bets-on-perovskites-to-reshape-its-solar-industry/"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2027-01-01-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-larger-storage-cells-reach-volume-production-as-lithium-prices-swing/"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2027-01-01-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "installation_demand",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.17
+      },
+      "source_url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands/"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2027-01-01-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Energy Shifts 2026: Grid fees give German batteries a hard deadline",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-grid-fees-give-german-batteries-a-hard-deadline/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "installation_demand": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.09,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    },
+    "trade_tariff": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 10,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 6,
+      "negative": 2
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 10
+      },
+      {
+        "id": "installation_demand",
+        "count": 2
+      },
+      {
+        "id": "trade_tariff",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 95,
+    "dup_title": 34,
+    "too_old": 12,
+    "gate1_blocked": 34,
+    "gate2_blocked": 1,
+    "passed": 14,
+    "pass_rate": "23.0%",
+    "gate2_block_rate": "1.6%",
+    "gate2_samples": [
+      "Update: The Latest on China’s 4,000-Meter Flying Generators"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 10 則事件，焦點為太陽能產業通用、裝機需求、貿易關稅相關動態：「Greece installs record 2.9 GW of solar in first 10 months...」。主要關注主題為太陽能產業通用、裝機需求、貿易關稅，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Greece installs record 2.9 GW of solar in first 10 months of 2026（太陽能產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Solar Yearbook 2026: Japan bets on perovskites to reshape its solar industry（裝機需求、太陽能產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "裝機需求持續受關注，產業趨勢帶動需求成長。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
